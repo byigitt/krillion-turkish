@@ -7,10 +7,11 @@
 ## Çekirdek döngü (orijinalle aynı)
 
 1. Günde 7 soru, Türkiye'deki herkes için aynı.
-2. Her soruda 3 sn önizleme, ardından 25 sn cevap süresi, tek cevap.
-3. Cevap kümede varsa basamağına göre puan; yoksa 0; süre biterse 0.
-4. Her puan 10 m derinlik; 700 puan = 7.000 m, hendek tabanı.
-5. Günde bir dalış. Gün **Europe/Istanbul** gece yarısında değişir.
+2. Her soruda 3 sn önizleme, ardından 25 sn cevap süresi. Listede olmayan cevapta "yankı yok, tekrar dene": süre bitene kadar yeniden denenebilir; kabul edilen ilk cevap kilitlenir.
+3. Yazım hatasıyla eşleşen cevap hemen kilitlenmez: "“karincaa” → “Karınca” · onaylamak için tekrar gönder" (orijinaldeki gibi).
+4. Süre biterse 0 puan.
+5. Her puan 10 m derinlik; 700 puan = 7.000 m, hendek tabanı.
+6. Günde bir dalış. Gün **Europe/Istanbul** gece yarısında değişir.
 
 ## Nadirlik basamakları
 
@@ -31,6 +32,15 @@ Gün sonu hükümleri: 0–150 Plankton · 151–250 Hamsi sürüsü · 251–35
 - **Çok Bilmiş tuzakları yerel kültürden:** ör. "bir il" sorusunda *Bayburt* ("Bayburt diye bir yer yok" esprisi), "bir padişah" sorusunda *Fatih* değil ama *Yavuz* gibi.
 - **Derinlik çizgisi Türk denizleriyle:** Kaş'taki batık Dakota, Uluburun batığı (MÖ 14. yy, 44–61 m), Karadeniz'de oksijenin bittiği ~150 m, Marmara'nın dibi (~1.300 m), Karadeniz'in dibi (2.212 m), Akdeniz'in dibi (Calypso Derinliği, 5.267 m).
 - **Dil:** Arayüz metinlerinin tamamı Türkçe; sayı biçimi `tr-TR` (7.000 m).
+
+## Görsel dil (orijinalle aynı aile)
+
+- **Piksel sanat + CRT:** VT323 yazı tipi (Türkçe karakterli latin-ext), tarama çizgileri, kenarları basamaklı (`clip-path` çentikli) paneller, pembe/camgöbeği kromatik kayma.
+- **Tek uzun dünya:** gökyüzü → su yüzeyi → 7.000 m hendek. 1 m = 2 px; kamera `transform` ile kayar.
+- **Batış animasyonu:** cevap etiketi basamak çizgilerinin (🫧 PLANKTON · 10 … 🌟 HAMSİLYONDA BİR · 100) içinden puanı kadar batar; kamera, derinlik/skor sayaçları ve oyuncunun hamsisi birlikte iner.
+- **Türk dokunuşları:** Türk bayraklı Karadeniz teknesi, Kaş'taki batık Dakota ve Uluburun amforaları sahnede.
+- **Ses:** WebAudio ile sentezlenen 8-bit efektler (dosya yok), sağ üstten kapatılır.
+- `prefers-reduced-motion` açıkken tüm animasyonlar kapanır, kamera atlar.
 
 ## İyileştirmeler (orijinale göre)
 

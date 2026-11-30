@@ -3,7 +3,7 @@
 Günlük, nadir cevap bilgi oyunu. [Krillion](https://krillion.io)'dan esinlenen Türkiye sürümü.
 
 - Günde 7 soru, herkes için aynı.
-- Her soruda 25 saniye, tek cevap.
+- Her soruda 25 saniye. Listede olmayan cevapta süre bitene kadar tekrar dene.
 - Cevap ne kadar az akla gelirse o kadar derine dalarsın. Bariz cevaplar yüzeyde kalır.
 - Her soruda tek bir **hamsilyonda bir** cevap var.
 
