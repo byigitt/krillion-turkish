@@ -52,6 +52,8 @@ for (const file of files) {
         continue;
       }
       counts[a.tier]!++;
+      if (a.tier === "hamsilyon" && !a.fact?.trim()) errors.push(`${where}: hamsilyon "${a.name}" için "fact" zorunlu`);
+      if (a.fact && a.tier !== "hamsilyon") errors.push(`${where}: "fact" sadece hamsilyon cevabında olur ("${a.name}")`);
       for (const label of [a.name, ...(a.aliases ?? [])]) {
         const key = foldKey(label);
         if (!key) {

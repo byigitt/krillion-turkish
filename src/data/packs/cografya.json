@@ -350,7 +350,8 @@
         },
         {
           "name": "Düzce",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Düzce, 1999 Marmara ve Düzce depremlerinin ardından Bolu'dan ayrılarak Türkiye'nin 81. ili oldu."
         }
       ]
     },
@@ -516,7 +517,8 @@
         },
         {
           "name": "Büyükçekmece",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Büyükçekmece'deki dört kemerli taş köprüyü 1560'larda Kanuni için Mimar Sinan yaptı."
         }
       ]
     },
@@ -626,7 +628,8 @@
         },
         {
           "name": "Kalecik",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Kalecik, adını taşıyan ünlü kırmızı şarap üzümü Kalecik Karası'nın anavatanıdır."
         }
       ]
     },
@@ -902,7 +905,8 @@
           "aliases": [
             "Nemrut Gölü"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Nemrut Krater Gölü'nün yanında sıcak su kaynaklarıyla beslenen ikinci, küçük bir göl daha bulunur."
         }
       ]
     },
@@ -1159,7 +1163,8 @@
         },
         {
           "name": "Göksu",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Kutsal Roma İmparatoru Friedrich Barbarossa, 1190'da Üçüncü Haçlı Seferi sırasında Göksu'da boğuldu."
         }
       ]
     },
@@ -1395,7 +1400,8 @@
         },
         {
           "name": "Kızıldağ",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Isparta'daki Kızıldağ, Beyşehir Gölü kıyısında aynı adlı bir milli parka ev sahipliği yapar."
         }
       ]
     },
@@ -1538,7 +1544,8 @@
           "aliases": [
             "Kekova"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Kekova kıyılarında depremle sulara gömülmüş antik bir kentin kalıntıları cam gibi sudan görülebilir."
         }
       ]
     },
@@ -1828,7 +1835,8 @@
         },
         {
           "name": "Kaunos",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Kaunos'un ünlü kaya mezarları, Dalyan Çayı'na bakan kayalıklara tapınak cephesi gibi oyulmuştur."
         }
       ]
     },
@@ -1970,7 +1978,8 @@
         },
         {
           "name": "Brezilya",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Brezilya, beş Dünya Kupası ile turnuvanın en çok şampiyon olan ülkesidir."
         }
       ]
     },
@@ -2535,7 +2544,8 @@
         },
         {
           "name": "Kuala Lumpur",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Kuala Lumpur'un adı Malayca 'çamurlu kavşak' demektir; kent iki nehrin birleştiği yerde kuruldu."
         }
       ]
     },
@@ -2717,7 +2727,8 @@
           "aliases": [
             "Fındıkpınarı"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Fındıkpınarı Yaylası, Mersin'in sıcağından kaçanların asırlardır göç ettiği Toros yaylalarındandır."
         }
       ]
     },
@@ -3025,7 +3036,8 @@
           "aliases": [
             "Başkomutan"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Başkomutan Tarihi Milli Parkı, 30 Ağustos 1922 Başkomutanlık Meydan Muharebesi'nin yaşandığı alanı korur."
         }
       ]
     }

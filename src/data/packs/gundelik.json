@@ -179,7 +179,8 @@
         },
         {
           "name": "Orduspor",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Orduspor, 1967 yılında Ordu'daki yerel kulüplerin birleşmesiyle kuruldu."
         },
         {
           "name": "Vanspor",
@@ -521,7 +522,8 @@
         },
         {
           "name": "İlhan Mansız",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "İlhan Mansız, 2002 Dünya Kupası çeyrek finalinde Senegal'e attığı altın golle Türkiye'yi yarı finale taşıdı."
         },
         {
           "name": "Can Bartu",
@@ -627,7 +629,8 @@
         },
         {
           "name": "Mete Gazoz",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Mete Gazoz, Tokyo 2020'de okçulukta Türkiye'nin tarihteki ilk olimpiyat altın madalyasını kazandı."
         },
         {
           "name": "Elvan Abeylegesse",
@@ -1110,7 +1113,8 @@
         },
         {
           "name": "Kahve Dünyası",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Kahve Dünyası 2004'te İstanbul'da kuruldu ve çikolata kaplı kahve çekirdekleriyle ün kazandı."
         }
       ]
     },
@@ -1310,7 +1314,8 @@
         },
         {
           "name": "Osmanlı Bankası",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Osmanlı Bankası, Osmanlı Devleti'nde uzun yıllar banknot basma yetkisiyle merkez bankası işlevi gördü."
         },
         {
           "name": "Papara",
@@ -1570,7 +1575,8 @@
         },
         {
           "name": "Anadol",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Anadol, 1966'da üretilen ve gövdesi fiberglastan yapılan Türkiye'nin ilk seri üretim otomobiliydi."
         },
         {
           "name": "Murat",
@@ -1775,7 +1781,8 @@
         },
         {
           "name": "Lastik atlama",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Lastik atlamada lastik her turda bilekten dize, oradan bele doğru yükseltilerek oyun zorlaştırılır."
         },
         {
           "name": "Gazoz kapağı",
@@ -2101,7 +2108,8 @@
           "aliases": [
             "Veresiye"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Ramazan'da hayırseverlerin tanımadıkları kişilerin veresiye borçlarını ödeyip defterden sildirmesi eski bir gelenektir."
         },
         {
           "name": "Bulaşık deterjanı",
@@ -2540,7 +2548,8 @@
         },
         {
           "name": "Safran",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Safranbolu adını safran bitkisinden alır ve 1994'te UNESCO Dünya Mirası Listesi'ne girdi."
         }
       ]
     },
@@ -2711,7 +2720,8 @@
         },
         {
           "name": "Yüz görümlüğü",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Yüz görümlüğü, damadın gelinin yüzünü ilk kez açıp gördüğünde ona taktığı hediyedir."
         },
         {
           "name": "Baş bağlama",
@@ -3260,7 +3270,8 @@
           "aliases": [
             "Ayakkabı boyacısı"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Lostra kelimesi, parlaklık anlamına gelen İtalyanca \"lustro\" sözcüğünden dilimize geçmiştir."
         }
       ]
     },
@@ -3505,7 +3516,8 @@
         },
         {
           "name": "Flash TV",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Flash TV, 1990'ların başında yayına başlayan Türkiye'nin ilk özel televizyon kanallarından biridir."
         },
         {
           "name": "Kanal 6",
@@ -3865,7 +3877,8 @@
           "aliases": [
             "Zırh"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Adana ve Urfa kebabının kıyması, iki saplı kavisli bir bıçak olan zırhla elde çekilir."
         },
         {
           "name": "Çay süzgeci",

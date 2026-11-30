@@ -273,7 +273,9 @@
         },
         {
           "name": "Kuzgun",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Kuzgun, dünyanın en büyük ötücü kuşlarındandır ve insan sesini bile taklit edebilir."
         }
       ]
     },
@@ -499,7 +501,9 @@
         },
         {
           "name": "Torik",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Torik, palamudun büyümüş hâlidir; bu balık boyuna göre çingene palamudu, palamut, torik gibi farklı adlar alır."
         }
       ]
     },
@@ -691,7 +695,9 @@
         },
         {
           "name": "Yediuyur",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Yediuyur adını uzun kış uykusundan alır; yılın yedi ayına yakınını uyuyarak geçirebilir."
         }
       ]
     },
@@ -813,7 +819,9 @@
         },
         {
           "name": "Sığla",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Anadolu sığlası dünyada neredeyse yalnızca Muğla çevresinde yetişir; reçinesi antik çağlardan beri kullanılır."
         },
         {
           "name": "Keçiboynuzu",
@@ -1122,7 +1130,9 @@
         },
         {
           "name": "Ters lale",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Ters lalenin sarkık çiçeklerinde biriken nektar damlaları yüzünden ona \"ağlayan gelin\" de denir."
         },
         {
           "name": "Akşam sefası",
@@ -1286,7 +1296,9 @@
         },
         {
           "name": "Kılıç kalkan",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Bursa’nın fethini canlandırdığı anlatılan kılıç kalkan oyununda ezgi yoktur; ritmi kılıç ve kalkan sesleri tutar."
         },
         {
           "name": "Atabarı",
@@ -1491,7 +1503,9 @@
         },
         {
           "name": "Kopuz",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Dede Korkut hikâyelerinde ozanların elindeki çalgı kopuzdur; bağlamanın atalarından sayılır."
         },
         {
           "name": "Çeşte",
@@ -1838,7 +1852,9 @@
         },
         {
           "name": "Fikret",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Fikret Arapça \"düşünce\" demektir; şair Tevfik Fikret’in asıl adı Mehmed Tevfik’tir."
         }
       ]
     },
@@ -2137,7 +2153,9 @@
         },
         {
           "name": "Nazan",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Nazan Farsça kökenli bir addır ve \"nazlı, cilveli\" anlamına gelir."
         }
       ]
     },
@@ -2395,7 +2413,9 @@
         },
         {
           "name": "Camgöbeği",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Camgöbeği, matbaacılıktaki CMYK dörtlüsünün ilk rengidir; C harfi İngilizce \"cyan\"dan gelir."
         },
         {
           "name": "Boz",
@@ -2588,7 +2608,9 @@
           "aliases": [
             "Çatalburun"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Tarsus çatalburun, burnu ortadan ikiye ayrık görünen dünyadaki çok az köpek ırkından biridir."
         },
         {
           "name": "Sloughi",
@@ -2801,7 +2823,9 @@
         },
         {
           "name": "Süne",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Süne, buğday tanesini emerken salgıladığı enzimlerle unun ekmeklik kalitesini bozar."
         },
         {
           "name": "Gümüşçün",
@@ -3030,7 +3054,9 @@
         },
         {
           "name": "Hamsi",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+
+          "fact": "Hamsi Karadeniz’de türkülere ve fıkralara konu olacak kadar sevilir; hamsili pilav bu sevginin en ünlü yemeğidir."
         }
       ]
     }

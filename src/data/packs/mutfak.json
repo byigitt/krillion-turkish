@@ -169,7 +169,8 @@
         },
         {
           "name": "Kalburabastı",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Kalburabastı adını, hamurun kalbur üzerine bastırılıp desen verilmesinden alır."
         },
         {
           "name": "Taş kadayıf",
@@ -380,7 +381,8 @@
         },
         {
           "name": "Tutmaç",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Tutmaç, 11. yüzyılda Kaşgarlı Mahmud'un Divânu Lügati't-Türk'ünde adı geçen kadim bir Türk yemeğidir."
         },
         {
           "name": "Lapa",
@@ -610,7 +612,8 @@
         },
         {
           "name": "Çılbır",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Çılbırda yumurta kabuksuz olarak kaynar suda pişirilir; bu tekniğe dünya mutfağında 'poşe' denir."
         },
         {
           "name": "Kete",
@@ -818,7 +821,8 @@
         },
         {
           "name": "Tarator",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Türkiye'de cevizli bir sos olan tarator, Bulgaristan'da yoğurtlu, salatalıklı soğuk bir çorbanın adıdır."
         },
         {
           "name": "Ançüez",
@@ -1023,7 +1027,8 @@
           "aliases": [
             "Osmanlı macunu"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Macuncular tek tepside birçok renk macun taşır ve istenen renkleri bir çubuğa sararak satar."
         },
         {
           "name": "Koko",
@@ -1207,7 +1212,8 @@
         },
         {
           "name": "Çökertme kebabı",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Bodrum'a özgü çökertme kebabı, ince kızarmış patates üstüne yoğurt ve sote et konarak yapılır."
         },
         {
           "name": "Kemalpaşa kebabı",
@@ -1393,7 +1399,8 @@
         },
         {
           "name": "Boşnak böreği",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Bosna'da yalnızca kıymalı olanına 'burek' denir; peynirli ya da ıspanaklı olanlar 'pita' adını alır."
         },
         {
           "name": "Kaytaz böreği",
@@ -1559,7 +1566,8 @@
         },
         {
           "name": "Osmanlı şerbeti",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Şerbet kelimesi Arapça 'içmek' kökünden gelir; İngilizcedeki 'sherbet' de bu kelimeden türemiştir."
         },
         {
           "name": "Sübye",
@@ -1729,7 +1737,8 @@
         },
         {
           "name": "Çemen",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Pastırmanın dışını kaplayan kırmızı 'çemen', adını içindeki çemen otu tohumundan alır."
         },
         {
           "name": "Damla sakızı",
@@ -1901,7 +1910,8 @@
             "Sürk",
             "Küflü peynir"
           ],
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Antakya küflü peyniri, çökelekten yapılan topların küflenmeye bırakılıp olgunlaştırılmasıyla hazırlanır."
         },
         {
           "name": "Deri peyniri",
@@ -2112,7 +2122,8 @@
         },
         {
           "name": "Ankara tava",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Ankara tava, kuzu etinin arpa şehriye pilavıyla birlikte fırında pişirildiği bir Ankara yemeğidir."
         }
       ]
     },
@@ -2270,7 +2281,8 @@
         },
         {
           "name": "Lagos",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Lagos, orfozla aynı aileden (Serranidae) bir grup balığıdır ve kayalık diplerde yaşar."
         },
         {
           "name": "Eşkina",
@@ -2513,7 +2525,8 @@
         },
         {
           "name": "Perde pilavı",
-          "tier": "hamsilyon"
+          "tier": "hamsilyon",
+          "fact": "Siirt'in perde pilavı, tavuklu iç pilavın ince bir hamur 'perde' ile sarılıp fırınlanmasıyla yapılır."
         }
       ]
     }

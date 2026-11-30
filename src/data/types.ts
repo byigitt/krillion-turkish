@@ -5,6 +5,8 @@ export interface Answer {
   name: string;
   aliases?: string[];
   tier: TierId;
+  /** Sadece hamsilyon cevabında: dalış sonunda gösterilen kısa ilginç bilgi. */
+  fact?: string;
 }
 
 export interface Prompt {
