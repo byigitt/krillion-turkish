@@ -1,14 +1,5 @@
-const FOLD: Record<string, string> = {
-  ç: "c",
-  ğ: "g",
-  ı: "i",
-  ö: "o",
-  ş: "s",
-  ü: "u",
-  â: "a",
-  î: "i",
-  û: "u",
-};
+/** NFD, ç/ğ/ö/ş/ü/â/î/û'yu taban harf + birleştirici işarete böler (işaret sonra atılır); ı ayrışmaz. */
+const DOTLESS_I = "ı";
 
 /**
  * Karşılaştırma anahtarı: Türkçe küçük harf → aksan/Türkçe harf katlama →
@@ -22,7 +13,7 @@ export function foldKey(input: string): string {
     // "Ankara'da", "Ankara’nın" → "ankara". Tek tırnak/kesme işaretinden sonrası ek kabul edilir.
     const stem = word.split(/['’`´]/)[0] ?? "";
     for (const ch of stem.normalize("NFD")) {
-      const folded = FOLD[ch] ?? ch;
+      const folded = ch === DOTLESS_I ? "i" : ch;
       if (/[a-z0-9]/.test(folded)) out += folded;
     }
   }
