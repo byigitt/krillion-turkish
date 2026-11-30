@@ -1,42 +1,55 @@
+import "@fontsource/vt323/index.css";
 import "./styles.css";
 import { diveDate, diveNumber, msUntilNextDive, promptsForDive, randomPrompts } from "./core/schedule.ts";
-import {
-  ANSWER_MS,
-  MAX_SCORE,
-  MISS_EMOJI,
-  ROUNDS,
-  TIERS,
-  TIER_BY_ID,
-  depthMeters,
-  formatMeters,
-  verdict,
-} from "./core/scoring.ts";
+import { ANSWER_MS, MAX_SCORE, MISS_EMOJI, ROUNDS, TIERS, TIER_BY_ID, depthMeters, formatMeters, verdict } from "./core/scoring.ts";
 import { shareText } from "./core/share.ts";
 import { Store, diveScore, type RoundResult } from "./core/storage.ts";
 import { POOL, SCHEDULE } from "./data/index.ts";
 import type { PromptWithPack } from "./data/types.ts";
 import { h } from "./ui/dom.ts";
-import { Game, answersByTier } from "./ui/game.ts";
+import { Game, Hud, answersByTier } from "./ui/game.ts";
 import { reportUrl } from "./ui/report.ts";
-import { Sea } from "./ui/sea.ts";
+import { Scene } from "./ui/scene.ts";
+import { sound } from "./ui/sound.ts";
 
 const app = document.getElementById("app")!;
-const sea = new Sea(document.getElementById("sea")!, document.getElementById("gauge")!);
+const scene = new Scene(document.getElementById("scene")!);
 const store = new Store();
 let current: Game | null = null;
 let clock = 0;
 
 type Mode = { kind: "daily" | "archive"; dive: number } | { kind: "practice" };
 
-function leave(): void {
+function leave(screen: "home" | "game" | "scroll"): void {
   current?.stop();
   current = null;
   clearInterval(clock);
-  window.scrollTo(0, 0);
+  scene.clearDynamic();
+  app.className = `screen-${screen}`;
+  document.documentElement.dataset.screen = screen;
+  app.scrollTo(0, 0);
+}
+
+function button(label: string, onclick: () => void, cls = "btn-px btn-sm"): HTMLButtonElement {
+  return h("button", { class: cls, type: "button", onclick: () => onclick() }, label);
+}
+
+function soundToggle(): HTMLButtonElement {
+  const b = h("button", { class: "icon-btn sound-btn", type: "button", "aria-pressed": String(!sound.muted) });
+  const paint = () => {
+    b.textContent = sound.muted ? "🔇" : "🔊";
+    b.setAttribute("aria-label", sound.muted ? "Sesi aç" : "Sesi kapat");
+  };
+  paint();
+  b.addEventListener("click", () => {
+    sound.toggle();
+    paint();
+  });
+  return b;
 }
 
 function countdown(): HTMLElement {
-  const el = h("span", { class: "countdown" });
+  const el = h("b", { class: "countdown" });
   const update = () => {
     const s = Math.max(0, Math.floor(msUntilNextDive(new Date()) / 1000));
     el.textContent = [Math.floor(s / 3600), Math.floor(s / 60) % 60, s % 60].map((n) => String(n).padStart(2, "0")).join(":");
@@ -46,106 +59,107 @@ function countdown(): HTMLElement {
   return el;
 }
 
-function button(label: string, onclick: () => void, cls = "btn"): HTMLButtonElement {
-  return h("button", { class: cls, type: "button", onclick: () => onclick() }, label);
+function formatDate(iso: string): string {
+  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 }
 
-function statsPanel(today: number): HTMLElement {
+function statsBody(today: number): HTMLElement {
   const s = store.stats;
-  const tiers = [...TIERS.map((t) => ({ key: t.id, emoji: t.emoji, label: t.label })), { key: "miss" as const, emoji: MISS_EMOJI, label: "Kaçan" }];
-  const total = tiers.reduce((sum, t) => sum + (s.tierCounts[t.key] ?? 0), 0);
+  const rows = [...TIERS.map((t) => ({ key: t.id, emoji: t.emoji, label: t.label })), { key: "miss" as const, emoji: MISS_EMOJI, label: "Kaçan" }];
+  const total = rows.reduce((sum, t) => sum + (s.tierCounts[t.key] ?? 0), 0);
   return h(
-    "section",
-    { class: "card stats", "aria-label": "İstatistikler" },
+    "div",
+    { class: "stats" },
     h(
       "dl",
       { class: "stat-row" },
       [
-        ["Dalış", s.played],
-        ["Ortalama", s.played ? Math.round(s.totalScore / s.played) : 0],
-        ["En iyi", s.best],
-        ["Seri", store.currentStreak(today)],
-        ["En uzun seri", s.maxStreak],
+        ["DALIŞ", s.played],
+        ["ORTALAMA", s.played ? Math.round(s.totalScore / s.played) : 0],
+        ["EN İYİ", s.best],
+        ["SERİ", store.currentStreak(today)],
+        ["EN UZUN", s.maxStreak],
       ].map(([k, v]) => h("div", null, h("dd", null, v!), h("dt", null, k!))),
     ),
     total
       ? h(
           "ul",
           { class: "tier-dist" },
-          tiers.map((t) => {
+          rows.map((t) => {
             const n = s.tierCounts[t.key] ?? 0;
             return h(
               "li",
-              null,
-              h("span", { class: "tier-dist-label" }, `${t.emoji} ${t.label}`),
+              { class: `tier-${t.key}` },
+              h("span", null, `${t.emoji} ${t.label}`),
               h("span", { class: "tier-dist-bar", style: `--w:${((n / total) * 100).toFixed(1)}%` }),
-              h("span", { class: "tier-dist-n" }, n),
+              h("span", null, n),
             );
           }),
         )
-      : null,
+      : h("p", { class: "muted" }, "İlk dalışından sonra istatistiklerin burada."),
   );
 }
 
 function home(): void {
-  leave();
-  sea.show(false);
-  sea.setDepth(0);
+  leave("home");
+  scene.setPlayer(0, 0);
+  scene.focus(0, 0.5, 1200);
   const today = diveNumber(new Date());
   const rec = store.dive(today);
   const primary = rec?.finished
-    ? button("Bugünün sonucunu gör", () => summary({ kind: "daily", dive: today }), "btn btn-primary")
-    : button(rec ? "Dalışa devam et ▼" : "Dalışa başla ▼", () => play({ kind: "daily", dive: today }), "btn btn-primary");
+    ? button("▼ BUGÜNÜN SONUCU ▼", () => summary({ kind: "daily", dive: today }), "btn-px btn-hero")
+    : button(rec ? "▼ DALIŞA DEVAM ▼" : "▼ DALIŞA BAŞLA ▼", () => play({ kind: "daily", dive: today }), "btn-px btn-hero");
 
   app.replaceChildren(
+    h("div", { class: "corner corner-r" }, soundToggle()),
     h(
       "section",
       { class: "hero" },
-      h("h1", { class: "logo" }, "HAMSİLYON"),
-      h("p", { class: "eyebrow" }, "GÜNLÜK DALIŞ"),
+      h("h1", { class: "logo", "data-text": "HAMSİLYON" }, "HAMSİLYON"),
+      h("p", { class: "subtitle" }, "GÜNLÜK DALIŞ"),
       h("p", { class: "tagline" }, `${ROUNDS} soru · ${ANSWER_MS / 1000} saniye · nadir cevap daha derine`),
     ),
     h(
       "section",
-      { class: "card how" },
-      h("h2", null, "Nasıl oynanır?"),
+      { class: "below" },
       h(
-        "ul",
-        null,
-        h("li", null, `Günde ${ROUNDS} soru. Türkiye'de herkes için aynı.`),
-        h("li", null, `Her soruda ${ANSWER_MS / 1000} saniye, tek cevap.`),
-        h("li", null, "Nadir cevaplar çok puan getirir. Bariz olanlar yüzeyde kalır."),
-        h("li", null, "“Kimse bunu bilmez” dediğin cevabı herkes biliyor olabilir. 🤡"),
-        h("li", null, `Her puan seni 10 m indirir. ${MAX_SCORE} puan = ${formatMeters(depthMeters(MAX_SCORE))}, hendek tabanı.`),
-        h("li", null, "Günde bir dalış. İkinci şans yok."),
+        "details",
+        { class: "px-details" },
+        h("summary", null, "NASIL OYNANIR"),
+        h(
+          "ul",
+          { class: "how" },
+          h("li", null, `Günde ${ROUNDS} soru. Türkiye'de herkes için aynı.`),
+          h("li", null, `Her soruda ${ANSWER_MS / 1000} saniye. Listede olmayan cevapta tekrar dene.`),
+          h("li", null, "Nadir cevaplar çok puan getirir. Bariz olanlar yüzeyde kalır."),
+          h("li", null, "“Bunu kimse bilmez” dediğin cevabı herkes biliyor olabilir. 🤡"),
+          h("li", null, `Her puan 10 m. ${MAX_SCORE} puan = ${formatMeters(depthMeters(MAX_SCORE))}, hendek tabanı.`),
+          h("li", null, "Günde bir dalış. İkinci şans yok."),
+        ),
+        h(
+          "ul",
+          { class: "tier-legend" },
+          TIERS.map((t) => h("li", { class: `tier-${t.id}` }, h("span", { "aria-hidden": "true" }, t.emoji), ` ${t.label} `, h("b", null, t.points))),
+        ),
       ),
-      h(
-        "ul",
-        { class: "tier-legend" },
-        TIERS.map((t) => h("li", null, h("span", { "aria-hidden": "true" }, t.emoji), ` ${t.label} `, h("b", null, t.points))),
-      ),
-    ),
-    h(
-      "div",
-      { class: "actions" },
+      h("details", { class: "px-details" }, h("summary", null, "İSTATİSTİKLER"), statsBody(today)),
       primary,
-      h("p", { class: "muted" }, `Dalış #${today} · ${formatDate(diveDate(today))} · sonraki dalışa `, countdown()),
-      h("div", { class: "actions-row" }, button("Arşiv", archive), button("Pratik ∞", () => play({ kind: "practice" }))),
+      h(
+        "div",
+        { class: "home-row" },
+        h("span", { class: "dive-no" }, `DALIŞ #${today} · sonraki `, countdown()),
+        h("div", { class: "home-links" }, button("ARŞİV ⟲", archive), button("PRATİK ∞", () => play({ kind: "practice" }))),
+      ),
+      h("p", { class: "footer" }, "Krillion'dan esinlenmiştir · reklam yok · skorların sadece bu cihazda"),
     ),
-    statsPanel(today),
-    h("footer", { class: "footer muted" }, "Krillion'dan esinlenmiştir. Reklam yok, hesap yok; skorların sadece bu cihazda."),
   );
 }
 
-function formatDate(iso: string): string {
-  return new Date(`${iso}T12:00:00Z`).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-}
-
 function play(mode: Mode): void {
-  leave();
+  leave("game");
   if (mode.kind === "practice") {
     const prompts = randomPrompts(POOL);
-    current = new Game(app, sea, "Pratik", prompts, [], {
+    current = new Game(app, scene, prompts, [], {
       onOpen() {},
       onResult() {},
       onDone: (results) => renderSummary(mode, prompts, results),
@@ -159,7 +173,7 @@ function play(mode: Mode): void {
     summary(mode);
     return;
   }
-  current = new Game(app, sea, `Dalış #${mode.dive}`, prompts, rec.results, {
+  current = new Game(app, scene, prompts, rec.results, {
     onOpen: (i) => store.openRound(rec, i),
     onResult: (r) => store.recordRound(rec, r),
     onDone: () => summary(mode),
@@ -176,50 +190,60 @@ function summary(mode: { kind: "daily" | "archive"; dive: number }): void {
 }
 
 function renderSummary(mode: Mode, prompts: readonly PromptWithPack[], results: readonly RoundResult[]): void {
-  leave();
+  leave("scroll");
   const score = results.reduce((sum, r) => sum + r.points, 0);
   const meters = depthMeters(score);
-  sea.show(true);
-  sea.setDepth(meters);
+  scene.setPlayer(meters, 0);
+  scene.focus(meters, 0.3, 900);
+  const hud = new Hud(results.length || ROUNDS);
+  hud.update(results, null, 0);
 
   const shareBtn =
     mode.kind === "practice"
       ? null
-      : button("Paylaş", async () => {
-          const text = shareText(mode.dive, results, location.origin + location.pathname);
-          const coarse = matchMedia("(pointer: coarse)").matches;
-          try {
-            if (coarse && navigator.share) await navigator.share({ text });
-            else {
-              await navigator.clipboard.writeText(text);
-              shareBtn!.textContent = "Kopyalandı ✓";
+      : button(
+          "PAYLAŞ",
+          async () => {
+            const text = shareText(mode.dive, results, location.origin + location.pathname);
+            try {
+              if (matchMedia("(pointer: coarse)").matches && navigator.share) await navigator.share({ text });
+              else {
+                await navigator.clipboard.writeText(text);
+                shareBtn!.textContent = "KOPYALANDI ✓";
+              }
+            } catch {
+              // Paylaşım iptal edildi.
             }
-          } catch {
-            // Paylaşım iptal edildi.
-          }
-        }, "btn btn-primary");
+          },
+          "btn-dive btn-share",
+        );
 
   app.replaceChildren(
+    hud.el,
     h(
       "section",
-      { class: "card summary" },
-      h("p", { class: "eyebrow" }, mode.kind === "practice" ? "Pratik dalış" : `Dalış #${mode.dive} · ${formatDate(diveDate(mode.dive))}`),
+      { class: "px-panel summary enter" },
+      h("p", { class: "prompt-label" }, mode.kind === "practice" ? "PRATİK DALIŞ" : `DALIŞ #${mode.dive} · ${formatDate(diveDate(mode.dive)).toLocaleUpperCase("tr")}`),
       h("p", { class: "summary-score" }, score, h("small", null, ` / ${MAX_SCORE}`)),
       h("p", { class: "summary-depth" }, formatMeters(meters)),
       h("p", { class: "summary-verdict" }, verdict(score)),
-      h("p", { class: "summary-grid", "aria-hidden": "true" }, results.map((r) => (r.tier ? TIER_BY_ID[r.tier].emoji : MISS_EMOJI)).join("")),
       h(
         "div",
-        { class: "actions-row" },
+        { class: "squares squares-lg", "aria-hidden": "true" },
+        results.map((r) => h("i", { class: `sq tier-${r.tier ?? "miss"}` })),
+      ),
+      h(
+        "div",
+        { class: "summary-actions" },
         shareBtn,
-        mode.kind === "practice" ? button("Yeniden dal ∞", () => play({ kind: "practice" }), "btn") : null,
-        button("Ana sayfa", home),
+        mode.kind === "practice" ? button("YENİDEN DAL ∞", () => play({ kind: "practice" })) : button("ARŞİV ⟲", archive),
+        button("ANA SAYFA", home),
       ),
     ),
     h(
       "section",
-      { class: "card rounds" },
-      h("h2", null, "Cevaplar"),
+      { class: "px-panel rounds" },
+      h("h2", { class: "prompt-label" }, "CEVAPLAR"),
       prompts.map((p) => roundRow(p, results.find((r) => r.promptId === p.id))),
     ),
   );
@@ -229,11 +253,11 @@ function roundRow(prompt: PromptWithPack, r: RoundResult | undefined): HTMLEleme
   const tier = r?.tier ? TIER_BY_ID[r.tier] : null;
   return h(
     "details",
-    { class: "round" },
+    { class: `round tier-${r?.tier ?? "miss"}` },
     h(
       "summary",
       null,
-      h("span", { class: "round-emoji", "aria-hidden": "true" }, tier?.emoji ?? MISS_EMOJI),
+      h("i", { class: `sq tier-${r?.tier ?? "miss"}` }),
       h(
         "span",
         { class: "round-main" },
@@ -241,35 +265,28 @@ function roundRow(prompt: PromptWithPack, r: RoundResult | undefined): HTMLEleme
         h(
           "span",
           { class: "round-answer" },
-          !r ? "—" : r.answerName ? `${r.answerName} · ${tier!.label}` : r.timedOut ? "Süre doldu" : `“${r.input}” · listede yok`,
+          !r ? "—" : r.answerName ? `${r.answerName} · ${tier!.label}` : r.input ? `“${r.input}” · listede yok` : "süre doldu",
         ),
       ),
-      h("span", { class: "round-points" }, `+${r?.points ?? 0}`),
+      h("b", { class: "round-points" }, `+${r?.points ?? 0}`),
     ),
     h(
       "div",
       { class: "round-body" },
       answersByTier(prompt)
         .filter((g) => g.names.length)
-        .map((g) =>
-          h(
-            "div",
-            { class: `answer-group tier-${g.tier.id}` },
-            h("h3", null, `${g.tier.emoji} ${g.tier.label} · ${g.tier.points}`),
-            h("p", null, g.names.join(", ")),
-          ),
-        ),
+        .map((g) => h("div", { class: `answer-group tier-${g.tier.id}` }, h("h3", null, `${g.tier.emoji} ${g.tier.label.toLocaleUpperCase("tr")} · ${g.tier.points}`), h("p", null, g.names.join(", ")))),
       r && !r.answerName && r.input
-        ? h("a", { class: "link-quiet", href: reportUrl(prompt, r.input), target: "_blank", rel: "noopener" }, "“" + r.input + "” kabul edilmeliydi →")
+        ? h("a", { class: "link-quiet", href: reportUrl(prompt, r.input), target: "_blank", rel: "noopener" }, `“${r.input}” kabul edilmeliydi →`)
         : null,
     ),
   );
 }
 
 function archive(): void {
-  leave();
-  sea.show(false);
-  sea.setDepth(0);
+  leave("scroll");
+  scene.setPlayer(0, 0);
+  scene.focus(0, 0.25, 900);
   const today = diveNumber(new Date());
   const items: HTMLElement[] = [];
   for (let n = today; n >= 1; n--) {
@@ -279,21 +296,23 @@ function archive(): void {
       h(
         "li",
         null,
-        button(`#${n} · ${formatDate(diveDate(n))} · ${label}`, () =>
-          rec?.finished ? summary({ kind: rec.archive ? "archive" : "daily", dive: n }) : play({ kind: n === today ? "daily" : "archive", dive: n }),
-        "btn btn-list"),
+        button(
+          `#${n} · ${formatDate(diveDate(n))} · ${label}`,
+          () => (rec?.finished ? summary({ kind: rec.archive ? "archive" : "daily", dive: n }) : play({ kind: n === today ? "daily" : "archive", dive: n })),
+          "btn-px btn-list",
+        ),
       ),
     );
   }
   app.replaceChildren(
     h(
       "section",
-      { class: "card" },
-      h("h2", null, "Arşiv"),
+      { class: "px-panel archive enter" },
+      h("h2", { class: "prompt-label" }, "ARŞİV"),
       h("p", { class: "muted" }, "Kaçırdığın dalışları ücretsiz oyna. Arşiv dalışları seriyi etkilemez."),
       h("ul", { class: "archive-list" }, items),
+      button("ANA SAYFA", home),
     ),
-    h("div", { class: "actions" }, button("Ana sayfa", home)),
   );
 }
 

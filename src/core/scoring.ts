@@ -53,17 +53,21 @@ export interface Landmark {
 export const LANDMARKS: readonly Landmark[] = [
   { meters: 25, text: "Kaş'ın batık Dakota uçağı" },
   { meters: 50, text: "Uluburun batığı · MÖ 14. yüzyıl" },
+  { meters: 100, text: "ışık solmaya başlar" },
   { meters: 150, text: "Karadeniz'de oksijen burada biter" },
   { meters: 200, text: "alacakaranlık bölgesi başlar" },
   { meters: 332, text: "en derin tüplü dalış rekoru" },
+  { meters: 660, text: "basınç: yüzeyin 67 katı" },
   { meters: 1_000, text: "GECE YARISI BÖLGESİ" },
   { meters: 1_300, text: "Marmara'nın dibi" },
+  { meters: 1_600, text: "fener balığı bölgesi" },
   { meters: 2_212, text: "Karadeniz'in en derin noktası" },
+  { meters: 3_000, text: "su 2 °C ve zifiri karanlık" },
   { meters: 3_800, text: "Titanik burada yatıyor" },
   { meters: 4_000, text: "ABİSAL BÖLGE" },
   { meters: 5_267, text: "Akdeniz'in dibi · Calypso Derinliği" },
-  { meters: 6_000, text: "HADAL BÖLGE" },
-  { meters: 7_000, text: "hendek tabanı · kusursuz dalış" },
+  { meters: 6_000, text: "HADAL BÖLGE · adını Hades'ten alır" },
+  { meters: 7_000, text: "hendek tabanı · kusursuz dalış burada biter" },
 ];
 
 export function formatMeters(m: number): string {
