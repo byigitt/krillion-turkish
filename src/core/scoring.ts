@@ -52,7 +52,6 @@ export interface Landmark {
 /** Derinlik göstergesindeki işaretler; Türk denizlerinden gerçek referanslar. */
 export const LANDMARKS: readonly Landmark[] = [
   { meters: 25, text: "Kaş'ın batık Dakota uçağı" },
-  { meters: 40, text: "tüplü dalışta tavsiye edilen sınır" },
   { meters: 50, text: "Uluburun batığı · MÖ 14. yüzyıl" },
   { meters: 150, text: "Karadeniz'de oksijen burada biter" },
   { meters: 200, text: "alacakaranlık bölgesi başlar" },

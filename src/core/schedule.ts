@@ -4,7 +4,7 @@ import { ROUNDS } from "./scoring.ts";
 
 export const TIME_ZONE = "Europe/Istanbul";
 /** Dalış #1'in İstanbul tarihi. */
-export const LAUNCH_DATE = "2026-12-01";
+export const LAUNCH_DATE = "2026-11-30";
 const DAY_MS = 86_400_000;
 
 const dateFormat = new Intl.DateTimeFormat("en-CA", {

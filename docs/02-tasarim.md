@@ -97,7 +97,7 @@ Doğrulayıcı kuralları: her soruda **tam bir** `hamsilyon`; en az bir `plankt
 
 ### Günlük seçim
 
-- `dalış no = İstanbul takvim günü − 2026-12-01 + 1` (dalış #1 = 1 Aralık 2026).
+- `dalış no = İstanbul takvim günü − 2026-11-30 + 1` (dalış #1 = 30 Kasım 2026).
 - Program **commit'lenen** `src/data/schedule.json` dosyasında: `[["il","padisah",…7 id], …]`, indis = dalış no − 1.
 - `pnpm schedule` betiği programı uzatır: henüz programda olmayan soruları tohumlu karıştırır, kategori çeşitliliğini gözeterek 7'şerli günlere ekler. **Var olan günlere asla dokunmaz** → yeni soru eklemek geçmiş/gelecek dalışları değiştirmez, arşiv sabit kalır.
 - Program biterse yedek: tüm havuzdan dalış numarasıyla tohumlanmış seçim (içerik eklenene kadar oyun durmaz).
