@@ -1,0 +1,2521 @@
+{
+  "pack": "mutfak",
+  "title": "Mutfak",
+  "prompts": [
+    {
+      "id": "mutfak-tatli",
+      "text": "Bir Türk tatlısı söyle",
+      "hint": "(geleneksel tatlı)",
+      "answers": [
+        {
+          "name": "Baklava",
+          "tier": "plankton"
+        },
+        {
+          "name": "Künefe",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sütlaç",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kazandibi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Revani",
+          "tier": "plankton"
+        },
+        {
+          "name": "Aşure",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Höşmerim",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Tavuk göğsü",
+          "tier": "suru"
+        },
+        {
+          "name": "Kadayıf",
+          "tier": "suru"
+        },
+        {
+          "name": "Şekerpare",
+          "tier": "suru"
+        },
+        {
+          "name": "Lokma",
+          "tier": "suru"
+        },
+        {
+          "name": "Tulumba",
+          "tier": "suru"
+        },
+        {
+          "name": "Güllaç",
+          "tier": "suru"
+        },
+        {
+          "name": "Helva",
+          "tier": "suru"
+        },
+        {
+          "name": "Muhallebi",
+          "tier": "suru"
+        },
+        {
+          "name": "Keşkül",
+          "tier": "suru"
+        },
+        {
+          "name": "İrmik helvası",
+          "tier": "suru"
+        },
+        {
+          "name": "Un helvası",
+          "tier": "suru"
+        },
+        {
+          "name": "Kemalpaşa",
+          "tier": "suru"
+        },
+        {
+          "name": "Supangle",
+          "tier": "suru"
+        },
+        {
+          "name": "Trileçe",
+          "tier": "suru"
+        },
+        {
+          "name": "Ayva tatlısı",
+          "tier": "suru"
+        },
+        {
+          "name": "Kabak tatlısı",
+          "tier": "suru"
+        },
+        {
+          "name": "Zerde",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hurma tatlısı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tel kadayıf",
+          "tier": "nadir"
+        },
+        {
+          "name": "Burma kadayıf",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ekmek kadayıfı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dilber dudağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hanım göbeği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Vezir parmağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Saray lokması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bülbül yuvası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fıstık sarması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Katmer",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şöbiyet",
+          "tier": "nadir"
+        },
+        {
+          "name": "Peynir helvası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Su muhallebisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cevizli sucuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pestil",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kalburabastı",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Taş kadayıf",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Paluze",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pelte",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Haytalı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cezerye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaygana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kazan helvası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Köme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sakızlı muhallebi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peynir tatlısı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lor tatlısı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tahinli pide",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Laz böreği",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-corba",
+      "text": "Bir çorba çeşidi söyle",
+      "answers": [
+        {
+          "name": "Mercimek çorbası",
+          "aliases": [
+            "Mercimek"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Ezogelin",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tarhana",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yayla çorbası",
+          "aliases": [
+            "Yayla"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Beyran",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Kelle paça",
+          "aliases": [
+            "Paça"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "İşkembe çorbası",
+          "aliases": [
+            "İşkembe"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Domates çorbası",
+          "aliases": [
+            "Domates"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Tavuk suyu çorbası",
+          "aliases": [
+            "Tavuk suyu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Şehriye çorbası",
+          "aliases": [
+            "Şehriye"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Düğün çorbası",
+          "tier": "suru"
+        },
+        {
+          "name": "Mantar çorbası",
+          "tier": "suru"
+        },
+        {
+          "name": "Toyga çorbası",
+          "tier": "suru"
+        },
+        {
+          "name": "Analı kızlı",
+          "tier": "suru"
+        },
+        {
+          "name": "Sebze çorbası",
+          "tier": "suru"
+        },
+        {
+          "name": "Kremalı mantar",
+          "tier": "suru"
+        },
+        {
+          "name": "Lebeniye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arabaşı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Balık çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Un çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bulgur çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Erişte çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yüksük çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sulu köfte",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ekşili köfte",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kesme çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hamsi çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Börülce çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pancar çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mısır çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pirinç çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nohut çorbası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tutmaç",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Lapa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mahluta",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Firik çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keledoş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dövme çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuru fasulye çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ovmaç çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hıngel çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tirit çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kabak çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Isırgan çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madımak çorbası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mıhlama çorbası",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-kahvalti",
+      "text": "Kahvaltı sofrasında olan bir şey söyle",
+      "hint": "(yiyecek ya da içecek)",
+      "answers": [
+        {
+          "name": "Peynir",
+          "tier": "plankton"
+        },
+        {
+          "name": "Zeytin",
+          "tier": "plankton"
+        },
+        {
+          "name": "Domates",
+          "tier": "plankton"
+        },
+        {
+          "name": "Salatalık",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yumurta",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çay",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kuymak",
+          "aliases": [
+            "Mıhlama"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Bal",
+          "tier": "suru"
+        },
+        {
+          "name": "Kaymak",
+          "tier": "suru"
+        },
+        {
+          "name": "Reçel",
+          "tier": "suru"
+        },
+        {
+          "name": "Tereyağı",
+          "tier": "suru"
+        },
+        {
+          "name": "Sucuk",
+          "tier": "suru"
+        },
+        {
+          "name": "Menemen",
+          "tier": "suru"
+        },
+        {
+          "name": "Simit",
+          "tier": "suru"
+        },
+        {
+          "name": "Ekmek",
+          "tier": "suru"
+        },
+        {
+          "name": "Pekmez",
+          "tier": "suru"
+        },
+        {
+          "name": "Tahin",
+          "tier": "suru"
+        },
+        {
+          "name": "Biber",
+          "tier": "suru"
+        },
+        {
+          "name": "Haşlanmış yumurta",
+          "tier": "suru"
+        },
+        {
+          "name": "Sahanda yumurta",
+          "tier": "suru"
+        },
+        {
+          "name": "Pişi",
+          "tier": "suru"
+        },
+        {
+          "name": "Gözleme",
+          "tier": "suru"
+        },
+        {
+          "name": "Poğaça",
+          "tier": "suru"
+        },
+        {
+          "name": "Börek",
+          "tier": "suru"
+        },
+        {
+          "name": "Çökelek",
+          "tier": "suru"
+        },
+        {
+          "name": "Kaşar",
+          "tier": "suru"
+        },
+        {
+          "name": "Acuka",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tahin pekmez",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fındık ezmesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tulum peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Patates kızartması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pastırma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kavut",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sigara böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muhammara",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ceviz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Maydanoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yeşillik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Roka",
+          "tier": "nadir"
+        },
+        {
+          "name": "Krep",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çılbır",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Kete",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cimcik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hellim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ot peyniri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Murtuğa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pekmezli tahin helvası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bazlama",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tereyağlı bal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zahter",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yeşil zeytin kırması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çörek otu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Söğüş",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-meze",
+      "text": "Bir meze söyle",
+      "answers": [
+        {
+          "name": "Haydari",
+          "tier": "plankton"
+        },
+        {
+          "name": "Acılı ezme",
+          "aliases": [
+            "Ezme"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Humus",
+          "tier": "plankton"
+        },
+        {
+          "name": "Cacık",
+          "tier": "plankton"
+        },
+        {
+          "name": "Patlıcan salatası",
+          "tier": "plankton"
+        },
+        {
+          "name": "Fava",
+          "tier": "plankton"
+        },
+        {
+          "name": "Muhammara",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Şakşuka",
+          "tier": "suru"
+        },
+        {
+          "name": "Babagannuş",
+          "tier": "suru"
+        },
+        {
+          "name": "Atom",
+          "tier": "suru"
+        },
+        {
+          "name": "Rus salatası",
+          "tier": "suru"
+        },
+        {
+          "name": "Deniz börülcesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Barbunya pilaki",
+          "tier": "suru"
+        },
+        {
+          "name": "Zeytinyağlı yaprak sarma",
+          "aliases": [
+            "Yaprak sarma"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Midye dolma",
+          "tier": "suru"
+        },
+        {
+          "name": "Topik",
+          "tier": "suru"
+        },
+        {
+          "name": "Lakerda",
+          "tier": "suru"
+        },
+        {
+          "name": "Çiğ köfte",
+          "tier": "suru"
+        },
+        {
+          "name": "Tarama",
+          "tier": "suru"
+        },
+        {
+          "name": "Köpoğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Arnavut ciğeri",
+          "tier": "suru"
+        },
+        {
+          "name": "Girit ezmesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kısır",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fırında patlıcan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Semizotu salatası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Közlenmiş biber",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ahtapot salatası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Levrek marin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çerkez tavuğu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mücver",
+          "tier": "nadir"
+        },
+        {
+          "name": "Enginar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Turşu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Beyaz peynir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kavun",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeytinyağlı fasulye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Patlıcan kızartması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tarator",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Ançüez",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abugannuş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pancar salatası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şevketi bostan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Turp otu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İmam bayıldı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızartma kabak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sirkeli kabak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lahana turşusu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırma zeytin",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-sokak",
+      "text": "Bir sokak lezzeti söyle",
+      "answers": [
+        {
+          "name": "Simit",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kokoreç",
+          "tier": "plankton"
+        },
+        {
+          "name": "Midye dolma",
+          "tier": "plankton"
+        },
+        {
+          "name": "Döner",
+          "tier": "plankton"
+        },
+        {
+          "name": "Islak hamburger",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tantuni",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Balık ekmek",
+          "tier": "suru"
+        },
+        {
+          "name": "Kumpir",
+          "tier": "suru"
+        },
+        {
+          "name": "Lahmacun",
+          "tier": "suru"
+        },
+        {
+          "name": "Gözleme",
+          "tier": "suru"
+        },
+        {
+          "name": "Çiğ köfte",
+          "tier": "suru"
+        },
+        {
+          "name": "Mısır",
+          "tier": "suru"
+        },
+        {
+          "name": "Kestane",
+          "tier": "suru"
+        },
+        {
+          "name": "Pide",
+          "tier": "suru"
+        },
+        {
+          "name": "Tavuk pilav",
+          "tier": "suru"
+        },
+        {
+          "name": "Nohut pilav",
+          "tier": "suru"
+        },
+        {
+          "name": "Dürüm",
+          "tier": "suru"
+        },
+        {
+          "name": "Midye tava",
+          "tier": "suru"
+        },
+        {
+          "name": "Pamuk şeker",
+          "tier": "suru"
+        },
+        {
+          "name": "Boza",
+          "tier": "suru"
+        },
+        {
+          "name": "Salep",
+          "tier": "suru"
+        },
+        {
+          "name": "Dondurma",
+          "tier": "suru"
+        },
+        {
+          "name": "Uykuluk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bici bici",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pişmaniye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Halka tatlı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çiğ köfte dürüm",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sucuk ekmek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Köfte ekmek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kelle",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şırdan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mumbar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gevrek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Boyoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kumru",
+          "tier": "nadir"
+        },
+        {
+          "name": "Söğüş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ciğer şiş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lokma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Macun şekeri",
+          "aliases": [
+            "Osmanlı macunu"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Koko",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Paçanga",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gözleme dürüm",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kağıt helva",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaynar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çıtır pide",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şambali",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mısır ekmeği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Patso",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çarşaf pide",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-kebap",
+      "text": "Bir kebap çeşidi söyle",
+      "answers": [
+        {
+          "name": "Adana kebap",
+          "aliases": [
+            "Adana"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Urfa kebap",
+          "aliases": [
+            "Urfa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "İskender",
+          "tier": "plankton"
+        },
+        {
+          "name": "Döner",
+          "tier": "plankton"
+        },
+        {
+          "name": "Şiş kebap",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kuyu kebabı",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Beyti",
+          "tier": "suru"
+        },
+        {
+          "name": "Ali Nazik",
+          "tier": "suru"
+        },
+        {
+          "name": "Testi kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Tandır",
+          "tier": "suru"
+        },
+        {
+          "name": "Cağ kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Patlıcan kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Çöp şiş",
+          "tier": "suru"
+        },
+        {
+          "name": "Tavuk şiş",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuzu şiş",
+          "tier": "suru"
+        },
+        {
+          "name": "Orman kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Hünkar beğendi",
+          "tier": "suru"
+        },
+        {
+          "name": "Fıstıklı kebap",
+          "tier": "suru"
+        },
+        {
+          "name": "Bursa kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tokat kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kağıt kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Talaş kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ciğer kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Simit kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Erik kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Soğan kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kiremitte kebap",
+          "tier": "nadir"
+        },
+        {
+          "name": "Halep işi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yoğurtlu kebap",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sac kavurma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tas kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaburga",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çökertme kebabı",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Kemalpaşa kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Terbiyeli kebap",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mangal kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tepsi kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elbasan tava",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saray kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Firik kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kebap Hasan Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kirde kebabı",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-borek",
+      "text": "Bir börek ya da hamur işi söyle",
+      "answers": [
+        {
+          "name": "Su böreği",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sigara böreği",
+          "tier": "plankton"
+        },
+        {
+          "name": "Gözleme",
+          "tier": "plankton"
+        },
+        {
+          "name": "Poğaça",
+          "tier": "plankton"
+        },
+        {
+          "name": "Pide",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mantı",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Kol böreği",
+          "tier": "suru"
+        },
+        {
+          "name": "Kıymalı börek",
+          "tier": "suru"
+        },
+        {
+          "name": "Ispanaklı börek",
+          "tier": "suru"
+        },
+        {
+          "name": "Patatesli börek",
+          "tier": "suru"
+        },
+        {
+          "name": "Lahmacun",
+          "tier": "suru"
+        },
+        {
+          "name": "Çiğ börek",
+          "tier": "suru"
+        },
+        {
+          "name": "Açma",
+          "tier": "suru"
+        },
+        {
+          "name": "Simit",
+          "tier": "suru"
+        },
+        {
+          "name": "Pişi",
+          "tier": "suru"
+        },
+        {
+          "name": "Katmer",
+          "tier": "suru"
+        },
+        {
+          "name": "Bazlama",
+          "tier": "suru"
+        },
+        {
+          "name": "Paçanga böreği",
+          "tier": "suru"
+        },
+        {
+          "name": "Tepsi böreği",
+          "tier": "suru"
+        },
+        {
+          "name": "Kalem böreği",
+          "tier": "suru"
+        },
+        {
+          "name": "Talaş böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Puf böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gül böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sarıyer böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kete",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mafiş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaşarlı börek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Etli ekmek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hingel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arnavut böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tatar böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yufka",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bükme",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sac böreği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çibörek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Boşnak böreği",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Kaytaz böreği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pırasalı börek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saray böreği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cızlak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bohça böreği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kesme börek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Haşhaşlı çörek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tahinli çörek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hamursuz",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-icecek",
+      "text": "Geleneksel bir Türk içeceği söyle",
+      "hint": "(alkolsüz)",
+      "answers": [
+        {
+          "name": "Ayran",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çay",
+          "tier": "plankton"
+        },
+        {
+          "name": "Türk kahvesi",
+          "aliases": [
+            "Kahve"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Şalgam",
+          "tier": "plankton"
+        },
+        {
+          "name": "Boza",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Salep",
+          "tier": "suru"
+        },
+        {
+          "name": "Şıra",
+          "tier": "suru"
+        },
+        {
+          "name": "Limonata",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuşburnu çayı",
+          "tier": "suru"
+        },
+        {
+          "name": "Ihlamur",
+          "tier": "suru"
+        },
+        {
+          "name": "Adaçayı",
+          "tier": "suru"
+        },
+        {
+          "name": "Şerbet",
+          "tier": "suru"
+        },
+        {
+          "name": "Kefir",
+          "tier": "suru"
+        },
+        {
+          "name": "Hoşaf",
+          "tier": "suru"
+        },
+        {
+          "name": "Menengiç kahvesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Dibek kahvesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Sade gazoz",
+          "tier": "suru"
+        },
+        {
+          "name": "Demirhindi şerbeti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gül şerbeti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Meyan şerbeti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sumak şerbeti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hardaliye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızılcık şerbeti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Vişne şurubu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ballı süt",
+          "tier": "nadir"
+        },
+        {
+          "name": "Papatya çayı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Elma çayı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kenger kahvesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mırra",
+          "tier": "nadir"
+        },
+        {
+          "name": "Osmanlı şerbeti",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Sübye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kımız",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kavut içeceği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dut şurubu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keçiboynuzu şerbeti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zencefilli şerbet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lohusa şerbeti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavşan kanı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çiğdem kahvesi",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-baharat",
+      "text": "Mutfakta kullanılan bir baharat söyle",
+      "answers": [
+        {
+          "name": "Pul biber",
+          "tier": "plankton"
+        },
+        {
+          "name": "Karabiber",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kimyon",
+          "tier": "plankton"
+        },
+        {
+          "name": "Nane",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kekik",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sumak",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Tarçın",
+          "tier": "suru"
+        },
+        {
+          "name": "İsot",
+          "tier": "suru"
+        },
+        {
+          "name": "Zencefil",
+          "tier": "suru"
+        },
+        {
+          "name": "Zerdeçal",
+          "tier": "suru"
+        },
+        {
+          "name": "Kırmızı biber",
+          "tier": "suru"
+        },
+        {
+          "name": "Yenibahar",
+          "tier": "suru"
+        },
+        {
+          "name": "Karanfil",
+          "tier": "suru"
+        },
+        {
+          "name": "Defne yaprağı",
+          "tier": "suru"
+        },
+        {
+          "name": "Kişniş",
+          "tier": "suru"
+        },
+        {
+          "name": "Çörek otu",
+          "tier": "suru"
+        },
+        {
+          "name": "Susam",
+          "tier": "suru"
+        },
+        {
+          "name": "Kakule",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muskat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Safran",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rezene",
+          "tier": "nadir"
+        },
+        {
+          "name": "Anason",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mahlep",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sarımsak tozu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Köri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Paprika",
+          "tier": "nadir"
+        },
+        {
+          "name": "Biberiye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fesleğen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Haşhaş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Vanilya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zahter",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çemen",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Damla sakızı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meyan kökü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kara kimyon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hardal tohumu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kebabiye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ardıç tohumu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pembe biber",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarhun",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-peynir",
+      "text": "Bir Türk peyniri söyle",
+      "answers": [
+        {
+          "name": "Beyaz peynir",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kaşar",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tulum peyniri",
+          "aliases": [
+            "Tulum"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Mihaliç peyniri",
+          "aliases": [
+            "Mihaliç"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Örgü peyniri",
+          "aliases": [
+            "Örgü"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Ezine peyniri",
+          "aliases": [
+            "Ezine"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Çökelek",
+          "tier": "suru"
+        },
+        {
+          "name": "Lor",
+          "tier": "suru"
+        },
+        {
+          "name": "Dil peyniri",
+          "tier": "suru"
+        },
+        {
+          "name": "Çerkez peyniri",
+          "tier": "suru"
+        },
+        {
+          "name": "Hellim",
+          "tier": "suru"
+        },
+        {
+          "name": "Otlu peynir",
+          "tier": "suru"
+        },
+        {
+          "name": "Kars gravyeri",
+          "aliases": [
+            "Gravyer"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kolot",
+          "tier": "suru"
+        },
+        {
+          "name": "Erzincan tulumu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Civil peyniri",
+          "aliases": [
+            "Civil",
+            "Cecil"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Abaza peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Divle obruk peyniri",
+          "aliases": [
+            "Divle"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaşkaval",
+          "tier": "nadir"
+        },
+        {
+          "name": "Taze kaşar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tel peynir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Keçi peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Koyun peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Testi peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kelle peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mengen peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Antakya küflü peyniri",
+          "aliases": [
+            "Sürk",
+            "Küflü peynir"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Deri peyniri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sepet peyniri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Minzi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malakan peyniri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayvalık kopanisti",
+          "aliases": [
+            "Kopanisti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Carra peyniri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kargı tulumu",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-sehir",
+      "text": "Adında bir şehir ya da yöre geçen bir yemek söyle",
+      "hint": "(Adana kebap, Bursa kebabı gibi)",
+      "answers": [
+        {
+          "name": "Adana kebap",
+          "aliases": [
+            "Adana"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Urfa kebap",
+          "aliases": [
+            "Urfa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "İnegöl köfte",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tekirdağ köftesi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kemalpaşa tatlısı",
+          "aliases": [
+            "Kemalpaşa"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Bursa kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Tokat kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Akçaabat köftesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Sivas köftesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Kayseri mantısı",
+          "tier": "suru"
+        },
+        {
+          "name": "Antep lahmacunu",
+          "tier": "suru"
+        },
+        {
+          "name": "Trabzon ekmeği",
+          "tier": "suru"
+        },
+        {
+          "name": "Diyarbakır kaburga dolması",
+          "tier": "suru"
+        },
+        {
+          "name": "Sultanahmet köftesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Ezine peyniri",
+          "tier": "suru"
+        },
+        {
+          "name": "Erzincan tulumu",
+          "tier": "suru"
+        },
+        {
+          "name": "Kars gravyeri",
+          "tier": "suru"
+        },
+        {
+          "name": "İzmir köfte",
+          "tier": "nadir"
+        },
+        {
+          "name": "Afyon sucuğu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kayseri pastırması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Maraş dondurması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Edirne ciğeri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hatay künefesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sinop mantısı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tavas pidesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karadeniz pidesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akhisar köftesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Islama köfte",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırşehir kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Halep işi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Isparta kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elbasan tava",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arnavut ciğeri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çerkez tavuğu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beypazarı kurusu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tire köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gaziantep yuvalaması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malatya kağıt kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bolu köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bafra pidesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ankara tava",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-balik",
+      "text": "Türkiye'de yenen bir balık söyle",
+      "answers": [
+        {
+          "name": "Hamsi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Levrek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çipura",
+          "tier": "plankton"
+        },
+        {
+          "name": "Alabalık",
+          "tier": "plankton"
+        },
+        {
+          "name": "Palamut",
+          "tier": "plankton"
+        },
+        {
+          "name": "İnci kefali",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Lüfer",
+          "tier": "suru"
+        },
+        {
+          "name": "Mezgit",
+          "tier": "suru"
+        },
+        {
+          "name": "İstavrit",
+          "tier": "suru"
+        },
+        {
+          "name": "Sardalya",
+          "tier": "suru"
+        },
+        {
+          "name": "Barbunya",
+          "tier": "suru"
+        },
+        {
+          "name": "Kalkan",
+          "tier": "suru"
+        },
+        {
+          "name": "Uskumru",
+          "tier": "suru"
+        },
+        {
+          "name": "Kefal",
+          "tier": "suru"
+        },
+        {
+          "name": "Çinekop",
+          "tier": "suru"
+        },
+        {
+          "name": "Somon",
+          "tier": "suru"
+        },
+        {
+          "name": "Tekir",
+          "tier": "suru"
+        },
+        {
+          "name": "Sazan",
+          "tier": "suru"
+        },
+        {
+          "name": "Kılıç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Orfoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lahoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mercan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fangri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sinagrit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karagöz",
+          "tier": "nadir"
+        },
+        {
+          "name": "İsparoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kolyoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sarıkanat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Torik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dil balığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gümüş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zargana",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırlangıç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Trança",
+          "tier": "nadir"
+        },
+        {
+          "name": "İzmarit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yayın",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lagos",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Eşkina",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Minakop",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gelincik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mersin balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İskorpit",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lipsoz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tirsi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kupez",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaya balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hani",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kömürcü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mırmır",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarpan",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "mutfak-yoresel",
+      "text": "Bir yöresel Türk yemeği söyle",
+      "hint": "(ana yemek)",
+      "answers": [
+        {
+          "name": "Kuru fasulye",
+          "tier": "plankton"
+        },
+        {
+          "name": "Karnıyarık",
+          "tier": "plankton"
+        },
+        {
+          "name": "İmam bayıldı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mantı",
+          "tier": "plankton"
+        },
+        {
+          "name": "İçli köfte",
+          "tier": "plankton"
+        },
+        {
+          "name": "Lahmacun",
+          "tier": "plankton"
+        },
+        {
+          "name": "Keşkek",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Etli ekmek",
+          "tier": "suru"
+        },
+        {
+          "name": "Hünkar beğendi",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuzu tandır",
+          "tier": "suru"
+        },
+        {
+          "name": "Hamsili pilav",
+          "tier": "suru"
+        },
+        {
+          "name": "Kayseri mantısı",
+          "tier": "suru"
+        },
+        {
+          "name": "Testi kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Ali Nazik",
+          "tier": "suru"
+        },
+        {
+          "name": "İskender",
+          "tier": "suru"
+        },
+        {
+          "name": "Çiğ köfte",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuymak",
+          "tier": "suru"
+        },
+        {
+          "name": "Yaprak sarma",
+          "tier": "suru"
+        },
+        {
+          "name": "Musakka",
+          "tier": "suru"
+        },
+        {
+          "name": "Tas kebabı",
+          "tier": "suru"
+        },
+        {
+          "name": "Analı kızlı",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuzu kapama",
+          "tier": "nadir"
+        },
+        {
+          "name": "Siron",
+          "tier": "nadir"
+        },
+        {
+          "name": "Oruk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yuvalama",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mıhlama",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaburga dolması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Beyran",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kelle paça",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hingel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tirit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Erişte",
+          "tier": "nadir"
+        },
+        {
+          "name": "Etli yaprak sarma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lahana dolması",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaygana",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fellah köftesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çökertme kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hamsikoli",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madımak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Batırık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kesme makarna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pirpirim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kıbe mumbar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sırık kebabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kurutlu bulgur",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Perde pilavı",
+          "tier": "hamsilyon"
+        }
+      ]
+    }
+  ]
+}

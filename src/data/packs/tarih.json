@@ -1,0 +1,2946 @@
+{
+  "pack": "tarih",
+  "title": "Tarih",
+  "prompts": [
+    {
+      "id": "tarih-padisah",
+      "text": "Bir Osmanlı padişahı söyle",
+      "hint": "36 padişahtan biri",
+      "answers": [
+        {
+          "name": "II. Mehmed",
+          "aliases": [
+            "Fatih",
+            "Fatih Sultan Mehmet",
+            "Fatih Sultan Mehmed"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "I. Süleyman",
+          "aliases": [
+            "Kanuni",
+            "Kanuni Sultan Süleyman"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "I. Selim",
+          "aliases": [
+            "Yavuz",
+            "Yavuz Sultan Selim"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Osman Gazi",
+          "aliases": [
+            "Osman Bey",
+            "I. Osman"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "II. Abdülhamid",
+          "aliases": [
+            "Abdülhamit",
+            "Abdülhamid",
+            "II. Abdülhamit"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "VI. Mehmed",
+          "aliases": [
+            "Vahdettin",
+            "Vahdeddin",
+            "Mehmed Vahdeddin"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "İbrahim",
+          "aliases": [
+            "Deli İbrahim",
+            "Sultan İbrahim"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Orhan Gazi",
+          "aliases": [
+            "Orhan Bey"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "I. Bayezid",
+          "aliases": [
+            "Yıldırım Bayezid",
+            "Yıldırım Beyazıt"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "IV. Murad",
+          "tier": "suru"
+        },
+        {
+          "name": "II. Mahmud",
+          "aliases": [
+            "II. Mahmut"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Abdülaziz",
+          "tier": "suru"
+        },
+        {
+          "name": "III. Selim",
+          "tier": "suru"
+        },
+        {
+          "name": "II. Osman",
+          "aliases": [
+            "Genç Osman"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "I. Murad",
+          "aliases": [
+            "Murad Hüdavendigar"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "II. Murad",
+          "tier": "nadir"
+        },
+        {
+          "name": "II. Bayezid",
+          "aliases": [
+            "II. Beyazıt"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "I. Mehmed",
+          "aliases": [
+            "Çelebi Mehmed",
+            "Çelebi Mehmet"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "II. Selim",
+          "aliases": [
+            "Sarı Selim"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Abdülmecid",
+          "aliases": [
+            "Abdülmecit"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "V. Mehmed",
+          "aliases": [
+            "Mehmed Reşad",
+            "Mehmet Reşat",
+            "Reşat"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "IV. Mehmed",
+          "aliases": [
+            "Avcı Mehmed",
+            "Avcı Mehmet"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "I. Mustafa",
+          "aliases": [
+            "Deli Mustafa"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "I. Ahmed",
+          "aliases": [
+            "Sultan Ahmet"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "III. Murad",
+          "tier": "nadir"
+        },
+        {
+          "name": "III. Mehmed",
+          "tier": "dipavi"
+        },
+        {
+          "name": "V. Murad",
+          "tier": "dipavi"
+        },
+        {
+          "name": "II. Süleyman",
+          "tier": "dipavi"
+        },
+        {
+          "name": "II. Ahmed",
+          "tier": "dipavi"
+        },
+        {
+          "name": "II. Mustafa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "III. Ahmed",
+          "tier": "dipavi"
+        },
+        {
+          "name": "I. Mahmud",
+          "tier": "dipavi"
+        },
+        {
+          "name": "III. Osman",
+          "tier": "dipavi"
+        },
+        {
+          "name": "III. Mustafa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "I. Abdülhamid",
+          "aliases": [
+            "I. Abdülhamit"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "IV. Mustafa",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-turk-devleti",
+      "text": "Tarihteki bir Türk devletini söyle",
+      "hint": "Cumhurbaşkanlığı forsundaki 16 devlet ve diğerleri",
+      "answers": [
+        {
+          "name": "Osmanlı İmparatorluğu",
+          "aliases": [
+            "Osmanlı",
+            "Osmanlı Devleti"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Göktürkler",
+          "aliases": [
+            "Göktürk",
+            "Köktürk",
+            "Göktürk Kağanlığı"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Büyük Selçuklu Devleti",
+          "aliases": [
+            "Büyük Selçuklu",
+            "Selçuklu"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Anadolu Selçuklu Devleti",
+          "aliases": [
+            "Türkiye Selçuklu Devleti",
+            "Anadolu Selçuklu"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Asya Hun İmparatorluğu",
+          "aliases": [
+            "Büyük Hun İmparatorluğu",
+            "Hunlar",
+            "Asya Hun"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Babür İmparatorluğu",
+          "aliases": [
+            "Babür",
+            "Babürlüler"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Altın Orda Devleti",
+          "aliases": [
+            "Altın Orda"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Uygurlar",
+          "aliases": [
+            "Uygur Kağanlığı",
+            "Uygur"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Avrupa Hun İmparatorluğu",
+          "aliases": [
+            "Avrupa Hunları",
+            "Avrupa Hun"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Timur İmparatorluğu",
+          "aliases": [
+            "Timurlular",
+            "Büyük Timur İmparatorluğu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Karahanlılar",
+          "aliases": [
+            "Karahanlı Devleti"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Gazneliler",
+          "aliases": [
+            "Gazneli Devleti"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Harzemşahlar",
+          "aliases": [
+            "Harzemşahlar Devleti",
+            "Harezmşahlar"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Avar Kağanlığı",
+          "aliases": [
+            "Avarlar"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Hazar Kağanlığı",
+          "aliases": [
+            "Hazarlar"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Akhunlar",
+          "aliases": [
+            "Eftalitler",
+            "Ak Hun İmparatorluğu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Tolunoğulları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akkoyunlular",
+          "aliases": [
+            "Akkoyunlu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Karakoyunlular",
+          "aliases": [
+            "Karakoyunlu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Memlükler",
+          "aliases": [
+            "Memlük Devleti",
+            "Memluklar"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "İhşidiler",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kıpçaklar",
+          "aliases": [
+            "Kumanlar"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Peçenekler",
+          "tier": "nadir"
+        },
+        {
+          "name": "Oğuz Yabgu Devleti",
+          "aliases": [
+            "Oğuzlar"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırgızlar",
+          "aliases": [
+            "Kırgız Kağanlığı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırım Hanlığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kazan Hanlığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Safeviler",
+          "aliases": [
+            "Safevi Devleti"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Tuna Bulgarları",
+          "aliases": [
+            "Tuna Bulgar Devleti"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "İdil Bulgarları",
+          "aliases": [
+            "İdil Bulgar Devleti",
+            "Volga Bulgarları"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türgişler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karluklar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sabarlar",
+          "aliases": [
+            "Sabirler"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kutluk Devleti",
+          "aliases": [
+            "II. Göktürk Devleti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Astrahan Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sibir Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kasım Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çağatay Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Delhi Türk Sultanlığı",
+          "aliases": [
+            "Delhi Sultanlığı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eyyubiler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadı Burhaneddin Devleti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şirvanşahlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hive Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hokand Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Buhara Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zengiler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Afşarlar",
+          "aliases": [
+            "Afşar Hanedanı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaçarlar",
+          "aliases": [
+            "Kaçar Hanedanı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Danişmentliler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Artuklular",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saltuklular",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mengücekliler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karamanoğulları",
+          "aliases": [
+            "Karamanoğlu Beyliği"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Germiyanoğulları",
+          "aliases": [
+            "Germiyan Beyliği"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aydınoğulları",
+          "aliases": [
+            "Aydınoğlu Beyliği"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dulkadiroğulları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ramazanoğulları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Candaroğulları",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-selcuklu",
+      "text": "Bir Selçuklu sultanı söyle",
+      "hint": "Büyük Selçuklu veya Anadolu Selçuklu",
+      "answers": [
+        {
+          "name": "Alparslan",
+          "aliases": [
+            "Alp Arslan"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Tuğrul Bey",
+          "aliases": [
+            "Tuğrul",
+            "Tuğrul Beg"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Melikşah",
+          "aliases": [
+            "Sultan Melikşah"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "I. Alaeddin Keykubad",
+          "aliases": [
+            "Alaeddin Keykubat",
+            "Alâeddin Keykubad"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "I. Kılıç Arslan",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Sencer",
+          "aliases": [
+            "Sultan Sencer",
+            "Ahmed Sencer"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Süleyman Şah",
+          "aliases": [
+            "I. Süleyman Şah",
+            "Kutalmışoğlu Süleyman"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "II. Kılıç Arslan",
+          "tier": "suru"
+        },
+        {
+          "name": "II. Gıyaseddin Keyhüsrev",
+          "aliases": [
+            "Keyhüsrev"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Berkyaruk",
+          "tier": "suru"
+        },
+        {
+          "name": "I. Gıyaseddin Keyhüsrev",
+          "tier": "suru"
+        },
+        {
+          "name": "I. İzzeddin Keykavus",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "I. Mesud",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muhammed Tapar",
+          "aliases": [
+            "I. Muhammed"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "II. İzzeddin Keykavus",
+          "tier": "nadir"
+        },
+        {
+          "name": "IV. Kılıç Arslan",
+          "tier": "nadir"
+        },
+        {
+          "name": "III. Gıyaseddin Keyhüsrev",
+          "tier": "nadir"
+        },
+        {
+          "name": "I. Rükneddin Süleyman Şah",
+          "aliases": [
+            "II. Süleyman Şah"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "III. Alaeddin Keykubad",
+          "tier": "dipavi"
+        },
+        {
+          "name": "II. Mesud",
+          "tier": "dipavi"
+        },
+        {
+          "name": "II. Alaeddin Keykubad",
+          "tier": "dipavi"
+        },
+        {
+          "name": "II. Tuğrul",
+          "tier": "dipavi"
+        },
+        {
+          "name": "III. Tuğrul",
+          "tier": "dipavi"
+        },
+        {
+          "name": "I. Mahmud",
+          "aliases": [
+            "Nasıreddin Mahmud"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arslan Şah",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mugiseddin Mahmud",
+          "aliases": [
+            "II. Mahmud"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "III. Kılıç Arslan",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-kurtulus",
+      "text": "Kurtuluş Savaşı'nın bir komutanını ya da kahramanını söyle",
+      "answers": [
+        {
+          "name": "Mustafa Kemal Atatürk",
+          "aliases": [
+            "Atatürk",
+            "Mustafa Kemal",
+            "Gazi Mustafa Kemal"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "İsmet İnönü",
+          "aliases": [
+            "İsmet Paşa",
+            "İnönü"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Kazım Karabekir",
+          "aliases": [
+            "Karabekir",
+            "Kazım Karabekir Paşa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Fevzi Çakmak",
+          "aliases": [
+            "Fevzi Paşa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Kara Fatma",
+          "tier": "cokbilmis",
+          "aliases": [
+            "Fatma Seher Erden"
+          ]
+        },
+        {
+          "name": "Halide Edib Adıvar",
+          "aliases": [
+            "Halide Edib",
+            "Halide Edip"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ali Fuat Cebesoy",
+          "aliases": [
+            "Ali Fuat Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Rauf Orbay",
+          "aliases": [
+            "Rauf Bey"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Refet Bele",
+          "aliases": [
+            "Refet Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Şahin Bey",
+          "tier": "suru"
+        },
+        {
+          "name": "Sütçü İmam",
+          "tier": "suru"
+        },
+        {
+          "name": "Hasan Tahsin",
+          "tier": "suru"
+        },
+        {
+          "name": "Fahrettin Altay",
+          "aliases": [
+            "Fahrettin Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Çerkez Ethem",
+          "aliases": [
+            "Ethem"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Kazım Özalp",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nurettin Paşa",
+          "aliases": [
+            "Sakallı Nurettin",
+            "Nureddin Paşa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Mürsel Bakü",
+          "aliases": [
+            "Mürsel Paşa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Cafer Tayyar Eğilmez",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ali İhsan Sabis",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yörük Ali Efe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Demirci Mehmet Efe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gördesli Makbule",
+          "aliases": [
+            "Makbule Hanım"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Şerife Bacı",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Topal Osman",
+          "aliases": [
+            "Topal Osman Ağa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Halit Karsıalan",
+          "aliases": [
+            "Deli Halit Paşa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Selahattin Adil",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mehmet Arif Bey",
+          "aliases": [
+            "Deli Arif",
+            "Ayıcı Arif"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahmet Fevzi Bey",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İzzettin Çalışlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kemalettin Sami Gökçen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şükrü Naili Gökberk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yusuf İzzet Met",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ömer Halis Bıyıktay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rüştü Sakarya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kılıç Ali",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yahya Kaptan",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-bilim",
+      "text": "Tarihten bir Türk ya da İslam bilim insanı söyle",
+      "hint": "Modern öncesi dönem",
+      "answers": [
+        {
+          "name": "İbn-i Sina",
+          "aliases": [
+            "İbni Sina",
+            "Avicenna"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Uluğ Bey",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ali Kuşçu",
+          "tier": "plankton"
+        },
+        {
+          "name": "Farabi",
+          "aliases": [
+            "El-Farabi"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Harezmi",
+          "aliases": [
+            "El-Harezmi",
+            "Hârizmî"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Hezarfen Ahmed Çelebi",
+          "aliases": [
+            "Hezarfen",
+            "Hezarfen Ahmet Çelebi"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Lagari Hasan Çelebi",
+          "aliases": [
+            "Lagari Hasan",
+            "Lagari"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Takiyüddin",
+          "aliases": [
+            "Takiyüddin Rasıd",
+            "Takiyeddin"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Piri Reis",
+          "tier": "suru"
+        },
+        {
+          "name": "Biruni",
+          "aliases": [
+            "El-Biruni"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Cezeri",
+          "aliases": [
+            "El-Cezeri",
+            "Ebul İz El-Cezeri"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kâtip Çelebi",
+          "aliases": [
+            "Katip Çelebi"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Akşemseddin",
+          "tier": "suru"
+        },
+        {
+          "name": "İbn-i Rüşd",
+          "aliases": [
+            "İbni Rüşd",
+            "Averroes"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kaşgarlı Mahmud",
+          "aliases": [
+            "Kaşgarlı Mahmut"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Ömer Hayyam",
+          "aliases": [
+            "Hayyam"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Razi",
+          "aliases": [
+            "Ebubekir Razi",
+            "Er-Razi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Cabir bin Hayyan",
+          "aliases": [
+            "Câbir"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "İbn-i Heysem",
+          "aliases": [
+            "İbnü'l Heysem",
+            "Alhazen"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Battani",
+          "aliases": [
+            "El-Battani"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kadızade-i Rumi",
+          "aliases": [
+            "Kadızade Rumi",
+            "Kadızade"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sabuncuoğlu Şerefeddin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Matrakçı Nasuh",
+          "aliases": [
+            "Matrakçı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Seydi Ali Reis",
+          "tier": "nadir"
+        },
+        {
+          "name": "İbn-i Haldun",
+          "aliases": [
+            "İbni Haldun"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Nasreddin Tusi",
+          "aliases": [
+            "Nasirüddin Tusi",
+            "Tusi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Gıyaseddin Cemşid",
+          "aliases": [
+            "Cemşid el-Kaşi",
+            "El-Kaşi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ferganî",
+          "aliases": [
+            "El-Fergani"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cevheri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fahreddin Razi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mirim Çelebi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Molla Lütfi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacı Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İbn-i Nefis",
+          "aliases": [
+            "İbnü'n Nefis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zehravi",
+          "aliases": [
+            "Ez-Zehravi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ebul Vefa",
+          "aliases": [
+            "Ebu'l Vefa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ali Macar Reis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseyin Rıfkı Tamani",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şemseddin Itaki",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-sinan",
+      "text": "Mimar Sinan'ın bir eserini söyle",
+      "answers": [
+        {
+          "name": "Süleymaniye Camii",
+          "aliases": [
+            "Süleymaniye",
+            "Süleymaniye Külliyesi"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Selimiye Camii",
+          "aliases": [
+            "Selimiye"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Şehzade Camii",
+          "aliases": [
+            "Şehzadebaşı Camii",
+            "Şehzade"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Mihrimah Sultan Camii",
+          "aliases": [
+            "Mihrimah Camii",
+            "Mihrimah"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Rüstem Paşa Camii",
+          "aliases": [
+            "Rüstem Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Sokullu Mehmed Paşa Camii",
+          "aliases": [
+            "Sokullu Camii",
+            "Sokullu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Haseki Hürrem Sultan Hamamı",
+          "aliases": [
+            "Hürrem Sultan Hamamı",
+            "Ayasofya Hürrem Sultan Hamamı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Büyükçekmece Köprüsü",
+          "aliases": [
+            "Kanuni Köprüsü"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kılıç Ali Paşa Camii",
+          "tier": "suru"
+        },
+        {
+          "name": "Kırkçeşme Suyolu",
+          "aliases": [
+            "Kırkçeşme"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Mağlova Kemeri",
+          "tier": "suru"
+        },
+        {
+          "name": "Drina Köprüsü",
+          "aliases": [
+            "Sokullu Mehmed Paşa Köprüsü",
+            "Vişegrad Köprüsü"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Atik Valide Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kara Ahmed Paşa Camii",
+          "tier": "nadir",
+          "aliases": [
+            "Kara Ahmet Paşa Camii"
+          ]
+        },
+        {
+          "name": "Piyale Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zal Mahmud Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Molla Çelebi Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cihangir Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Haseki Sultan Külliyesi",
+          "aliases": [
+            "Haseki Külliyesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hüsrev Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kurşunlu Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sultan Süleyman Külliyesi",
+          "aliases": [
+            "Şam Süleymaniye Külliyesi",
+            "Süleymaniye Tekkesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Şehzade Mehmed Türbesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Azapkapı Sokullu Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rüstem Paşa Kervansarayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çemberlitaş Hamamı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadırga Sokullu Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sinan Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hadım İbrahim Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mesih Mehmed Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ferruh Kethüda Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kapıağası Mahmud Ağa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "II. Selim Türbesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Silivri Köprüsü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lüleburgaz Sokullu Külliyesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Havsa Sokullu Külliyesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Payas Sokullu Külliyesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karapınar Sultan Selim Külliyesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Behram Paşa Camii",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-istanbul-cami",
+      "text": "İstanbul'daki bir Osmanlı camisini söyle",
+      "hint": "Osmanlı döneminde yapılmış",
+      "answers": [
+        {
+          "name": "Sultanahmet Camii",
+          "aliases": [
+            "Sultanahmet",
+            "Mavi Cami"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Süleymaniye Camii",
+          "aliases": [
+            "Süleymaniye"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Fatih Camii",
+          "tier": "plankton"
+        },
+        {
+          "name": "Eyüp Sultan Camii",
+          "aliases": [
+            "Eyüp Sultan",
+            "Eyüpsultan Camii"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Ortaköy Camii",
+          "aliases": [
+            "Büyük Mecidiye Camii"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Yeni Cami",
+          "aliases": [
+            "Valide Sultan Camii"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Mihrimah Sultan Camii",
+          "aliases": [
+            "Mihrimah Camii"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Rüstem Paşa Camii",
+          "tier": "suru"
+        },
+        {
+          "name": "Şehzade Camii",
+          "tier": "suru"
+        },
+        {
+          "name": "Beyazıt Camii",
+          "aliases": [
+            "Bayezid Camii",
+            "Beyazıt"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Nuruosmaniye Camii",
+          "aliases": [
+            "Nuruosmaniye"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Yavuz Selim Camii",
+          "aliases": [
+            "Yavuz Sultan Selim Camii"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Dolmabahçe Camii",
+          "tier": "suru"
+        },
+        {
+          "name": "Laleli Camii",
+          "tier": "suru"
+        },
+        {
+          "name": "Kılıç Ali Paşa Camii",
+          "tier": "suru"
+        },
+        {
+          "name": "Nusretiye Camii",
+          "tier": "suru"
+        },
+        {
+          "name": "Sokullu Mehmed Paşa Camii",
+          "aliases": [
+            "Sokullu Camii"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Atik Valide Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayazma Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pertevniyal Valide Sultan Camii",
+          "aliases": [
+            "Aksaray Valide Camii"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hırka-i Şerif Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeynep Sultan Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hamidiye Camii",
+          "aliases": [
+            "Yıldız Camii"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Çinili Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cihangir Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rum Mehmed Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Murad Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mahmud Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yeni Valide Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şemsi Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zal Mahmud Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Piyale Paşa Camii",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kara Ahmed Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hekimoğlu Ali Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bezm-i Alem Valide Sultan Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Molla Çelebi Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Azapkapı Sokullu Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ramazan Efendi Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hadım İbrahim Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mesih Mehmed Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nişancı Mehmed Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sinan Paşa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Firuz Ağa Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mehmed Ağa Camii",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-saray",
+      "text": "Bir Osmanlı sarayı ya da köşkünü söyle",
+      "answers": [
+        {
+          "name": "Topkapı Sarayı",
+          "aliases": [
+            "Topkapı"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Dolmabahçe Sarayı",
+          "aliases": [
+            "Dolmabahçe"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Beylerbeyi Sarayı",
+          "aliases": [
+            "Beylerbeyi"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Yıldız Sarayı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çırağan Sarayı",
+          "aliases": [
+            "Çırağan"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Edirne Sarayı",
+          "aliases": [
+            "Saray-ı Cedid-i Amire"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Küçüksu Kasrı",
+          "aliases": [
+            "Küçüksu Köşkü"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Aynalıkavak Kasrı",
+          "tier": "suru"
+        },
+        {
+          "name": "Ihlamur Kasrı",
+          "tier": "suru"
+        },
+        {
+          "name": "Bağdat Köşkü",
+          "tier": "suru"
+        },
+        {
+          "name": "Revan Köşkü",
+          "tier": "suru"
+        },
+        {
+          "name": "Feriye Sarayları",
+          "aliases": [
+            "Feriye"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Şale Köşkü",
+          "tier": "suru"
+        },
+        {
+          "name": "Malta Köşkü",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Çinili Köşk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çadır Köşkü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sepetçiler Kasrı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Göksu Kasrı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Maslak Kasırları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hıdiv Kasrı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mabeyn Köşkü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Adalet Kasrı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Beykoz Kasrı",
+          "aliases": [
+            "Mecidiye Kasrı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "İshak Paşa Sarayı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Eski Saray",
+          "aliases": [
+            "Saray-ı Atik"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "İbrahim Paşa Sarayı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sofa Köşkü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alay Köşkü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Validebağ Kasrı",
+          "aliases": [
+            "Adile Sultan Kasrı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kandilli Kasrı",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-savas",
+      "text": "Türk tarihinden bir savaş ya da muharebe söyle",
+      "answers": [
+        {
+          "name": "Malazgirt Muharebesi",
+          "aliases": [
+            "Malazgirt Savaşı",
+            "Malazgirt",
+            "Manzikert"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Çanakkale Savaşı",
+          "aliases": [
+            "Çanakkale",
+            "Çanakkale Muharebeleri",
+            "Gelibolu"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Sakarya Meydan Muharebesi",
+          "aliases": [
+            "Sakarya Savaşı",
+            "Sakarya"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Mohaç Meydan Muharebesi",
+          "aliases": [
+            "Mohaç Savaşı",
+            "Mohaç"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Kosova Savaşı",
+          "aliases": [
+            "Kosova Muharebesi",
+            "I. Kosova Savaşı"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Talas Savaşı",
+          "aliases": [
+            "Talas"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Preveze Deniz Savaşı",
+          "aliases": [
+            "Preveze"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Büyük Taarruz",
+          "aliases": [
+            "Başkomutanlık Meydan Muharebesi",
+            "Dumlupınar"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Çaldıran Savaşı",
+          "aliases": [
+            "Çaldıran"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Mercidabık Savaşı",
+          "aliases": [
+            "Mercidabık"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ridaniye Savaşı",
+          "aliases": [
+            "Ridaniye"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Niğbolu Savaşı",
+          "aliases": [
+            "Niğbolu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Varna Savaşı",
+          "aliases": [
+            "Varna"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ankara Savaşı",
+          "aliases": [
+            "Çubuk Savaşı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Otlukbeli Savaşı",
+          "aliases": [
+            "Otlukbeli"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Dandanakan Savaşı",
+          "aliases": [
+            "Dandanakan"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Viyana Kuşatması",
+          "aliases": [
+            "II. Viyana Kuşatması"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "I. İnönü Muharebesi",
+          "aliases": [
+            "Birinci İnönü"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "II. İnönü Muharebesi",
+          "aliases": [
+            "İkinci İnönü"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Miryokefalon Savaşı",
+          "aliases": [
+            "Miryokefalon"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Kut'ül Amare Kuşatması",
+          "aliases": [
+            "Kut'ül Amare",
+            "Kutülamare"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sarıkamış Harekatı",
+          "aliases": [
+            "Sarıkamış"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kıbrıs Barış Harekatı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kore Savaşı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Plevne Savunması",
+          "aliases": [
+            "Plevne"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Haçova Muharebesi",
+          "aliases": [
+            "Haçova"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kösedağ Savaşı",
+          "aliases": [
+            "Kösedağ"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Pasinler Savaşı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Koyunhisar Savaşı",
+          "aliases": [
+            "Bafeus Savaşı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sırpsındığı Savaşı",
+          "aliases": [
+            "Sırpsındığı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "İnebahtı Deniz Savaşı",
+          "aliases": [
+            "İnebahtı",
+            "Lepanto"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kahramanmaraş Savunması",
+          "aliases": [
+            "Maraş Savunması"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Gaziantep Savunması",
+          "aliases": [
+            "Antep Savunması"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kütahya-Eskişehir Muharebeleri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Balkan Savaşları",
+          "aliases": [
+            "Balkan Savaşı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Trablusgarp Savaşı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Navarin Deniz Savaşı",
+          "aliases": [
+            "Navarin"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırım Savaşı",
+          "tier": "suru"
+        },
+        {
+          "name": "93 Harbi",
+          "aliases": [
+            "1877-1878 Osmanlı-Rus Savaşı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Prut Savaşı",
+          "aliases": [
+            "Prut Seferi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Zenta Savaşı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Belgrad Kuşatması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rodos Kuşatması",
+          "aliases": [
+            "Rodos'un Fethi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cerbe Deniz Savaşı",
+          "aliases": [
+            "Cerbe"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yassıçemen Savaşı",
+          "aliases": [
+            "Yassıçemen"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Katvan Savaşı",
+          "aliases": [
+            "Katvan"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kartal Savaşı",
+          "aliases": [
+            "Kagul Savaşı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çeşme Baskını",
+          "aliases": [
+            "Çeşme Deniz Savaşı"
+          ],
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-muze",
+      "text": "Türkiye'deki bir müzeyi söyle",
+      "answers": [
+        {
+          "name": "Topkapı Sarayı Müzesi",
+          "aliases": [
+            "Topkapı Müzesi"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Anıtkabir",
+          "aliases": [
+            "Anıtkabir Müzesi"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Ayasofya",
+          "aliases": [
+            "Ayasofya Müzesi"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "İstanbul Arkeoloji Müzeleri",
+          "aliases": [
+            "Arkeoloji Müzesi",
+            "İstanbul Arkeoloji Müzesi"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Masumiyet Müzesi",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Rahmi M. Koç Müzesi",
+          "aliases": [
+            "Rahmi Koç Müzesi",
+            "Koç Müzesi"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Anadolu Medeniyetleri Müzesi",
+          "tier": "suru"
+        },
+        {
+          "name": "İstanbul Modern",
+          "tier": "suru"
+        },
+        {
+          "name": "Pera Müzesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Zeugma Mozaik Müzesi",
+          "aliases": [
+            "Zeugma Müzesi"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Mevlana Müzesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Kariye Müzesi",
+          "aliases": [
+            "Kariye"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Türk ve İslam Eserleri Müzesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Sakıp Sabancı Müzesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Deniz Müzesi",
+          "aliases": [
+            "İstanbul Deniz Müzesi"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Askeri Müze",
+          "tier": "suru"
+        },
+        {
+          "name": "Efes Müzesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Troya Müzesi",
+          "aliases": [
+            "Truva Müzesi"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Hatay Arkeoloji Müzesi",
+          "aliases": [
+            "Antakya Arkeoloji Müzesi",
+            "Hatay Müzesi"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Antalya Müzesi",
+          "aliases": [
+            "Antalya Arkeoloji Müzesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Göbeklitepe Müzesi",
+          "aliases": [
+            "Şanlıurfa Arkeoloji Müzesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bodrum Sualtı Arkeoloji Müzesi",
+          "aliases": [
+            "Bodrum Müzesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Panorama 1453 Tarih Müzesi",
+          "aliases": [
+            "Panorama 1453"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Miniatürk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yerebatan Sarnıcı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Etnografya Müzesi",
+          "aliases": [
+            "Ankara Etnografya Müzesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Erimtan Arkeoloji ve Sanat Müzesi",
+          "aliases": [
+            "Erimtan Müzesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Cer Modern",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kurtuluş Savaşı Müzesi",
+          "aliases": [
+            "I. TBMM Binası"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Cumhuriyet Müzesi",
+          "aliases": [
+            "II. TBMM Binası"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Oyuncak Müzesi",
+          "aliases": [
+            "İstanbul Oyuncak Müzesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Tofaş Anadolu Arabaları Müzesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şanlıurfa Haleplibahçe Mozaik Müzesi",
+          "aliases": [
+            "Haleplibahçe Mozaik Müzesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Afrodisias Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elgiz Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arter",
+          "tier": "dipavi"
+        },
+        {
+          "name": "SALT Galata",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adam Mickiewicz Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aşiyan Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sadberk Hanım Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hisart Canlı Tarih Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çorum Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tekfur Sarayı Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İzmir Arkeoloji Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bursa Kent Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Edirne Sağlık Müzesi",
+          "aliases": [
+            "II. Bayezid Külliyesi Sağlık Müzesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nevşehir Müzesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Van Müzesi",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-uygarlik",
+      "text": "Anadolu'da yaşamış eski bir uygarlık söyle",
+      "hint": "Türklerden önce",
+      "answers": [
+        {
+          "name": "Hititler",
+          "aliases": [
+            "Hitit"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Frigler",
+          "aliases": [
+            "Frigya",
+            "Frig"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Lidyalılar",
+          "aliases": [
+            "Lidya",
+            "Lidyalı"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Urartular",
+          "aliases": [
+            "Urartu"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Truva",
+          "aliases": [
+            "Troya",
+            "Truvalılar"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Hattiler",
+          "aliases": [
+            "Hatti"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "İyonlar",
+          "aliases": [
+            "İyonya",
+            "İyon"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Likyalılar",
+          "aliases": [
+            "Likya"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Karyalılar",
+          "aliases": [
+            "Karya"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Romalılar",
+          "aliases": [
+            "Roma İmparatorluğu",
+            "Roma"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Bizans",
+          "aliases": [
+            "Doğu Roma İmparatorluğu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Persler",
+          "aliases": [
+            "Pers İmparatorluğu",
+            "Akamenişler"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Asurlular",
+          "aliases": [
+            "Asur"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Galatlar",
+          "aliases": [
+            "Galatya"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kapadokyalılar",
+          "aliases": [
+            "Kapadokya"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Luviler",
+          "aliases": [
+            "Luvi"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Pamfilyalılar",
+          "aliases": [
+            "Pamfilya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Pisidyalılar",
+          "aliases": [
+            "Pisidya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kilikyalılar",
+          "aliases": [
+            "Kilikya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bitinyalılar",
+          "aliases": [
+            "Bitinya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Paflagonyalılar",
+          "aliases": [
+            "Paflagonya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Misyalılar",
+          "aliases": [
+            "Misya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Komagene Krallığı",
+          "aliases": [
+            "Komagene"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bergama Krallığı",
+          "aliases": [
+            "Pergamon",
+            "Bergama"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Pontus Krallığı",
+          "aliases": [
+            "Pontus"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kimmerler",
+          "aliases": [
+            "Kimmer"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hurriler",
+          "aliases": [
+            "Hurri"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Mitanniler",
+          "aliases": [
+            "Mitanni"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Aiollar",
+          "aliases": [
+            "Aiolis",
+            "Eolya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Dorlar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kizzuvatna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arzava",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaşkalar",
+          "aliases": [
+            "Kaşka"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tabal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kargamış Krallığı",
+          "aliases": [
+            "Kargamış"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seleukoslar",
+          "aliases": [
+            "Selevkos İmparatorluğu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muşkiler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahhiyava",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lukka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hayaşa-Azzi",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "tarih-sadrazam",
+      "text": "Bir Osmanlı sadrazamı söyle",
+      "hint": "Veziriazam olarak görev yapmış",
+      "answers": [
+        {
+          "name": "Sokullu Mehmed Paşa",
+          "aliases": [
+            "Sokullu",
+            "Sokullu Mehmet Paşa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Pargalı İbrahim Paşa",
+          "aliases": [
+            "Pargalı",
+            "Pargalı İbrahim",
+            "Makbul İbrahim Paşa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Merzifonlu Kara Mustafa Paşa",
+          "aliases": [
+            "Kara Mustafa Paşa",
+            "Merzifonlu"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Nevşehirli Damat İbrahim Paşa",
+          "aliases": [
+            "Nevşehirli İbrahim Paşa",
+            "Damat İbrahim Paşa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Talat Paşa",
+          "aliases": [
+            "Mehmed Talat Paşa"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Köprülü Mehmed Paşa",
+          "aliases": [
+            "Köprülü Mehmet Paşa"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Rüstem Paşa",
+          "aliases": [
+            "Damat Rüstem Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Çandarlı Halil Paşa",
+          "aliases": [
+            "Çandarlı Halil",
+            "Çandarlı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Fazıl Ahmed Paşa",
+          "aliases": [
+            "Köprülüzade Fazıl Ahmed Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Mustafa Reşid Paşa",
+          "aliases": [
+            "Mustafa Reşit Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Midhat Paşa",
+          "aliases": [
+            "Mithat Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Said Halim Paşa",
+          "aliases": [
+            "Sait Halim Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Mahmud Şevket Paşa",
+          "aliases": [
+            "Mahmut Şevket Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Damat Ferid Paşa",
+          "aliases": [
+            "Damat Ferit Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ahmed Tevfik Paşa",
+          "aliases": [
+            "Tevfik Paşa"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Mahmud Paşa",
+          "aliases": [
+            "Veli Mahmud Paşa",
+            "Adni Mahmud Paşa"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Gedik Ahmed Paşa",
+          "aliases": [
+            "Gedik Ahmet Paşa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Ali Paşa",
+          "aliases": [
+            "Mehmed Emin Ali Paşa",
+            "Âli Paşa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Fuad Paşa",
+          "aliases": [
+            "Keçecizade Fuad Paşa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kuyucu Murad Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Alemdar Mustafa Paşa",
+          "aliases": [
+            "Alemdar"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kemankeş Kara Mustafa Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Amcazade Hüseyin Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fazıl Mustafa Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ali Rıza Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Salih Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kâmil Paşa",
+          "aliases": [
+            "Kıbrıslı Kamil Paşa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Küçük Said Paşa",
+          "aliases": [
+            "Said Paşa"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hadım Sinan Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Koca Sinan Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayas Mehmed Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lütfi Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Semiz Ali Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Siyavuş Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çorlulu Ali Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şehit Ali Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Baltacı Mehmed Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koca Ragıp Paşa",
+          "aliases": [
+            "Ragıp Paşa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halil Hamid Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yusuf Ziya Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hekimoğlu Ali Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarhuncu Ahmed Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hadım Ali Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dukakinzade Ahmed Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hersekzade Ahmed Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mesih Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cigalazade Sinan Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseyin Hilmi Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İbrahim Hakkı Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseyin Avni Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mahmud Nedim Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahmed Vefik Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rüşdü Paşa",
+          "aliases": [
+            "Mütercim Rüşdü Paşa"
+          ],
+          "tier": "dipavi"
+        }
+      ]
+    }
+  ]
+}

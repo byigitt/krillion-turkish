@@ -1,0 +1,3038 @@
+{
+  "pack": "doga-dil",
+  "title": "Doğa ve Dil",
+  "prompts": [
+    {
+      "id": "doga-dil-kus",
+      "text": "Türkiye'de yaşayan bir kuş söyle",
+      "hint": "(yabani ya da evcil)",
+      "answers": [
+        {
+          "name": "Serçe",
+          "tier": "plankton"
+        },
+        {
+          "name": "Güvercin",
+          "tier": "plankton"
+        },
+        {
+          "name": "Karga",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kartal",
+          "tier": "plankton"
+        },
+        {
+          "name": "Martı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Leylek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kelaynak",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Flamingo",
+          "aliases": [
+            "Flamingo kuşu"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Baykuş",
+          "tier": "suru"
+        },
+        {
+          "name": "Saksağan",
+          "tier": "suru"
+        },
+        {
+          "name": "Kumru",
+          "tier": "suru"
+        },
+        {
+          "name": "Bülbül",
+          "tier": "suru"
+        },
+        {
+          "name": "Şahin",
+          "tier": "suru"
+        },
+        {
+          "name": "Atmaca",
+          "tier": "suru"
+        },
+        {
+          "name": "Kırlangıç",
+          "tier": "suru"
+        },
+        {
+          "name": "Akbaba",
+          "tier": "suru"
+        },
+        {
+          "name": "Pelikan",
+          "tier": "suru"
+        },
+        {
+          "name": "Turna",
+          "tier": "suru"
+        },
+        {
+          "name": "Ördek",
+          "tier": "suru"
+        },
+        {
+          "name": "Kaz",
+          "tier": "suru"
+        },
+        {
+          "name": "Keklik",
+          "tier": "suru"
+        },
+        {
+          "name": "Bıldırcın",
+          "tier": "suru"
+        },
+        {
+          "name": "Hindi",
+          "tier": "suru"
+        },
+        {
+          "name": "Tavuk",
+          "tier": "suru"
+        },
+        {
+          "name": "Ağaçkakan",
+          "tier": "suru"
+        },
+        {
+          "name": "Papağan",
+          "aliases": [
+            "Muhabbet kuşu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Sığırcık",
+          "tier": "nadir"
+        },
+        {
+          "name": "İspinoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Florya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Saka",
+          "tier": "nadir"
+        },
+        {
+          "name": "İbibik",
+          "aliases": [
+            "Hüthüt"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Arıkuşu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yalıçapkını",
+          "tier": "nadir"
+        },
+        {
+          "name": "Balıkçıl",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karabatak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sülün",
+          "tier": "nadir"
+        },
+        {
+          "name": "Toy",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kuğu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Doğan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kerkenez",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çaylak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Puhu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tarla kuşu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ardıç kuşu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karatavuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bağırtlak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızılgerdan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çalıkuşu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sakarmeke",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uzunbacak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kılıçgaga",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ötleğen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuyrukkakan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bataklık kırlangıcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kocagöz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Toygar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çulluk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mavi kaya ardıcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boz kaz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dikkuyruk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sakallı akbaba",
+          "aliases": [
+            "Kuzucu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük karabatak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sürmeli",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuzgun",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-balik",
+      "text": "Türkiye denizlerinde yaşayan bir balık türü söyle",
+      "hint": "(Karadeniz, Marmara, Ege ya da Akdeniz)",
+      "answers": [
+        {
+          "name": "Hamsi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Palamut",
+          "tier": "plankton"
+        },
+        {
+          "name": "Lüfer",
+          "tier": "plankton"
+        },
+        {
+          "name": "Levrek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çipura",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kalkan",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "İstavrit",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Barbunya",
+          "tier": "suru"
+        },
+        {
+          "name": "Sardalya",
+          "tier": "suru"
+        },
+        {
+          "name": "Mezgit",
+          "tier": "suru"
+        },
+        {
+          "name": "Uskumru",
+          "tier": "suru"
+        },
+        {
+          "name": "Kefal",
+          "tier": "suru"
+        },
+        {
+          "name": "Lahos",
+          "tier": "suru"
+        },
+        {
+          "name": "Orkinos",
+          "aliases": [
+            "Ton balığı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kılıç balığı",
+          "tier": "suru"
+        },
+        {
+          "name": "Kolyoz",
+          "tier": "suru"
+        },
+        {
+          "name": "Zargana",
+          "tier": "suru"
+        },
+        {
+          "name": "Dil balığı",
+          "tier": "suru"
+        },
+        {
+          "name": "Fangri",
+          "tier": "suru"
+        },
+        {
+          "name": "Mercan",
+          "tier": "suru"
+        },
+        {
+          "name": "Sinarit",
+          "tier": "suru"
+        },
+        {
+          "name": "Tekir",
+          "tier": "nadir"
+        },
+        {
+          "name": "İskorpit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırlangıç balığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Trança",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karagöz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sarpa",
+          "tier": "nadir"
+        },
+        {
+          "name": "İzmarit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Melanurya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Eşkina",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kupez",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaya balığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kayış balığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gümüş balığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dülger balığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mahmuzlu camgöz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Vatoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sarıkuyruk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırma mercan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lipsoz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gelincik balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hani",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lapina",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çizgili mercan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ispari",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Papaz balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mırmır",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Minekop",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lambuka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pisi balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aslan balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balon balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Torik",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-memeli",
+      "text": "Türkiye'de doğada yaşayan bir yabani memeli söyle",
+      "hint": "(evcil hayvanlar hariç)",
+      "answers": [
+        {
+          "name": "Ayı",
+          "aliases": [
+            "Boz ayı"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Kurt",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tilki",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tavşan",
+          "tier": "plankton"
+        },
+        {
+          "name": "Domuz",
+          "aliases": [
+            "Yaban domuzu"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Anadolu parsı",
+          "aliases": [
+            "Pars"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Vaşak",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Sincap",
+          "tier": "suru"
+        },
+        {
+          "name": "Kirpi",
+          "tier": "suru"
+        },
+        {
+          "name": "Geyik",
+          "tier": "suru"
+        },
+        {
+          "name": "Karaca",
+          "tier": "suru"
+        },
+        {
+          "name": "Çakal",
+          "tier": "suru"
+        },
+        {
+          "name": "Sansar",
+          "tier": "suru"
+        },
+        {
+          "name": "Yarasa",
+          "tier": "suru"
+        },
+        {
+          "name": "Köstebek",
+          "tier": "suru"
+        },
+        {
+          "name": "Fare",
+          "tier": "suru"
+        },
+        {
+          "name": "Sırtlan",
+          "aliases": [
+            "Çizgili sırtlan"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Dağ keçisi",
+          "tier": "suru"
+        },
+        {
+          "name": "Yunus",
+          "tier": "suru"
+        },
+        {
+          "name": "Porsuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Su samuru",
+          "aliases": [
+            "Samur"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kunduz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gelincik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yaban kedisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ceylan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akdeniz foku",
+          "aliases": [
+            "Fok"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaya sansarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Alageyik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızıl geyik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dağ koyunu",
+          "aliases": [
+            "Muflon"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sıçan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Oklukirpi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kör fare",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yer sincabı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fındık faresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sivri fare",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarla faresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karakulak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saz kedisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kum faresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yediuyur",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-agac",
+      "text": "Bir ağaç söyle",
+      "hint": "(Türkiye'de yetişen)",
+      "answers": [
+        {
+          "name": "Çam",
+          "tier": "plankton"
+        },
+        {
+          "name": "Meşe",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çınar",
+          "tier": "plankton"
+        },
+        {
+          "name": "Söğüt",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kavak",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ardıç",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Ladin",
+          "tier": "suru"
+        },
+        {
+          "name": "Köknar",
+          "tier": "suru"
+        },
+        {
+          "name": "Kayın",
+          "tier": "suru"
+        },
+        {
+          "name": "Ihlamur",
+          "tier": "suru"
+        },
+        {
+          "name": "Akasya",
+          "tier": "suru"
+        },
+        {
+          "name": "Sedir",
+          "tier": "suru"
+        },
+        {
+          "name": "Servi",
+          "aliases": [
+            "Selvi"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Zeytin",
+          "tier": "suru"
+        },
+        {
+          "name": "Ceviz",
+          "tier": "suru"
+        },
+        {
+          "name": "Kestane",
+          "tier": "suru"
+        },
+        {
+          "name": "Dişbudak",
+          "tier": "suru"
+        },
+        {
+          "name": "Okaliptüs",
+          "tier": "suru"
+        },
+        {
+          "name": "Huş",
+          "tier": "suru"
+        },
+        {
+          "name": "Erik",
+          "tier": "suru"
+        },
+        {
+          "name": "Elma",
+          "tier": "suru"
+        },
+        {
+          "name": "Kiraz",
+          "tier": "suru"
+        },
+        {
+          "name": "Dut",
+          "tier": "suru"
+        },
+        {
+          "name": "Gürgen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızılağaç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karaağaç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akçaağaç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sığla",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Keçiboynuzu",
+          "aliases": [
+            "Harnup"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Defne",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fıstık çamı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Erguvan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Manolya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Atkestanesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mazı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Porsuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızılcık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Badem",
+          "tier": "nadir"
+        },
+        {
+          "name": "İncir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hurma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Palmiye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yalancı akasya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ahlat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kokarağaç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Menengiç",
+          "tier": "dipavi",
+          "aliases": [
+            "Melengiç"
+          ]
+        },
+        {
+          "name": "Çitlembik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ilgın",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kocayemiş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akçakesme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Titrek kavak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Üvez",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alıç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sandal ağacı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zelkova",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hünnap",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mürver",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sakız ağacı",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-cicek",
+      "text": "Bir çiçek söyle",
+      "hint": "",
+      "answers": [
+        {
+          "name": "Gül",
+          "tier": "plankton"
+        },
+        {
+          "name": "Lale",
+          "tier": "plankton"
+        },
+        {
+          "name": "Papatya",
+          "tier": "plankton"
+        },
+        {
+          "name": "Karanfil",
+          "tier": "plankton"
+        },
+        {
+          "name": "Menekşe",
+          "tier": "plankton"
+        },
+        {
+          "name": "Orkide",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Nergis",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Sümbül",
+          "tier": "suru"
+        },
+        {
+          "name": "Zambak",
+          "tier": "suru"
+        },
+        {
+          "name": "Leylak",
+          "tier": "suru"
+        },
+        {
+          "name": "Yasemin",
+          "tier": "suru"
+        },
+        {
+          "name": "Ortanca",
+          "tier": "suru"
+        },
+        {
+          "name": "Begonya",
+          "tier": "suru"
+        },
+        {
+          "name": "Kasımpatı",
+          "tier": "suru"
+        },
+        {
+          "name": "Ayçiçeği",
+          "tier": "suru"
+        },
+        {
+          "name": "Gelincik",
+          "tier": "suru"
+        },
+        {
+          "name": "Manolya",
+          "tier": "suru"
+        },
+        {
+          "name": "Nilüfer",
+          "tier": "suru"
+        },
+        {
+          "name": "Sardunya",
+          "tier": "suru"
+        },
+        {
+          "name": "Kaktüs",
+          "tier": "suru"
+        },
+        {
+          "name": "Lavanta",
+          "tier": "suru"
+        },
+        {
+          "name": "Unutmabeni",
+          "tier": "suru"
+        },
+        {
+          "name": "Şakayık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Glayöl",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lilyum",
+          "tier": "nadir"
+        },
+        {
+          "name": "Frezya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gerbera",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kardelen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çiğdem",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fesleğen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hanımeli",
+          "tier": "nadir"
+        },
+        {
+          "name": "Begonvil",
+          "tier": "nadir"
+        },
+        {
+          "name": "Camgüzeli",
+          "tier": "nadir"
+        },
+        {
+          "name": "Petunya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Aslanağzı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Afrika menekşesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kadife çiçeği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hüsnüyusuf",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mor salkım",
+          "tier": "nadir"
+        },
+        {
+          "name": "Süsen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ebegümeci",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ateş çiçeği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mine çiçeği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ters lale",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Akşam sefası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gündüzsefası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küpe çiçeği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Horozibiği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saray küpesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şebboy",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sıklamen",
+          "aliases": [
+            "Tavşankulağı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muskari",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kına çiçeği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hercai menekşe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yıldız çiçeği",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-halk-oyunu",
+      "text": "Türk halk oyunlarından birini söyle",
+      "hint": "(yöresel oyun ya da oyun türü)",
+      "answers": [
+        {
+          "name": "Horon",
+          "tier": "plankton"
+        },
+        {
+          "name": "Zeybek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Halay",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kaşık oyunu",
+          "aliases": [
+            "Kaşıklar"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Bar",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Hora",
+          "tier": "suru"
+        },
+        {
+          "name": "Teke zortlatması",
+          "aliases": [
+            "Teke"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Karşılama",
+          "tier": "suru"
+        },
+        {
+          "name": "Çiftetelli",
+          "tier": "suru"
+        },
+        {
+          "name": "Kolbastı",
+          "tier": "suru"
+        },
+        {
+          "name": "Hoşbilezik",
+          "tier": "suru"
+        },
+        {
+          "name": "Sepetçioğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Harmandalı",
+          "tier": "suru"
+        },
+        {
+          "name": "Ağır halay",
+          "tier": "suru"
+        },
+        {
+          "name": "Delilo",
+          "tier": "suru"
+        },
+        {
+          "name": "Tamzara",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gesi bağları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ağırlama",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kalenin bedenleri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Halil İbrahim",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yayla yolları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kına oyunu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sallama",
+          "tier": "nadir"
+        },
+        {
+          "name": "Seymen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bengi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kılıç kalkan",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Atabarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ağır zeybek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çepikli",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sinsin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dokuzlu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Koçeri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lorke",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sıksara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hançer barı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dik halay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bıçak oyunu",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-calgi",
+      "text": "Geleneksel bir Türk müzik aleti söyle",
+      "hint": "",
+      "answers": [
+        {
+          "name": "Bağlama",
+          "aliases": [
+            "Saz"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Davul",
+          "tier": "plankton"
+        },
+        {
+          "name": "Zurna",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ney",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kabak kemane",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Tulum",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Ud",
+          "tier": "suru"
+        },
+        {
+          "name": "Kanun",
+          "tier": "suru"
+        },
+        {
+          "name": "Kemençe",
+          "tier": "suru"
+        },
+        {
+          "name": "Darbuka",
+          "aliases": [
+            "Dümbelek"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Def",
+          "tier": "suru"
+        },
+        {
+          "name": "Klarnet",
+          "tier": "suru"
+        },
+        {
+          "name": "Kaval",
+          "tier": "suru"
+        },
+        {
+          "name": "Tanbur",
+          "tier": "suru"
+        },
+        {
+          "name": "Cura",
+          "tier": "suru"
+        },
+        {
+          "name": "Divan sazı",
+          "tier": "suru"
+        },
+        {
+          "name": "Mey",
+          "tier": "suru"
+        },
+        {
+          "name": "Kudüm",
+          "tier": "suru"
+        },
+        {
+          "name": "Zil",
+          "tier": "suru"
+        },
+        {
+          "name": "Çifte",
+          "tier": "suru"
+        },
+        {
+          "name": "Çöğür",
+          "tier": "nadir"
+        },
+        {
+          "name": "Santur",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rebap",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaşık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bendir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nakkare",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zilli maşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çeng",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kös",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sipsi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dilli kaval",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karadeniz kemençesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tef",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çığırtma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Düdük",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kopuz",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Çeşte",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mıskal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yaylı tanbur",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bozuk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meydan sazı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çalpara",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-erkek-adi",
+      "text": "Bir Türk erkek adı söyle",
+      "hint": "",
+      "answers": [
+        {
+          "name": "Mehmet",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ahmet",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mustafa",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ali",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hüseyin",
+          "tier": "plankton"
+        },
+        {
+          "name": "Oğuz",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Kaan",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Emre",
+          "tier": "suru"
+        },
+        {
+          "name": "Murat",
+          "tier": "suru"
+        },
+        {
+          "name": "Hasan",
+          "tier": "suru"
+        },
+        {
+          "name": "İbrahim",
+          "tier": "suru"
+        },
+        {
+          "name": "İsmail",
+          "tier": "suru"
+        },
+        {
+          "name": "Ömer",
+          "tier": "suru"
+        },
+        {
+          "name": "Yusuf",
+          "tier": "suru"
+        },
+        {
+          "name": "Burak",
+          "tier": "suru"
+        },
+        {
+          "name": "Can",
+          "tier": "suru"
+        },
+        {
+          "name": "Cem",
+          "tier": "suru"
+        },
+        {
+          "name": "Kemal",
+          "tier": "suru"
+        },
+        {
+          "name": "Osman",
+          "tier": "suru"
+        },
+        {
+          "name": "Halil",
+          "tier": "suru"
+        },
+        {
+          "name": "Recep",
+          "tier": "suru"
+        },
+        {
+          "name": "Yasin",
+          "tier": "suru"
+        },
+        {
+          "name": "Eren",
+          "tier": "suru"
+        },
+        {
+          "name": "Kerem",
+          "tier": "suru"
+        },
+        {
+          "name": "Berk",
+          "tier": "suru"
+        },
+        {
+          "name": "Arda",
+          "tier": "suru"
+        },
+        {
+          "name": "Emir",
+          "tier": "suru"
+        },
+        {
+          "name": "Mert",
+          "tier": "suru"
+        },
+        {
+          "name": "Serkan",
+          "tier": "suru"
+        },
+        {
+          "name": "Volkan",
+          "tier": "suru"
+        },
+        {
+          "name": "Barış",
+          "tier": "suru"
+        },
+        {
+          "name": "Alparslan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bülent",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cengiz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Erdem",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gökhan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hakan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Levent",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ozan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Selim",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sinan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tolga",
+          "tier": "nadir"
+        },
+        {
+          "name": "Umut",
+          "tier": "nadir"
+        },
+        {
+          "name": "Utku",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tuncay",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ertuğrul",
+          "tier": "nadir"
+        },
+        {
+          "name": "Orhan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Aydın",
+          "tier": "nadir"
+        },
+        {
+          "name": "Batuhan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tarık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Doğan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Koray",
+          "tier": "nadir"
+        },
+        {
+          "name": "Serdar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Taner",
+          "tier": "nadir"
+        },
+        {
+          "name": "Erol",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tarkan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Atilla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tamer",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kubilay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mete",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çağrı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alper",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doruk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Özgür",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuğrul",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yiğit",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ilgaz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Metin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nevzat",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rüstem",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şükrü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Temel",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yavuz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zeki",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bora",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Onur",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fikret",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-kadin-adi",
+      "text": "Bir Türk kadın adı söyle",
+      "hint": "",
+      "answers": [
+        {
+          "name": "Ayşe",
+          "tier": "plankton"
+        },
+        {
+          "name": "Fatma",
+          "tier": "plankton"
+        },
+        {
+          "name": "Zeynep",
+          "tier": "plankton"
+        },
+        {
+          "name": "Elif",
+          "tier": "plankton"
+        },
+        {
+          "name": "Emine",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hatice",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Meryem",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Merve",
+          "tier": "suru"
+        },
+        {
+          "name": "Esra",
+          "tier": "suru"
+        },
+        {
+          "name": "Büşra",
+          "tier": "suru"
+        },
+        {
+          "name": "Kübra",
+          "tier": "suru"
+        },
+        {
+          "name": "Özlem",
+          "tier": "suru"
+        },
+        {
+          "name": "Derya",
+          "tier": "suru"
+        },
+        {
+          "name": "Deniz",
+          "tier": "suru"
+        },
+        {
+          "name": "Ebru",
+          "tier": "suru"
+        },
+        {
+          "name": "Sevgi",
+          "tier": "suru"
+        },
+        {
+          "name": "Gül",
+          "tier": "suru"
+        },
+        {
+          "name": "Hande",
+          "tier": "suru"
+        },
+        {
+          "name": "Selin",
+          "tier": "suru"
+        },
+        {
+          "name": "Defne",
+          "tier": "suru"
+        },
+        {
+          "name": "Ece",
+          "tier": "suru"
+        },
+        {
+          "name": "Melek",
+          "tier": "suru"
+        },
+        {
+          "name": "Hülya",
+          "tier": "suru"
+        },
+        {
+          "name": "Leyla",
+          "tier": "suru"
+        },
+        {
+          "name": "Aslı",
+          "tier": "suru"
+        },
+        {
+          "name": "Burcu",
+          "tier": "suru"
+        },
+        {
+          "name": "Pınar",
+          "tier": "suru"
+        },
+        {
+          "name": "Tuğba",
+          "tier": "suru"
+        },
+        {
+          "name": "Yasemin",
+          "tier": "suru"
+        },
+        {
+          "name": "Nilüfer",
+          "tier": "nadir"
+        },
+        {
+          "name": "Songül",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sibel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gizem",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ceren",
+          "tier": "nadir"
+        },
+        {
+          "name": "İrem",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nazlı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gamze",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dilek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Filiz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Serap",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şule",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nur",
+          "tier": "nadir"
+        },
+        {
+          "name": "Asya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Eylül",
+          "tier": "nadir"
+        },
+        {
+          "name": "Azra",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ela",
+          "tier": "nadir"
+        },
+        {
+          "name": "Melis",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sena",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tuba",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bahar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nermin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şükran",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gülsüm",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nevin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saadet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Feride",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rukiye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şehriban",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cansu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çağla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Damla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sevim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pembe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacer",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nihal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ülkü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tülin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sevda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yağmur",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gülizar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gönül",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kader",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nazan",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-renk",
+      "text": "Türkçe bir renk adı söyle",
+      "hint": "(renk ya da renk tonu)",
+      "answers": [
+        {
+          "name": "Kırmızı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mavi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yeşil",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sarı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Siyah",
+          "tier": "plankton"
+        },
+        {
+          "name": "Beyaz",
+          "tier": "plankton"
+        },
+        {
+          "name": "Bordo",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Turkuaz",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Mor",
+          "tier": "suru"
+        },
+        {
+          "name": "Turuncu",
+          "tier": "suru"
+        },
+        {
+          "name": "Pembe",
+          "tier": "suru"
+        },
+        {
+          "name": "Gri",
+          "tier": "suru"
+        },
+        {
+          "name": "Kahverengi",
+          "tier": "suru"
+        },
+        {
+          "name": "Lacivert",
+          "tier": "suru"
+        },
+        {
+          "name": "Lila",
+          "tier": "suru"
+        },
+        {
+          "name": "Bej",
+          "tier": "suru"
+        },
+        {
+          "name": "Krem",
+          "tier": "suru"
+        },
+        {
+          "name": "Eflatun",
+          "tier": "suru"
+        },
+        {
+          "name": "Fuşya",
+          "tier": "suru"
+        },
+        {
+          "name": "Haki",
+          "tier": "suru"
+        },
+        {
+          "name": "Gümüş",
+          "tier": "suru"
+        },
+        {
+          "name": "Altın",
+          "tier": "suru"
+        },
+        {
+          "name": "Mürdüm",
+          "tier": "suru"
+        },
+        {
+          "name": "Somon",
+          "tier": "suru"
+        },
+        {
+          "name": "Fıstık yeşili",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gök mavisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zümrüt yeşili",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kiremit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hardal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Vişneçürüğü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Füme",
+          "tier": "nadir"
+        },
+        {
+          "name": "Petrol mavisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mint yeşili",
+          "aliases": [
+            "Nane yeşili"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeytin yeşili",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ten rengi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızıl",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bakır",
+          "tier": "nadir"
+        },
+        {
+          "name": "Antrasit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Saks mavisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ekru",
+          "tier": "nadir"
+        },
+        {
+          "name": "Leylak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tarçın",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kestane",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mercan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gülkurusu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nar çiçeği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yavruağzı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kurşuni",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çivit mavisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Al",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ala",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gök",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yağız",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Duman",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Devetüyü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavşankanı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şarabi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ördekbaşı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Patlıcan moru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Camgöbeği",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Boz",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-kopek",
+      "text": "Bir köpek ırkı söyle",
+      "hint": "(Türk ya da dünya ırkı)",
+      "answers": [
+        {
+          "name": "Kangal",
+          "tier": "plankton"
+        },
+        {
+          "name": "Golden",
+          "aliases": [
+            "Golden retriever"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Pitbull",
+          "aliases": [
+            "Pit bull"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Kurt köpeği",
+          "aliases": [
+            "Alman çoban köpeği"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Akbaş",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Labrador",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Husky",
+          "aliases": [
+            "Sibirya kurdu"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Pug",
+          "tier": "suru"
+        },
+        {
+          "name": "Terrier",
+          "tier": "suru"
+        },
+        {
+          "name": "Chihuahua",
+          "tier": "suru"
+        },
+        {
+          "name": "Rottweiler",
+          "tier": "suru"
+        },
+        {
+          "name": "Doberman",
+          "tier": "suru"
+        },
+        {
+          "name": "Buldog",
+          "tier": "suru"
+        },
+        {
+          "name": "Pomeranian",
+          "tier": "suru"
+        },
+        {
+          "name": "Dalmaçyalı",
+          "tier": "suru"
+        },
+        {
+          "name": "Beagle",
+          "tier": "suru"
+        },
+        {
+          "name": "Poodle",
+          "aliases": [
+            "Kaniş"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Çoban köpeği",
+          "tier": "suru"
+        },
+        {
+          "name": "Malaklı",
+          "aliases": [
+            "Aksaray malaklısı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kars çoban köpeği",
+          "aliases": [
+            "Kars"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Tazı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Samoyed",
+          "tier": "nadir"
+        },
+        {
+          "name": "Chow chow",
+          "tier": "nadir"
+        },
+        {
+          "name": "Shih tzu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cocker",
+          "tier": "nadir"
+        },
+        {
+          "name": "Maltese",
+          "aliases": [
+            "Malta terrier"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Yorkshire terrier",
+          "tier": "nadir"
+        },
+        {
+          "name": "Boxer",
+          "tier": "nadir"
+        },
+        {
+          "name": "Saint Bernard",
+          "aliases": [
+            "Bernard"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Akita",
+          "tier": "nadir"
+        },
+        {
+          "name": "Shiba inu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mastiff",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dogo argentino",
+          "tier": "nadir"
+        },
+        {
+          "name": "Corgi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Border collie",
+          "tier": "nadir"
+        },
+        {
+          "name": "Collie",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zağar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarsus çatalburun",
+          "aliases": [
+            "Çatalburun"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Sloughi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Basset",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Weimaraner",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cane corso",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bichon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Papillon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Whippet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Greyhound",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dachshund",
+          "aliases": [
+            "Sosis köpeği"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alaskan malamute",
+          "aliases": [
+            "Malamut"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Afgan tazısı",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-bocek",
+      "text": "Bir böcek söyle",
+      "hint": "(eklem bacaklılar dahil)",
+      "answers": [
+        {
+          "name": "Arı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sinek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Karınca",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kelebek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hamamböceği",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sivrisinek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Uğur böceği",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Çekirge",
+          "tier": "suru"
+        },
+        {
+          "name": "Ağustos böceği",
+          "tier": "suru"
+        },
+        {
+          "name": "Yusufçuk",
+          "tier": "suru"
+        },
+        {
+          "name": "Örümcek",
+          "tier": "suru"
+        },
+        {
+          "name": "Akrep",
+          "tier": "suru"
+        },
+        {
+          "name": "Pire",
+          "tier": "suru"
+        },
+        {
+          "name": "Bit",
+          "tier": "suru"
+        },
+        {
+          "name": "Tahtakurusu",
+          "tier": "suru"
+        },
+        {
+          "name": "Ateş böceği",
+          "tier": "suru"
+        },
+        {
+          "name": "Güve",
+          "tier": "suru"
+        },
+        {
+          "name": "Termit",
+          "tier": "suru"
+        },
+        {
+          "name": "Peygamber devesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Kırkayak",
+          "tier": "suru"
+        },
+        {
+          "name": "Eşek arısı",
+          "tier": "suru"
+        },
+        {
+          "name": "Kene",
+          "tier": "suru"
+        },
+        {
+          "name": "Bok böceği",
+          "tier": "suru"
+        },
+        {
+          "name": "Gergedan böceği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Geyik böceği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cırcır böceği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Danaburnu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pervane",
+          "tier": "nadir"
+        },
+        {
+          "name": "İpek böceği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tırtıl",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mayıs böceği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kara dul",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tesbih böceği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Su kaynatan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yaprak biti",
+          "tier": "nadir"
+        },
+        {
+          "name": "At sineği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kum sineği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tatarcık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Süne",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Gümüşçün",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kulağakaçan",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "doga-dil-deyim",
+      "text": "Bilinen bir Türk deyiminde ya da atasözünde geçen bir hayvan söyle",
+      "hint": "(ör. \"Eşek hoşaftan ne anlar\")",
+      "answers": [
+        {
+          "name": "Eşek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kedi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Köpek",
+          "aliases": [
+            "İt"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Kurt",
+          "tier": "plankton"
+        },
+        {
+          "name": "At",
+          "tier": "plankton"
+        },
+        {
+          "name": "Deve",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Tavuk",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Keçi",
+          "tier": "suru"
+        },
+        {
+          "name": "Koyun",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuzu",
+          "tier": "suru"
+        },
+        {
+          "name": "Karga",
+          "tier": "suru"
+        },
+        {
+          "name": "Balık",
+          "tier": "suru"
+        },
+        {
+          "name": "Horoz",
+          "tier": "suru"
+        },
+        {
+          "name": "Yılan",
+          "tier": "suru"
+        },
+        {
+          "name": "Ayı",
+          "tier": "suru"
+        },
+        {
+          "name": "Tilki",
+          "tier": "suru"
+        },
+        {
+          "name": "Fare",
+          "aliases": [
+            "Sıçan"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kaz",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuş",
+          "tier": "suru"
+        },
+        {
+          "name": "Öküz",
+          "tier": "suru"
+        },
+        {
+          "name": "İnek",
+          "tier": "suru"
+        },
+        {
+          "name": "Arı",
+          "tier": "suru"
+        },
+        {
+          "name": "Sinek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karınca",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaplumbağa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kartal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Aslan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Leylek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Baykuş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Serçe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tavşan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Domuz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Manda",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kurbağa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Keklik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Civciv",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pire",
+          "tier": "nadir"
+        },
+        {
+          "name": "Örümcek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yengeç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sansar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akrep",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Katır",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırlangıç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bülbül",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saksağan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kene",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuzgun",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Teke",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hamsi",
+          "tier": "hamsilyon"
+        }
+      ]
+    }
+  ]
+}

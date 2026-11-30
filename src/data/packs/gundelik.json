@@ -1,0 +1,3877 @@
+{
+  "pack": "gundelik",
+  "title": "Gündelik Hayat ve Spor",
+  "prompts": [
+    {
+      "id": "gundelik-futbol-kulubu",
+      "text": "Bir Türk futbol kulübü söyle",
+      "hint": "(Süper Lig'de en az bir sezon oynamış)",
+      "answers": [
+        {
+          "name": "Galatasaray",
+          "aliases": [
+            "GS",
+            "Cimbom"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Fenerbahçe",
+          "aliases": [
+            "FB"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Beşiktaş",
+          "aliases": [
+            "BJK"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Trabzonspor",
+          "aliases": [
+            "TS"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Bursaspor",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Göztepe",
+          "tier": "suru"
+        },
+        {
+          "name": "Başakşehir",
+          "aliases": [
+            "İstanbul Başakşehir"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Sivasspor",
+          "tier": "suru"
+        },
+        {
+          "name": "Kayserispor",
+          "tier": "suru"
+        },
+        {
+          "name": "Konyaspor",
+          "tier": "suru"
+        },
+        {
+          "name": "Antalyaspor",
+          "tier": "suru"
+        },
+        {
+          "name": "Gaziantep FK",
+          "aliases": [
+            "Gaziantepspor"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Altay",
+          "tier": "suru"
+        },
+        {
+          "name": "Samsunspor",
+          "tier": "suru"
+        },
+        {
+          "name": "Eskişehirspor",
+          "tier": "suru"
+        },
+        {
+          "name": "Kasımpaşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Alanyaspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rizespor",
+          "aliases": [
+            "Çaykur Rizespor"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Ankaragücü",
+          "aliases": [
+            "MKE Ankaragücü"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Gençlerbirliği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Denizlispor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Malatyaspor",
+          "aliases": [
+            "Yeni Malatyaspor"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Karşıyaka",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hatayspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Adana Demirspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Adanaspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kocaelispor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sakaryaspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Manisaspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Diyarbakırspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fatih Karagümrük",
+          "aliases": [
+            "Karagümrük"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Pendikspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bodrumspor",
+          "aliases": [
+            "Bodrum FK"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Eyüpspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Orduspor",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Vanspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erzurumspor",
+          "aliases": [
+            "BB Erzurumspor"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Giresunspor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ümraniyespor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İstanbulspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zeytinburnuspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vefa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boluspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zonguldakspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mersin İdmanyurdu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elazığspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kardemir Karabükspor",
+          "aliases": [
+            "Karabükspor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akhisarspor",
+          "aliases": [
+            "Akhisar Belediyespor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balıkesirspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayseri Erciyesspor",
+          "aliases": [
+            "Erciyesspor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Siirt Jetpa",
+          "aliases": [
+            "Siirtspor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Darıca Gençlerbirliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beykozspor",
+          "aliases": [
+            "Beykoz"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şekerspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Feriköy",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demirspor",
+          "aliases": [
+            "Ankara Demirspor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "PTT",
+          "aliases": [
+            "Ankara PTT"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uşakspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aydınspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kahramanmaraşspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tirespor",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-milli-futbolcu",
+      "text": "Bir Türk milli futbolcu söyle",
+      "hint": "(A Milli Takım'da en az bir maç oynamış)",
+      "answers": [
+        {
+          "name": "Hakan Şükür",
+          "tier": "plankton"
+        },
+        {
+          "name": "Arda Turan",
+          "tier": "plankton"
+        },
+        {
+          "name": "Arda Güler",
+          "tier": "plankton"
+        },
+        {
+          "name": "Rüştü Reçber",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hakan Çalhanoğlu",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kenan Yıldız",
+          "tier": "suru"
+        },
+        {
+          "name": "Lefter Küçükandonyadis",
+          "aliases": [
+            "Lefter"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Metin Oktay",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Tuncay Şanlı",
+          "tier": "suru"
+        },
+        {
+          "name": "Emre Belözoğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Nihat Kahveci",
+          "tier": "suru"
+        },
+        {
+          "name": "Alpay Özalan",
+          "tier": "suru"
+        },
+        {
+          "name": "Bülent Korkmaz",
+          "tier": "suru"
+        },
+        {
+          "name": "Hasan Şaş",
+          "tier": "suru"
+        },
+        {
+          "name": "Volkan Demirel",
+          "tier": "suru"
+        },
+        {
+          "name": "Burak Yılmaz",
+          "tier": "suru"
+        },
+        {
+          "name": "Cenk Tosun",
+          "tier": "suru"
+        },
+        {
+          "name": "Merih Demiral",
+          "tier": "suru"
+        },
+        {
+          "name": "Ferdi Kadıoğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Barış Alper Yılmaz",
+          "tier": "suru"
+        },
+        {
+          "name": "Tanju Çolak",
+          "tier": "suru"
+        },
+        {
+          "name": "Rıdvan Dilmen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Oğuz Çetin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sergen Yalçın",
+          "tier": "nadir"
+        },
+        {
+          "name": "Okan Buruk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ümit Davala",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tugay Kerimoğlu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ergün Penbe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fatih Terim",
+          "tier": "nadir"
+        },
+        {
+          "name": "Semih Şentürk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hamit Altıntop",
+          "tier": "nadir"
+        },
+        {
+          "name": "Halil Altıntop",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mehmet Topal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Selçuk İnan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gökhan Zan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Servet Çetin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ömer Çatkıç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Caner Erkin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ozan Tufan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kerem Aktürkoğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Uğurcan Çakır",
+          "tier": "nadir"
+        },
+        {
+          "name": "Orkun Kökçü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mert Günok",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeki Çelik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çağlar Söyüncü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaan Ayhan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Abdülkadir Ömür",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yusuf Yazıcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Emre Mor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nuri Şahin",
+          "tier": "nadir"
+        },
+        {
+          "name": "İlhan Mansız",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Can Bartu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Turgay Şeren",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cemil Turan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bülent Uygun",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şenol Güneş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Feyyaz Uçar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hami Mandıralı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abdullah Ercan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ogün Temizkanoğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fatih Akyel",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yıldıray Baştürk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hakan Ünsal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Umut Bulut",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gökdeniz Karadeniz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sabri Sarıoğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arda Okan Kurtulmuş",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-olimpiyat-madalyasi",
+      "text": "Olimpiyatlarda madalya kazanmış bir Türk sporcu söyle",
+      "answers": [
+        {
+          "name": "Naim Süleymanoğlu",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yusuf Dikeç",
+          "tier": "plankton"
+        },
+        {
+          "name": "Halil Mutlu",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hamza Yerlikaya",
+          "tier": "suru"
+        },
+        {
+          "name": "Nurcan Taylan",
+          "tier": "suru"
+        },
+        {
+          "name": "Busenaz Sürmeneli",
+          "tier": "suru"
+        },
+        {
+          "name": "Rıza Kayaalp",
+          "tier": "suru"
+        },
+        {
+          "name": "Taha Akgül",
+          "tier": "suru"
+        },
+        {
+          "name": "Mete Gazoz",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Elvan Abeylegesse",
+          "tier": "nadir"
+        },
+        {
+          "name": "Servet Tazegül",
+          "tier": "suru"
+        },
+        {
+          "name": "Yaşar Doğu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hamit Kaplan",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Mahmut Atalay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahmet Ayık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mithat Bayrak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseyin Akbaş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gazanfer Bilge",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nasuh Akar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Celal Atik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mustafa Dağıstanlı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mehmet Akif Pirim",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sedat Artuç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bahri Tanrıkulu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nur Tatar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Azize Tanrıkulu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hatice Kübra İlgün",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Buse Naz Çakıroğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Şevval İlayda Tarhan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hatice Akbaş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Soner Demirtaş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Selim Yaşar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Daniyar İsmayilov",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-turk-markasi",
+      "text": "Türkiye'de kurulmuş bir marka söyle",
+      "answers": [
+        {
+          "name": "Arçelik",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ülker",
+          "tier": "plankton"
+        },
+        {
+          "name": "Vestel",
+          "tier": "plankton"
+        },
+        {
+          "name": "Beko",
+          "tier": "plankton"
+        },
+        {
+          "name": "LC Waikiki",
+          "aliases": [
+            "LCW"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Koton",
+          "tier": "suru"
+        },
+        {
+          "name": "Mavi",
+          "aliases": [
+            "Mavi Jeans"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "DeFacto",
+          "tier": "suru"
+        },
+        {
+          "name": "Eti",
+          "tier": "suru"
+        },
+        {
+          "name": "Torku",
+          "tier": "suru"
+        },
+        {
+          "name": "Pınar",
+          "tier": "suru"
+        },
+        {
+          "name": "Sütaş",
+          "tier": "suru"
+        },
+        {
+          "name": "Tamek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tadım",
+          "tier": "nadir"
+        },
+        {
+          "name": "Togg",
+          "tier": "suru"
+        },
+        {
+          "name": "Turkcell",
+          "tier": "suru"
+        },
+        {
+          "name": "Türk Hava Yolları",
+          "aliases": [
+            "THY"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Pegasus",
+          "tier": "nadir"
+        },
+        {
+          "name": "Simit Sarayı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mado",
+          "tier": "suru"
+        },
+        {
+          "name": "Koska",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hacı Bekir",
+          "aliases": [
+            "Ali Muhiddin Hacı Bekir"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kurukahveci Mehmet Efendi",
+          "aliases": [
+            "Mehmet Efendi"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Penti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Vakko",
+          "tier": "nadir"
+        },
+        {
+          "name": "Beymen",
+          "tier": "nadir"
+        },
+        {
+          "name": "İpekyol",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kiğılı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Altınyıldız",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hatemoğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Flo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kinetix",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lumberjack",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polaris",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaca",
+          "tier": "nadir"
+        },
+        {
+          "name": "Paşabahçe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Korkmaz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Emsan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fakir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arzum",
+          "tier": "nadir"
+        },
+        {
+          "name": "Profilo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Altus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bellona",
+          "tier": "nadir"
+        },
+        {
+          "name": "İstikbal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Doğtaş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yataş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çilek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eczacıbaşı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "VitrA",
+          "tier": "nadir"
+        },
+        {
+          "name": "Duru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hayat Kimya",
+          "aliases": [
+            "Hayat"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pastavilla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Filiz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bingo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Uludağ",
+          "aliases": [
+            "Uludağ Gazoz"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızılay",
+          "aliases": [
+            "Kızılay Maden Suyu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Beypazarı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çamlıca",
+          "aliases": [
+            "Çamlıca Gazoz"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elvan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şölen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peyman",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çaykur",
+          "tier": "nadir"
+        },
+        {
+          "name": "Doğuş Çay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yörsan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Namet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Banvit",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şok",
+          "tier": "nadir"
+        },
+        {
+          "name": "BİM",
+          "tier": "suru"
+        },
+        {
+          "name": "A101",
+          "tier": "suru"
+        },
+        {
+          "name": "Migros",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Trendyol",
+          "tier": "suru"
+        },
+        {
+          "name": "Hepsiburada",
+          "tier": "nadir"
+        },
+        {
+          "name": "Getir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yemeksepeti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Peak Games",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayraktar",
+          "aliases": [
+            "Baykar"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Anadolu Isuzu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karsan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Otokar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Biscolata",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dido",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Laviva",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pınar Kido",
+          "aliases": [
+            "Kido"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gratis",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kahve Dünyası",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-banka",
+      "text": "Türkiye'de faaliyet gösteren bir banka söyle",
+      "answers": [
+        {
+          "name": "Ziraat Bankası",
+          "aliases": [
+            "Ziraat"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "İş Bankası",
+          "aliases": [
+            "Türkiye İş Bankası",
+            "İşbank"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Garanti BBVA",
+          "aliases": [
+            "Garanti",
+            "Garanti Bankası"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Akbank",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yapı Kredi",
+          "aliases": [
+            "YKB",
+            "Yapı Kredi Bankası"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Halkbank",
+          "aliases": [
+            "Halk Bankası"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "VakıfBank",
+          "aliases": [
+            "Vakıflar Bankası"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "QNB",
+          "aliases": [
+            "QNB Finansbank",
+            "Finansbank"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Denizbank",
+          "tier": "suru"
+        },
+        {
+          "name": "TEB",
+          "aliases": [
+            "Türk Ekonomi Bankası"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "ING",
+          "aliases": [
+            "ING Bank"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "HSBC",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şekerbank",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kuveyt Türk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Albaraka Türk",
+          "aliases": [
+            "Albaraka"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Türkiye Finans",
+          "tier": "nadir"
+        },
+        {
+          "name": "Enpara",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fibabanka",
+          "tier": "nadir"
+        },
+        {
+          "name": "Odeabank",
+          "tier": "nadir"
+        },
+        {
+          "name": "Anadolubank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alternatif Bank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Burgan Bank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "ICBC Turkey",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Citibank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ziraat Katılım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vakıf Katılım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Emlak Katılım",
+          "aliases": [
+            "Emlak Bankası"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Türkiye Kalkınma ve Yatırım Bankası",
+          "aliases": [
+            "Kalkınma Bankası"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eximbank",
+          "aliases": [
+            "Türk Eximbank"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İller Bankası",
+          "aliases": [
+            "İlbank"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türkiye Cumhuriyet Merkez Bankası",
+          "aliases": [
+            "Merkez Bankası",
+            "TCMB"
+          ],
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Pamukbank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İmar Bankası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Etibank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sümerbank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Osmanlı Bankası",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Papara",
+          "tier": "nadir"
+        },
+        {
+          "name": "Aktif Bank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Turkish Bank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Destekbank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hayat Finans",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dünya Katılım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deutsche Bank",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-araba-markasi",
+      "text": "Türkiye'de satılan bir otomobil markası söyle",
+      "answers": [
+        {
+          "name": "Fiat",
+          "tier": "plankton"
+        },
+        {
+          "name": "Renault",
+          "tier": "plankton"
+        },
+        {
+          "name": "Toyota",
+          "tier": "plankton"
+        },
+        {
+          "name": "BMW",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mercedes-Benz",
+          "aliases": [
+            "Mercedes"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Togg",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Tofaş",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Volkswagen",
+          "aliases": [
+            "VW"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ford",
+          "tier": "suru"
+        },
+        {
+          "name": "Hyundai",
+          "tier": "suru"
+        },
+        {
+          "name": "Honda",
+          "tier": "suru"
+        },
+        {
+          "name": "Opel",
+          "tier": "suru"
+        },
+        {
+          "name": "Peugeot",
+          "tier": "suru"
+        },
+        {
+          "name": "Audi",
+          "tier": "suru"
+        },
+        {
+          "name": "Dacia",
+          "tier": "nadir"
+        },
+        {
+          "name": "Citroën",
+          "aliases": [
+            "Citroen"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Skoda",
+          "tier": "nadir"
+        },
+        {
+          "name": "Seat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kia",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nissan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Volvo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tesla",
+          "tier": "suru"
+        },
+        {
+          "name": "Porsche",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ferrari",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lamborghini",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mazda",
+          "tier": "nadir"
+        },
+        {
+          "name": "Suzuki",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mitsubishi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Jeep",
+          "tier": "nadir"
+        },
+        {
+          "name": "Land Rover",
+          "aliases": [
+            "Range Rover"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Mini",
+          "tier": "nadir"
+        },
+        {
+          "name": "Alfa Romeo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cupra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chery",
+          "tier": "dipavi"
+        },
+        {
+          "name": "BYD",
+          "tier": "nadir"
+        },
+        {
+          "name": "MG",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Subaru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lexus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Jaguar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maserati",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bentley",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rolls-Royce",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aston Martin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "DS",
+          "aliases": [
+            "DS Automobiles"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Isuzu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "SsangYong",
+          "aliases": [
+            "KGM"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chevrolet",
+          "tier": "nadir"
+        },
+        {
+          "name": "Smart",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polestar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Leapmotor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anadol",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Murat",
+          "aliases": [
+            "Murat 124",
+            "Murat 131"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şahin",
+          "aliases": [
+            "Tofaş Şahin"
+          ],
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-sokak-oyunu",
+      "text": "Bir sokak oyunu söyle",
+      "hint": "(çocukların sokakta oynadığı geleneksel oyun)",
+      "answers": [
+        {
+          "name": "Saklambaç",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yakan top",
+          "tier": "plankton"
+        },
+        {
+          "name": "Seksek",
+          "tier": "plankton"
+        },
+        {
+          "name": "İp atlama",
+          "tier": "plankton"
+        },
+        {
+          "name": "Körebe",
+          "tier": "plankton"
+        },
+        {
+          "name": "Misket",
+          "aliases": [
+            "Bilye",
+            "Cicoz"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Elim sende",
+          "aliases": [
+            "Kovalamaca",
+            "Ebelemece"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Birdirbir",
+          "tier": "suru"
+        },
+        {
+          "name": "Mendil kapmaca",
+          "tier": "suru"
+        },
+        {
+          "name": "Uzun eşek",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Çelik çomak",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Dokuz taş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Beş taş",
+          "tier": "suru"
+        },
+        {
+          "name": "Kutu kutu pense",
+          "tier": "suru"
+        },
+        {
+          "name": "Aç kapıyı bezirgânbaşı",
+          "aliases": [
+            "Bezirgânbaşı",
+            "Bezirganbaşı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Yağ satarım bal satarım",
+          "tier": "nadir"
+        },
+        {
+          "name": "Köşe kapmaca",
+          "tier": "nadir"
+        },
+        {
+          "name": "Istop",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dombili",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Topaç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Uçurtma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çember çevirme",
+          "aliases": [
+            "Çember"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Dikmece",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kale kale",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tura",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayakkabı saklamaca",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Heykel",
+          "aliases": [
+            "Heykel heykel"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırmızı ışık yeşil ışık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sobe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tilki tilki saatin kaç",
+          "aliases": [
+            "Tilki saat kaç"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Halat çekme",
+          "tier": "nadir",
+          "aliases": [
+            "İp çekme"
+          ]
+        },
+        {
+          "name": "Çuval yarışı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yumurta kaşık yarışı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deve cüce",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sandalye kapmaca",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bayrak kapmaca",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polis hırsız",
+          "aliases": [
+            "Polisçilik"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Evcilik",
+          "tier": "suru"
+        },
+        {
+          "name": "Lastik atlama",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Gazoz kapağı",
+          "aliases": [
+            "Kapak oyunu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çelik",
+          "aliases": [
+            "Enek"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aşık",
+          "aliases": [
+            "Aşık kemiği"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ortada sıçan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ali Baba'nın çiftliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavşan tavşan",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-bakkal",
+      "text": "Bakkalda satılan bir şey söyle",
+      "answers": [
+        {
+          "name": "Ekmek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Süt",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sigara",
+          "tier": "plankton"
+        },
+        {
+          "name": "Gazete",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çikolata",
+          "tier": "plankton"
+        },
+        {
+          "name": "Leblebi tozu",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Sakız",
+          "tier": "suru"
+        },
+        {
+          "name": "Yumurta",
+          "tier": "suru"
+        },
+        {
+          "name": "Peynir",
+          "tier": "suru"
+        },
+        {
+          "name": "Su",
+          "tier": "suru"
+        },
+        {
+          "name": "Kola",
+          "tier": "suru"
+        },
+        {
+          "name": "Gazoz",
+          "tier": "suru"
+        },
+        {
+          "name": "Cips",
+          "tier": "suru"
+        },
+        {
+          "name": "Bisküvi",
+          "tier": "suru"
+        },
+        {
+          "name": "Dondurma",
+          "tier": "suru"
+        },
+        {
+          "name": "Yoğurt",
+          "tier": "suru"
+        },
+        {
+          "name": "Ayran",
+          "tier": "suru"
+        },
+        {
+          "name": "Makarna",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pirinç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şeker",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tuz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Un",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çay",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kahve",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yağ",
+          "tier": "nadir"
+        },
+        {
+          "name": "Salça",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeytin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sucuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Deterjan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tuvalet kâğıdı",
+          "aliases": [
+            "Tuvalet kağıdı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Peçete",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kibrit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çakmak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şampuan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sabun",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pil",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ampul",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çekirdek",
+          "tier": "suru"
+        },
+        {
+          "name": "Kraker",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gofret",
+          "tier": "nadir"
+        },
+        {
+          "name": "Meyve suyu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Soda",
+          "aliases": [
+            "Maden suyu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bulgur",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mercimek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nohut",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fasulye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Reçel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tereyağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Margarin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bulaşık süngeri",
+          "aliases": [
+            "Sünger"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çamaşır suyu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çöp poşeti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Islak mendil",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Diş macunu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Jilet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalem",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Defter",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bira",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rakı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lokum",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pişmaniye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kâğıt helva",
+          "aliases": [
+            "Kağıt helva"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Salam",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Konserve",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ton balığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Simit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Veresiye defteri",
+          "aliases": [
+            "Veresiye"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Bulaşık deterjanı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kolonya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lolipop",
+          "aliases": [
+            "Lolipop şeker"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Jelibon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Biber salçası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuru üzüm",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sirke",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pul biber",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karabiber",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Toz şeker",
+          "aliases": [
+            "Küp şeker"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Milli Piyango",
+          "aliases": [
+            "Piyango bileti",
+            "Kazı kazan"
+          ],
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-sehir-urunu",
+      "text": "Bir şehriyle meşhur bir yöresel ürün söyle",
+      "hint": "(Malatya → kayısı gibi)",
+      "answers": [
+        {
+          "name": "Kayısı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Baklava",
+          "tier": "plankton"
+        },
+        {
+          "name": "Fındık",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çay",
+          "tier": "plankton"
+        },
+        {
+          "name": "İskender",
+          "aliases": [
+            "İskender kebap"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Pastırma",
+          "tier": "suru"
+        },
+        {
+          "name": "Antep fıstığı",
+          "aliases": [
+            "Fıstık"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kestane şekeri",
+          "tier": "suru"
+        },
+        {
+          "name": "Pişmaniye",
+          "tier": "suru"
+        },
+        {
+          "name": "Lokum",
+          "tier": "suru"
+        },
+        {
+          "name": "Tahin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kiraz",
+          "tier": "suru"
+        },
+        {
+          "name": "Hamsi",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Leblebi",
+          "tier": "suru"
+        },
+        {
+          "name": "Kadayıf",
+          "aliases": [
+            "Künefe"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Simit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Peynir helvası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sucuk",
+          "tier": "suru"
+        },
+        {
+          "name": "Mantı",
+          "tier": "suru"
+        },
+        {
+          "name": "Tavşanlı leblebi",
+          "aliases": [
+            "Leblebi tozu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Afyon kaymağı",
+          "aliases": [
+            "Kaymak"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Elma",
+          "tier": "nadir"
+        },
+        {
+          "name": "İncir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Üzüm",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeytin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeytinyağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Portakal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karpuz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şeftali",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tütün",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pamuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Biber",
+          "aliases": [
+            "İsot",
+            "Urfa biberi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Çiğ köfte",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lahmacun",
+          "tier": "nadir"
+        },
+        {
+          "name": "Adana kebap",
+          "tier": "suru"
+        },
+        {
+          "name": "Etli ekmek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tantuni",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cevizli sucuk",
+          "aliases": [
+            "Pestil",
+            "Köme"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gül",
+          "aliases": [
+            "Gül yağı",
+            "Gül suyu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Halı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bıçak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lületaşı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oltu taşı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bakır",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Havlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kilim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çini",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İpek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaşar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tulum peyniri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Otlu peynir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Civil peyniri",
+          "aliases": [
+            "Çeçil"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Höşmerim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cezerye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayva",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuru fasulye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pirinç",
+          "aliases": [
+            "Osmancık pirinci"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dondurma",
+          "aliases": [
+            "Maraş dondurması"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kömür",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mermer",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mısır",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kabak tatlısı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarhana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pide",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kokoreç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kumru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boyoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ekmek kadayıfı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cağ kebabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tirit",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Etli pide",
+          "aliases": [
+            "Bafra pidesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuymak",
+          "aliases": [
+            "Mıhlama"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıyer böreği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayburt tava",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muşmula",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavuk göğsü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bergama tulumu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Safran",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-dugun",
+      "text": "Türk düğünlerinde görülen bir gelenek söyle",
+      "answers": [
+        {
+          "name": "Kına gecesi",
+          "aliases": [
+            "Kına"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Takı takma",
+          "aliases": [
+            "Takı",
+            "Altın takma"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Halay",
+          "tier": "plankton"
+        },
+        {
+          "name": "Gelin alma",
+          "tier": "plankton"
+        },
+        {
+          "name": "Söz",
+          "aliases": [
+            "Söz kesme"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Nişan",
+          "tier": "suru"
+        },
+        {
+          "name": "Kız isteme",
+          "tier": "suru"
+        },
+        {
+          "name": "Bel kuşağı",
+          "aliases": [
+            "Kırmızı kuşak",
+            "Bekaret kuşağı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kapı tutma",
+          "tier": "suru"
+        },
+        {
+          "name": "Ayakkabıya isim yazma",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Konvoy",
+          "aliases": [
+            "Korna çalma"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Silah atma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Davul zurna",
+          "tier": "suru"
+        },
+        {
+          "name": "Çeyiz",
+          "tier": "suru"
+        },
+        {
+          "name": "Çeyiz serme",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tuzlu kahve",
+          "tier": "suru"
+        },
+        {
+          "name": "Pasta kesme",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gelin çiçeği atma",
+          "aliases": [
+            "Buket atma",
+            "Gelin buketi"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ayağa basma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gelin damat dansı",
+          "aliases": [
+            "İlk dans"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Duvak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kazan kaldırma",
+          "aliases": [
+            "Düğün yemeği"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Keşkek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Damat tıraşı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sağdıç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nikah şekeri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gelin hamamı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bayrak dikme",
+          "aliases": [
+            "Düğün bayrağı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Testi kırma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kapıya yağ sürme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nar atma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Okuntu",
+          "aliases": [
+            "Davetiye dağıtma"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yüz görümlüğü",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Baş bağlama",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gerdek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Duvağın açılması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Para takma",
+          "aliases": [
+            "Para yapıştırma"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Horon",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeybek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çiftetelli",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gelin arabası süsleme",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kına yakma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yüzük takma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şerbet içme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Başlık parası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bohça",
+          "aliases": [
+            "Bohça sergisi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kına türküsü",
+          "aliases": [
+            "Yüksek yüksek tepelere"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gelini ağlatma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pilav dağıtma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Damat bohçası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yatak serme",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-meslek",
+      "text": "Bir meslek söyle",
+      "answers": [
+        {
+          "name": "Doktor",
+          "aliases": [
+            "Hekim"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Öğretmen",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mühendis",
+          "tier": "plankton"
+        },
+        {
+          "name": "Avukat",
+          "tier": "plankton"
+        },
+        {
+          "name": "Polis",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hemşire",
+          "tier": "suru"
+        },
+        {
+          "name": "Asker",
+          "tier": "suru"
+        },
+        {
+          "name": "Pilot",
+          "tier": "suru"
+        },
+        {
+          "name": "Aşçı",
+          "tier": "suru"
+        },
+        {
+          "name": "Garson",
+          "tier": "suru"
+        },
+        {
+          "name": "Şoför",
+          "aliases": [
+            "Sürücü"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Hakim",
+          "aliases": [
+            "Yargıç"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Savcı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mimar",
+          "tier": "suru"
+        },
+        {
+          "name": "Berber",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuaför",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fırıncı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kasap",
+          "tier": "suru"
+        },
+        {
+          "name": "Bakkal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Manav",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çiftçi",
+          "tier": "suru"
+        },
+        {
+          "name": "Balıkçı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Marangoz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Terzi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tesisatçı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Elektrikçi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Boyacı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muhasebeci",
+          "aliases": [
+            "Mali müşavir"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Eczacı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Diş hekimi",
+          "aliases": [
+            "Dişçi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Veteriner",
+          "tier": "nadir"
+        },
+        {
+          "name": "Psikolog",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gazeteci",
+          "tier": "nadir"
+        },
+        {
+          "name": "İtfaiyeci",
+          "tier": "suru"
+        },
+        {
+          "name": "Postacı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kapıcı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bekçi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çöpçü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muhtar",
+          "tier": "nadir"
+        },
+        {
+          "name": "İmam",
+          "tier": "nadir"
+        },
+        {
+          "name": "Müezzin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaptan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hostes",
+          "aliases": [
+            "Kabin memuru"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Oyuncu",
+          "aliases": [
+            "Aktör"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Şarkıcı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ressam",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yazar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Futbolcu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yazılımcı",
+          "aliases": [
+            "Programcı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bankacı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Memur",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tamirci",
+          "aliases": [
+            "Oto tamircisi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Simitçi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kunduracı",
+          "aliases": [
+            "Ayakkabıcı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalaycı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bakırcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demirci",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nalbant",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Semerci",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saraç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hamal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seyis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çoban",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arıcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madenci",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kuyumcu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Saatçi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çilingir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Camcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sıvacı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaynakçı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tornacı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Döşemeci",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ciltçi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hattat",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kâtip",
+          "aliases": [
+            "Katip",
+            "Sekreter"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Noter",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arabulucu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aktüer",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ebe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fizyoterapist",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Diyetisyen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arkeolog",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Astronot",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Dalgıç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rehber",
+          "aliases": [
+            "Turist rehberi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Simsar",
+          "aliases": [
+            "Emlakçı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kahveci",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çaycı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seyyar satıcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hallaç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yorgancı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bileyici",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sünnetçi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tellal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayıkçı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Değirmenci",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bostancı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pilavcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sucu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eskici",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kebapçı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muhabbet tellalı",
+          "aliases": [
+            "Çöpçatan"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lostracı",
+          "aliases": [
+            "Ayakkabı boyacısı"
+          ],
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-tv-kanali",
+      "text": "Bir Türk televizyon kanalı söyle",
+      "hint": "(ulusal yayın yapmış)",
+      "answers": [
+        {
+          "name": "TRT 1",
+          "aliases": [
+            "TRT"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Show TV",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kanal D",
+          "tier": "plankton"
+        },
+        {
+          "name": "ATV",
+          "tier": "plankton"
+        },
+        {
+          "name": "Star TV",
+          "tier": "plankton"
+        },
+        {
+          "name": "Fox TV",
+          "aliases": [
+            "Now",
+            "Now TV",
+            "Fox"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "TV8",
+          "tier": "suru"
+        },
+        {
+          "name": "Kanal 7",
+          "tier": "suru"
+        },
+        {
+          "name": "Interstar",
+          "tier": "cokbilmis",
+          "aliases": [
+            "Magic Box"
+          ]
+        },
+        {
+          "name": "NTV",
+          "tier": "suru"
+        },
+        {
+          "name": "CNN Türk",
+          "tier": "suru"
+        },
+        {
+          "name": "Habertürk",
+          "tier": "suru"
+        },
+        {
+          "name": "TRT Spor",
+          "tier": "nadir"
+        },
+        {
+          "name": "TRT Haber",
+          "tier": "nadir"
+        },
+        {
+          "name": "TRT Çocuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "TRT 2",
+          "tier": "nadir"
+        },
+        {
+          "name": "TRT Belgesel",
+          "tier": "nadir"
+        },
+        {
+          "name": "TRT Müzik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT Avaz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT Kurdî",
+          "aliases": [
+            "TRT 6"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT Türk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT World",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT Arabi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT 3",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT 4",
+          "aliases": [
+            "TRT GAP"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halk TV",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sözcü TV",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tele1",
+          "tier": "dipavi"
+        },
+        {
+          "name": "A Haber",
+          "tier": "nadir"
+        },
+        {
+          "name": "TGRT",
+          "aliases": [
+            "TGRT Haber"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Beyaz TV",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ülke TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "24 TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bloomberg HT",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ekotürk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Teve2",
+          "aliases": [
+            "Tv2"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "360",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cine5",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kral TV",
+          "tier": "nadir"
+        },
+        {
+          "name": "Power TV",
+          "tier": "nadir"
+        },
+        {
+          "name": "Number One TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dream TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Minika",
+          "aliases": [
+            "Minika Çocuk",
+            "Minika Go"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cartoon Network",
+          "tier": "nadir"
+        },
+        {
+          "name": "beIN Sports",
+          "aliases": [
+            "Lig TV"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "S Sport",
+          "tier": "dipavi"
+        },
+        {
+          "name": "A Spor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "NTV Spor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "GS TV",
+          "tier": "nadir"
+        },
+        {
+          "name": "FB TV",
+          "tier": "nadir"
+        },
+        {
+          "name": "BJK TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Flash TV",
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Kanal 6",
+          "tier": "dipavi"
+        },
+        {
+          "name": "HBB",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Samanyolu TV",
+          "aliases": [
+            "STV"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kanal 1",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meltem TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ulusal Kanal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "DMAX",
+          "tier": "nadir"
+        },
+        {
+          "name": "TLC",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bengütürk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kanal 24",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Semerkand TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Diyanet TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TV100",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TV 5",
+          "tier": "dipavi"
+        }
+      ]
+    },
+    {
+      "id": "gundelik-mutfak-aleti",
+      "text": "Bir mutfak aleti söyle",
+      "hint": "(mutfak eşyası veya gereci)",
+      "answers": [
+        {
+          "name": "Bıçak",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tencere",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tava",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kaşık",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çatal",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çaydanlık",
+          "tier": "suru"
+        },
+        {
+          "name": "Cezve",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Düdüklü tencere",
+          "tier": "suru"
+        },
+        {
+          "name": "Kevgir",
+          "tier": "suru"
+        },
+        {
+          "name": "Kepçe",
+          "tier": "suru"
+        },
+        {
+          "name": "Spatula",
+          "tier": "suru"
+        },
+        {
+          "name": "Rende",
+          "tier": "suru"
+        },
+        {
+          "name": "Süzgeç",
+          "tier": "suru"
+        },
+        {
+          "name": "Oklava",
+          "tier": "suru"
+        },
+        {
+          "name": "Blender",
+          "tier": "suru"
+        },
+        {
+          "name": "Mikser",
+          "tier": "suru"
+        },
+        {
+          "name": "Tost makinesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Kesme tahtası",
+          "aliases": [
+            "Kesim tahtası"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Tabak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bardak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fincan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tepsi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fırın",
+          "tier": "nadir"
+        },
+        {
+          "name": "Buzdolabı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ocak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mikrodalga",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bulaşık makinesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Su ısıtıcısı",
+          "aliases": [
+            "Kettle"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Airfryer",
+          "aliases": [
+            "Hava fritözü"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Fritöz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kahve makinesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çay makinesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Robot",
+          "aliases": [
+            "Mutfak robotu",
+            "Rondo"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Doğrayıcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Havan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarımsak ezici",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Konserve açacağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şişe açacağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tirbuşon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Soyacak",
+          "aliases": [
+            "Soyma bıçağı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çırpıcı",
+          "aliases": [
+            "Çırpma teli"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Merdane",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sac",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güveç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kazan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Termos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kıyma makinesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Limon sıkacağı",
+          "aliases": [
+            "Narenciye sıkacağı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuzluk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ekmek bıçağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Satır",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Huni",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ölçü kabı",
+          "aliases": [
+            "Ölçü kaşığı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kek kalıbı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Borcam",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sahan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bileği taşı",
+          "aliases": [
+            "Bileme taşı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kevgir kaşık",
+          "aliases": [
+            "Delikli kepçe"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mangal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Semaver",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yoğurt makinesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ekmek kızartma makinesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tel süzgeç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kıyma zırhı",
+          "aliases": [
+            "Zırh"
+          ],
+          "tier": "hamsilyon"
+        },
+        {
+          "name": "Çay süzgeci",
+          "tier": "dipavi"
+        }
+      ]
+    }
+  ]
+}

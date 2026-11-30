@@ -1,0 +1,2348 @@
+{
+  "pack": "eglence",
+  "title": "Kültür ve Eğlence",
+  "prompts": [
+    {
+      "id": "eglence-yesilcam-oyuncu",
+      "text": "Bir Yeşilçam oyuncusu söyle",
+      "hint": "(1950–1990 arası Türk sinemasında başrol ya da önemli rol oynamış)",
+      "answers": [
+        {
+          "name": "Kemal Sunal",
+          "tier": "plankton"
+        },
+        {
+          "name": "Türkan Şoray",
+          "tier": "plankton"
+        },
+        {
+          "name": "Cüneyt Arkın",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tarık Akan",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hülya Koçyiğit",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kadir İnanır",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sadri Alışık",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Ayhan Işık",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Fatma Girik",
+          "tier": "suru"
+        },
+        {
+          "name": "Filiz Akın",
+          "tier": "suru"
+        },
+        {
+          "name": "Münir Özkul",
+          "tier": "suru"
+        },
+        {
+          "name": "Adile Naşit",
+          "tier": "suru"
+        },
+        {
+          "name": "Şener Şen",
+          "tier": "suru"
+        },
+        {
+          "name": "Ekrem Bora",
+          "tier": "suru"
+        },
+        {
+          "name": "Göksel Arsoy",
+          "tier": "suru"
+        },
+        {
+          "name": "Yılmaz Güney",
+          "tier": "suru"
+        },
+        {
+          "name": "Halit Akçatepe",
+          "tier": "suru"
+        },
+        {
+          "name": "Ayşen Gruda",
+          "tier": "suru"
+        },
+        {
+          "name": "Belgin Doruk",
+          "tier": "suru"
+        },
+        {
+          "name": "Öztürk Serengil",
+          "tier": "suru"
+        },
+        {
+          "name": "Erol Taş",
+          "tier": "suru"
+        },
+        {
+          "name": "Müjde Ar",
+          "tier": "suru"
+        },
+        {
+          "name": "Ahmet Mekin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ediz Hun",
+          "tier": "nadir"
+        },
+        {
+          "name": "İzzet Günay",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yıldız Kenter",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hale Soygazi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Perran Kutman",
+          "tier": "nadir"
+        },
+        {
+          "name": "Neriman Köksal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Turgut Özatay",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kenan Pars",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayfer Feray",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tamer Yiğit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Selda Alkor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muhterem Nur",
+          "tier": "nadir"
+        },
+        {
+          "name": "Necdet Mahfi Ayral",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayla Algan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeki Alasya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Metin Akpınar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cahit Irgat",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kazım Kartal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Feri Cansel",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sami Hazinses",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ali Şen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuncel Kurtiz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neşe Yulaç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseyin Peyda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Atıf Kaptan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Reşit Gürzap",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bilal İnci",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nubar Terziyan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hulusi Kentmen",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-yesilcam-film",
+      "text": "Bir Yeşilçam filmi söyle",
+      "hint": "(1990 öncesi çekilmiş Türk filmi)",
+      "answers": [
+        {
+          "name": "Hababam Sınıfı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Selvi Boylum Al Yazmalım",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tosun Paşa",
+          "tier": "plankton"
+        },
+        {
+          "name": "Neşeli Günler",
+          "tier": "plankton"
+        },
+        {
+          "name": "Süt Kardeşler",
+          "tier": "plankton"
+        },
+        {
+          "name": "Dünyayı Kurtaran Adam",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Bizim Aile",
+          "tier": "suru"
+        },
+        {
+          "name": "Gülen Gözler",
+          "tier": "suru"
+        },
+        {
+          "name": "Sev Kardeşim",
+          "tier": "suru"
+        },
+        {
+          "name": "Kibar Feyzo",
+          "tier": "suru"
+        },
+        {
+          "name": "Çöpçüler Kralı",
+          "tier": "suru"
+        },
+        {
+          "name": "Mavi Boncuk",
+          "tier": "suru"
+        },
+        {
+          "name": "Şabanoğlu Şaban",
+          "tier": "suru"
+        },
+        {
+          "name": "Aile Şerefi",
+          "tier": "suru"
+        },
+        {
+          "name": "Canım Kardeşim",
+          "tier": "suru"
+        },
+        {
+          "name": "Hababam Sınıfı Sınıfta Kaldı",
+          "tier": "suru"
+        },
+        {
+          "name": "Kapıcılar Kralı",
+          "tier": "suru"
+        },
+        {
+          "name": "Zübük",
+          "tier": "suru"
+        },
+        {
+          "name": "Ah Nerede",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yedi Kocalı Hürmüz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Turist Ömer",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayşecik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gırgıriye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sürü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yol",
+          "tier": "nadir"
+        },
+        {
+          "name": "Umut",
+          "tier": "nadir"
+        },
+        {
+          "name": "Susuz Yaz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şoför Nebahat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Davaro",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tatlı Dillim",
+          "tier": "nadir"
+        },
+        {
+          "name": "Banker Bilo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arkadaş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Muhsin Bey",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gelin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Düğün",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sultan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Köyden İndim Şehire",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tarkan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Malkoçoğlu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Battal Gazi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kara Murat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gurbet Kuşları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hudutların Kanunu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yılanların Öcü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızılırmak Karakoyun",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Acı Hayat",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bir Yudum Sevgi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Diyet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ağıt",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuyu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Otobüs",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vesikalı Yarim",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-dizi",
+      "text": "Bir Türk dizisi söyle",
+      "hint": "(ulusal kanalda yayınlanmış)",
+      "answers": [
+        {
+          "name": "Kurtlar Vadisi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Muhteşem Yüzyıl",
+          "tier": "plankton"
+        },
+        {
+          "name": "Aşk-ı Memnu",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yaprak Dökümü",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ezel",
+          "tier": "plankton"
+        },
+        {
+          "name": "Avrupa Yakası",
+          "tier": "plankton"
+        },
+        {
+          "name": "Behzat Ç.",
+          "tier": "plankton"
+        },
+        {
+          "name": "Leyla ile Mecnun",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Bizimkiler",
+          "tier": "suru"
+        },
+        {
+          "name": "Süper Baba",
+          "tier": "suru"
+        },
+        {
+          "name": "Çocuklar Duymasın",
+          "tier": "suru"
+        },
+        {
+          "name": "Kara Sevda",
+          "tier": "suru"
+        },
+        {
+          "name": "Diriliş Ertuğrul",
+          "tier": "suru"
+        },
+        {
+          "name": "Yalan Dünya",
+          "tier": "suru"
+        },
+        {
+          "name": "Arka Sokaklar",
+          "tier": "suru"
+        },
+        {
+          "name": "Gümüş",
+          "tier": "suru"
+        },
+        {
+          "name": "Kardeş Payı",
+          "tier": "suru"
+        },
+        {
+          "name": "Ekmek Teknesi",
+          "tier": "suru"
+        },
+        {
+          "name": "Bir İstanbul Masalı",
+          "tier": "suru"
+        },
+        {
+          "name": "Asmalı Konak",
+          "tier": "suru"
+        },
+        {
+          "name": "Sihirli Annem",
+          "tier": "suru"
+        },
+        {
+          "name": "Ihlamurlar Altında",
+          "tier": "suru"
+        },
+        {
+          "name": "Çukur",
+          "tier": "suru"
+        },
+        {
+          "name": "Kırgın Çiçekler",
+          "tier": "suru"
+        },
+        {
+          "name": "Fatmagül'ün Suçu Ne?",
+          "tier": "suru"
+        },
+        {
+          "name": "Masumlar Apartmanı",
+          "tier": "suru"
+        },
+        {
+          "name": "Kuruluş Osman",
+          "tier": "suru"
+        },
+        {
+          "name": "Şehnaz Tango",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tatlı Hayat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bir Demet Tiyatro",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cennet Mahallesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kavak Yelleri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akasya Durağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yabancı Damat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kuzey Güney",
+          "tier": "nadir"
+        },
+        {
+          "name": "Poyraz Karayel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Doktorlar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kertenkele",
+          "tier": "nadir"
+        },
+        {
+          "name": "Huzur Sokağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kiralık Aşk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hanımın Çiftliği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çalıkuşu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Seksenler",
+          "tier": "nadir"
+        },
+        {
+          "name": "Öyle Bir Geçer Zaman ki",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hatırla Sevgili",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hayat Bilgisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Payitaht Abdülhamid",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sıla",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yeditepe İstanbul",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çiçek Taksi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mahallenin Muhtarları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ferhunde Hanımlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuruntu Ailesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kartallar Yüksek Uçar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaybolan Yıllar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Olacak O Kadar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dudaktan Kalbe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Perihan Abla",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-pop",
+      "text": "Bir Türk pop şarkıcısı söyle",
+      "answers": [
+        {
+          "name": "Tarkan",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sezen Aksu",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hadise",
+          "tier": "plankton"
+        },
+        {
+          "name": "Hande Yener",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mustafa Sandal",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ajda Pekkan",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yonca Evcimik",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Gülşen",
+          "tier": "suru"
+        },
+        {
+          "name": "Demet Akalın",
+          "tier": "suru"
+        },
+        {
+          "name": "Sertab Erener",
+          "tier": "suru"
+        },
+        {
+          "name": "Kenan Doğulu",
+          "tier": "suru"
+        },
+        {
+          "name": "Yıldız Tilbe",
+          "tier": "suru"
+        },
+        {
+          "name": "Sibel Can",
+          "tier": "suru"
+        },
+        {
+          "name": "Serdar Ortaç",
+          "tier": "suru"
+        },
+        {
+          "name": "Murat Boz",
+          "tier": "suru"
+        },
+        {
+          "name": "Bengü",
+          "tier": "suru"
+        },
+        {
+          "name": "Ebru Gündeş",
+          "tier": "suru"
+        },
+        {
+          "name": "Nil Karaibrahimgil",
+          "tier": "suru"
+        },
+        {
+          "name": "Ziynet Sali",
+          "tier": "suru"
+        },
+        {
+          "name": "Emre Aydın",
+          "tier": "suru"
+        },
+        {
+          "name": "Simge",
+          "tier": "suru"
+        },
+        {
+          "name": "Edis",
+          "tier": "suru"
+        },
+        {
+          "name": "Aleyna Tilki",
+          "tier": "suru"
+        },
+        {
+          "name": "Yalın",
+          "tier": "suru"
+        },
+        {
+          "name": "Sıla",
+          "tier": "suru"
+        },
+        {
+          "name": "Göksel",
+          "tier": "suru"
+        },
+        {
+          "name": "Mustafa Ceceli",
+          "tier": "suru"
+        },
+        {
+          "name": "Mabel Matiz",
+          "tier": "suru"
+        },
+        {
+          "name": "Levent Yüksel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ercan Saatçi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Burak Kut",
+          "tier": "nadir"
+        },
+        {
+          "name": "Harun Kolçak",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nilüfer",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nazan Öncel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kayahan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Candan Erçetin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Deniz Seki",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tan Taşçı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Jale",
+          "tier": "nadir"
+        },
+        {
+          "name": "Asya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gökhan Özen",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hakan Peker",
+          "tier": "nadir"
+        },
+        {
+          "name": "Özcan Deniz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Işın Karaca",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zerrin Özer",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rafet El Roman",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ferda Anıl Yarkın",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doğuş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayşegül Aldinç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Reyhan Karaca",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çelik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Emel Müftüoğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seden Gürel",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ajlan Büyükburç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nükhet Duru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Grup Vitamin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mirkelam",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-rock",
+      "text": "Bir Türk rock grubu ya da rock müzisyeni söyle",
+      "answers": [
+        {
+          "name": "Duman",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mor ve Ötesi",
+          "tier": "plankton"
+        },
+        {
+          "name": "Teoman",
+          "tier": "plankton"
+        },
+        {
+          "name": "Barış Manço",
+          "tier": "plankton"
+        },
+        {
+          "name": "Cem Karaca",
+          "tier": "plankton"
+        },
+        {
+          "name": "maNga",
+          "tier": "plankton"
+        },
+        {
+          "name": "Erkin Koray",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Şebnem Ferah",
+          "tier": "suru"
+        },
+        {
+          "name": "Athena",
+          "tier": "suru"
+        },
+        {
+          "name": "Kurtalan Ekspres",
+          "tier": "suru"
+        },
+        {
+          "name": "Pentagram",
+          "aliases": [
+            "Mezarkabul"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Model",
+          "tier": "suru"
+        },
+        {
+          "name": "Gripin",
+          "tier": "suru"
+        },
+        {
+          "name": "Vega",
+          "tier": "suru"
+        },
+        {
+          "name": "Haluk Levent",
+          "tier": "suru"
+        },
+        {
+          "name": "Kargo",
+          "tier": "suru"
+        },
+        {
+          "name": "Hayko Cepkin",
+          "tier": "suru"
+        },
+        {
+          "name": "Pinhani",
+          "tier": "suru"
+        },
+        {
+          "name": "Redd",
+          "tier": "suru"
+        },
+        {
+          "name": "Kurban",
+          "tier": "suru"
+        },
+        {
+          "name": "Zakkum",
+          "tier": "suru"
+        },
+        {
+          "name": "Yüksek Sadakat",
+          "tier": "suru"
+        },
+        {
+          "name": "Badem",
+          "tier": "suru"
+        },
+        {
+          "name": "MFÖ",
+          "aliases": [
+            "Mazhar-Fuat-Özkan"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Moğollar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fikret Kızılok",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kesmeşeker",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bulutsuzluk Özlemi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Objektif",
+          "tier": "nadir"
+        },
+        {
+          "name": "Feridun Düzağaç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ogün Sanlısoy",
+          "tier": "nadir"
+        },
+        {
+          "name": "Aylin Aslım",
+          "tier": "nadir"
+        },
+        {
+          "name": "3 Hürel",
+          "aliases": [
+            "Üç Hürel"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Cahit Berkay",
+          "tier": "nadir"
+        },
+        {
+          "name": "Selda Bağcan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Replikas",
+          "tier": "nadir"
+        },
+        {
+          "name": "Baba Zula",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kıraç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rashit",
+          "tier": "nadir"
+        },
+        {
+          "name": "Adamlar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Büyük Ev Ablukada",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gece",
+          "tier": "nadir"
+        },
+        {
+          "name": "Son Feci Bisiklet",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mavi Işıklar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaygısızlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Silüetler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apaşlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Edip Akbayram",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Haramiler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Almora",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dolapdere Big Gang",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yavuz Çetin",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-rap",
+      "text": "Bir Türk rapçi söyle",
+      "answers": [
+        {
+          "name": "Ceza",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sagopa Kajmer",
+          "aliases": [
+            "Sagopa"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Ezhel",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ben Fero",
+          "tier": "plankton"
+        },
+        {
+          "name": "Gazapizm",
+          "tier": "plankton"
+        },
+        {
+          "name": "Şanışer",
+          "tier": "plankton"
+        },
+        {
+          "name": "Cartel",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Killa Hakan",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Motive",
+          "tier": "suru"
+        },
+        {
+          "name": "Uzi",
+          "tier": "suru"
+        },
+        {
+          "name": "Lvbel C5",
+          "tier": "suru"
+        },
+        {
+          "name": "Khontkar",
+          "tier": "suru"
+        },
+        {
+          "name": "Norm Ender",
+          "tier": "suru"
+        },
+        {
+          "name": "Hidra",
+          "tier": "suru"
+        },
+        {
+          "name": "Allame",
+          "tier": "suru"
+        },
+        {
+          "name": "Contra",
+          "tier": "suru"
+        },
+        {
+          "name": "Patron",
+          "tier": "suru"
+        },
+        {
+          "name": "Murda",
+          "tier": "suru"
+        },
+        {
+          "name": "Reynmen",
+          "tier": "suru"
+        },
+        {
+          "name": "Sefo",
+          "tier": "suru"
+        },
+        {
+          "name": "Heijan",
+          "tier": "suru"
+        },
+        {
+          "name": "Çakal",
+          "tier": "suru"
+        },
+        {
+          "name": "Defkhan",
+          "tier": "suru"
+        },
+        {
+          "name": "Anıl Piyancı",
+          "tier": "suru"
+        },
+        {
+          "name": "Tankurt Manas",
+          "tier": "suru"
+        },
+        {
+          "name": "Ati242",
+          "tier": "suru"
+        },
+        {
+          "name": "Batuflex",
+          "tier": "suru"
+        },
+        {
+          "name": "Blok3",
+          "tier": "suru"
+        },
+        {
+          "name": "Mero",
+          "tier": "suru"
+        },
+        {
+          "name": "Aga B",
+          "tier": "suru"
+        },
+        {
+          "name": "Kolera",
+          "tier": "nadir"
+        },
+        {
+          "name": "Joker",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dr. Fuchs",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tepki",
+          "tier": "nadir"
+        },
+        {
+          "name": "Massaka",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şehinşah",
+          "tier": "nadir"
+        },
+        {
+          "name": "No.1",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kezzo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pit10",
+          "tier": "nadir"
+        },
+        {
+          "name": "Saian",
+          "tier": "nadir"
+        },
+        {
+          "name": "Grogi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Organize",
+          "tier": "nadir"
+        },
+        {
+          "name": "Era7capone",
+          "tier": "nadir"
+        },
+        {
+          "name": "Silahsız Kuvvet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fuat",
+          "aliases": [
+            "Fuat Ergin"
+          ],
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-halk-arabesk",
+      "text": "Bir türkü, halk müziği ya da arabesk sanatçısı söyle",
+      "answers": [
+        {
+          "name": "Müslüm Gürses",
+          "tier": "plankton"
+        },
+        {
+          "name": "Orhan Gencebay",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ferdi Tayfur",
+          "tier": "plankton"
+        },
+        {
+          "name": "İbrahim Tatlıses",
+          "tier": "plankton"
+        },
+        {
+          "name": "Neşet Ertaş",
+          "tier": "plankton"
+        },
+        {
+          "name": "Bergen",
+          "tier": "plankton"
+        },
+        {
+          "name": "Âşık Veysel",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Hakan Altun",
+          "tier": "suru"
+        },
+        {
+          "name": "Kibariye",
+          "tier": "suru"
+        },
+        {
+          "name": "Ümit Besen",
+          "tier": "suru"
+        },
+        {
+          "name": "Cengiz Kurtoğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Azer Bülbül",
+          "tier": "suru"
+        },
+        {
+          "name": "Selda Bağcan",
+          "tier": "suru"
+        },
+        {
+          "name": "Belkıs Akkale",
+          "tier": "suru"
+        },
+        {
+          "name": "Musa Eroğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Arif Sağ",
+          "tier": "suru"
+        },
+        {
+          "name": "Mahsun Kırmızıgül",
+          "tier": "suru"
+        },
+        {
+          "name": "Küçük Emrah",
+          "aliases": [
+            "Emrah"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ahmet Kaya",
+          "tier": "suru"
+        },
+        {
+          "name": "Muazzez Ersoy",
+          "tier": "suru"
+        },
+        {
+          "name": "Coşkun Sabah",
+          "tier": "suru"
+        },
+        {
+          "name": "Cengiz Özkan",
+          "tier": "suru"
+        },
+        {
+          "name": "Volkan Konak",
+          "tier": "suru"
+        },
+        {
+          "name": "Zara",
+          "tier": "suru"
+        },
+        {
+          "name": "Hakkı Bulut",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gökhan Güney",
+          "tier": "nadir"
+        },
+        {
+          "name": "İzzet Altınmeşe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mahmut Tuncer",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nuri Sesigüzel",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bedia Akartürk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Neşe Karaböcek",
+          "tier": "nadir"
+        },
+        {
+          "name": "Âşık Mahzuni Şerif",
+          "aliases": [
+            "Mahzuni Şerif"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hüseyin Kağıt",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ankaralı Namık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Davut Güloğlu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yavuz Bingöl",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sabahat Akkiraz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Güler Duman",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nida Tüfekçi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Erkan Oğur",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kazancı Bedih",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ankaralı Turgut",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ali Ekber Çiçek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Âşık Daimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Davut Sulari",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacı Taşan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Feyzullah Çınar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Âşık Ali İzzet",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muharrem Ertaş",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-sair",
+      "text": "Bir Türk şairi söyle",
+      "answers": [
+        {
+          "name": "Nazım Hikmet",
+          "tier": "plankton"
+        },
+        {
+          "name": "Orhan Veli Kanık",
+          "aliases": [
+            "Orhan Veli"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Cemal Süreya",
+          "tier": "plankton"
+        },
+        {
+          "name": "Necip Fazıl Kısakürek",
+          "aliases": [
+            "Necip Fazıl"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Yunus Emre",
+          "tier": "plankton"
+        },
+        {
+          "name": "Mehmet Akif Ersoy",
+          "aliases": [
+            "Mehmet Akif"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Özdemir Asaf",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Attila İlhan",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Can Yücel",
+          "tier": "suru"
+        },
+        {
+          "name": "Ahmed Arif",
+          "tier": "suru"
+        },
+        {
+          "name": "Karacaoğlan",
+          "tier": "suru"
+        },
+        {
+          "name": "Pir Sultan Abdal",
+          "tier": "suru"
+        },
+        {
+          "name": "Fuzuli",
+          "tier": "suru"
+        },
+        {
+          "name": "Baki",
+          "tier": "suru"
+        },
+        {
+          "name": "Nedim",
+          "tier": "suru"
+        },
+        {
+          "name": "Tevfik Fikret",
+          "tier": "suru"
+        },
+        {
+          "name": "Yahya Kemal Beyatlı",
+          "aliases": [
+            "Yahya Kemal"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Ahmet Haşim",
+          "tier": "suru"
+        },
+        {
+          "name": "Cahit Sıtkı Tarancı",
+          "tier": "suru"
+        },
+        {
+          "name": "Faruk Nafiz Çamlıbel",
+          "tier": "suru"
+        },
+        {
+          "name": "Namık Kemal",
+          "tier": "suru"
+        },
+        {
+          "name": "Sunay Akın",
+          "tier": "suru"
+        },
+        {
+          "name": "Edip Cansever",
+          "tier": "nadir"
+        },
+        {
+          "name": "Turgut Uyar",
+          "tier": "nadir"
+        },
+        {
+          "name": "İlhan Berk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ece Ayhan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Behçet Necatigil",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sezai Karakoç",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ataol Behramoğlu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ziya Paşa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Neyzen Tevfik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rıfat Ilgaz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Melih Cevdet Anday",
+          "tier": "nadir"
+        },
+        {
+          "name": "Oktay Rifat",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gülten Akın",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şeyh Galip",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nef'i",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dadaloğlu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arif Nihat Asya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Murathan Mungan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Küçük İskender",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hasan Hüseyin Korkmazgil",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaygusuz Abdal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Didem Madak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cahit Zarifoğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Necati Cumalı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Birhan Keskin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ümit Yaşar Oğuzcan",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-romanci",
+      "text": "Bir Türk roman yazarı söyle",
+      "hint": "(en az bir roman yayımlamış)",
+      "answers": [
+        {
+          "name": "Orhan Pamuk",
+          "tier": "plankton"
+        },
+        {
+          "name": "Yaşar Kemal",
+          "tier": "plankton"
+        },
+        {
+          "name": "Sabahattin Ali",
+          "tier": "plankton"
+        },
+        {
+          "name": "Elif Şafak",
+          "tier": "plankton"
+        },
+        {
+          "name": "Reşat Nuri Güntekin",
+          "tier": "plankton"
+        },
+        {
+          "name": "Ahmet Ümit",
+          "tier": "plankton"
+        },
+        {
+          "name": "Oğuz Atay",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Halit Ziya Uşaklıgil",
+          "aliases": [
+            "Halit Ziya"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Peyami Safa",
+          "tier": "suru"
+        },
+        {
+          "name": "Ahmet Hamdi Tanpınar",
+          "aliases": [
+            "Tanpınar"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kemal Tahir",
+          "tier": "suru"
+        },
+        {
+          "name": "Orhan Kemal",
+          "tier": "suru"
+        },
+        {
+          "name": "Aziz Nesin",
+          "tier": "suru"
+        },
+        {
+          "name": "Halide Edib Adıvar",
+          "aliases": [
+            "Halide Edip"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Yakup Kadri Karaosmanoğlu",
+          "aliases": [
+            "Yakup Kadri"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Zülfü Livaneli",
+          "tier": "suru"
+        },
+        {
+          "name": "Ayşe Kulin",
+          "tier": "suru"
+        },
+        {
+          "name": "İskender Pala",
+          "tier": "suru"
+        },
+        {
+          "name": "Hakan Günday",
+          "tier": "suru"
+        },
+        {
+          "name": "Namık Kemal",
+          "tier": "suru"
+        },
+        {
+          "name": "Attila İlhan",
+          "tier": "suru"
+        },
+        {
+          "name": "Adalet Ağaoğlu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Buket Uzuner",
+          "tier": "nadir"
+        },
+        {
+          "name": "Latife Tekin",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tezer Özlü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bilge Karasu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fakir Baykurt",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tarık Buğra",
+          "tier": "nadir"
+        },
+        {
+          "name": "Refik Halit Karay",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ahmet Mithat Efendi",
+          "aliases": [
+            "Ahmet Mithat"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hüseyin Rahmi Gürpınar",
+          "aliases": [
+            "Hüseyin Rahmi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Selim İleri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Murat Menteş",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sait Faik Abasıyanık",
+          "aliases": [
+            "Sait Faik"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sevgi Soysal",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mario Levi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nazlı Eray",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pınar Kür",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kemal Bilbaşar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mehmet Rauf",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nabizade Nazım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Samipaşazade Sezai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Füruzan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Burhan Sönmez",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peride Celal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ferit Edgü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yusuf Atılgan",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-karakter",
+      "text": "Türk yapımı bir çizgi film, çizgi roman ya da çocuk programı karakteri söyle",
+      "answers": [
+        {
+          "name": "Keloğlan",
+          "tier": "plankton"
+        },
+        {
+          "name": "Pepee",
+          "tier": "plankton"
+        },
+        {
+          "name": "Niloya",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kral Şakir",
+          "tier": "plankton"
+        },
+        {
+          "name": "Rafadan Tayfa",
+          "tier": "plankton"
+        },
+        {
+          "name": "Cin Ali",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Hacivat",
+          "tier": "suru"
+        },
+        {
+          "name": "Karagöz",
+          "tier": "suru"
+        },
+        {
+          "name": "Nasreddin Hoca",
+          "tier": "suru"
+        },
+        {
+          "name": "Limon ile Zeytin",
+          "tier": "suru"
+        },
+        {
+          "name": "Kukuli",
+          "tier": "suru"
+        },
+        {
+          "name": "Karaoğlan",
+          "tier": "suru"
+        },
+        {
+          "name": "Tarkan",
+          "tier": "suru"
+        },
+        {
+          "name": "Kara Murat",
+          "tier": "suru"
+        },
+        {
+          "name": "Malkoçoğlu",
+          "tier": "suru"
+        },
+        {
+          "name": "Kötü Kedi Şerafettin",
+          "tier": "suru"
+        },
+        {
+          "name": "Akıllı Tavşan Momo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Elif'in Düşleri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kaptan Pengu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Köstebekgiller",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ege ile Gaga",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nane ile Limon",
+          "tier": "nadir"
+        },
+        {
+          "name": "Avanak Avni",
+          "tier": "nadir"
+        },
+        {
+          "name": "Utanmaz Adam",
+          "tier": "nadir"
+        },
+        {
+          "name": "Abdülcanbaz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pırıl",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bez Bebek",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-kemal-sunal",
+      "text": "Bir Kemal Sunal filmi söyle",
+      "answers": [
+        {
+          "name": "Hababam Sınıfı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Tosun Paşa",
+          "tier": "plankton"
+        },
+        {
+          "name": "Süt Kardeşler",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kapıcılar Kralı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çöpçüler Kralı",
+          "tier": "plankton"
+        },
+        {
+          "name": "Propaganda",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Şabanoğlu Şaban",
+          "tier": "suru"
+        },
+        {
+          "name": "Kibar Feyzo",
+          "tier": "suru"
+        },
+        {
+          "name": "İnek Şaban",
+          "tier": "suru"
+        },
+        {
+          "name": "Sakar Şakir",
+          "tier": "suru"
+        },
+        {
+          "name": "Hababam Sınıfı Sınıfta Kaldı",
+          "tier": "suru"
+        },
+        {
+          "name": "Hababam Sınıfı Uyanıyor",
+          "tier": "suru"
+        },
+        {
+          "name": "Hababam Sınıfı Tatilde",
+          "tier": "suru"
+        },
+        {
+          "name": "Mavi Boncuk",
+          "tier": "suru"
+        },
+        {
+          "name": "Zübük",
+          "tier": "suru"
+        },
+        {
+          "name": "Davaro",
+          "tier": "suru"
+        },
+        {
+          "name": "Tatar Ramazan",
+          "tier": "suru"
+        },
+        {
+          "name": "Hababam Sınıfı Dokuz Doğuruyor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çarıklı Milyoner",
+          "tier": "nadir"
+        },
+        {
+          "name": "Atla Gel Şaban",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şaban Pabucu Yarım",
+          "tier": "nadir"
+        },
+        {
+          "name": "Postacı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Garip",
+          "tier": "nadir"
+        },
+        {
+          "name": "Orta Direk Şaban",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yedi Bela Hüsnü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kılıbık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Üç Kağıtçı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Talih Kuşu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şark Bülbülü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Umudumuz Şaban",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tatar Ramazan Sürgünde",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kanlı Nigar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yüz Numaralı Adam",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Salak Milyoner",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kiracı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Japon İşi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polizei",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tokatçı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gol Kralı",
+          "tier": "hamsilyon"
+        }
+      ]
+    },
+    {
+      "id": "eglence-yarisma",
+      "text": "Bir Türk televizyon yarışma programı söyle",
+      "hint": "(Türk televizyonunda yayınlanmış)",
+      "answers": [
+        {
+          "name": "Kim Milyoner Olmak İster?",
+          "aliases": [
+            "Kim 500 Milyar İster"
+          ],
+          "tier": "plankton"
+        },
+        {
+          "name": "Var mısın Yok musun?",
+          "tier": "plankton"
+        },
+        {
+          "name": "Kelime Oyunu",
+          "tier": "plankton"
+        },
+        {
+          "name": "Survivor",
+          "tier": "plankton"
+        },
+        {
+          "name": "O Ses Türkiye",
+          "tier": "plankton"
+        },
+        {
+          "name": "Çarkıfelek",
+          "tier": "plankton"
+        },
+        {
+          "name": "Bir Kelime Bir İşlem",
+          "tier": "cokbilmis"
+        },
+        {
+          "name": "Yetenek Sizsiniz Türkiye",
+          "tier": "suru"
+        },
+        {
+          "name": "Popstar",
+          "tier": "suru"
+        },
+        {
+          "name": "MasterChef Türkiye",
+          "tier": "suru"
+        },
+        {
+          "name": "Gelinim Mutfakta",
+          "tier": "suru"
+        },
+        {
+          "name": "Yemekteyiz",
+          "tier": "suru"
+        },
+        {
+          "name": "Biri Bizi Gözetliyor",
+          "tier": "suru"
+        },
+        {
+          "name": "Kısmetse Olur",
+          "tier": "suru"
+        },
+        {
+          "name": "Riziko!",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bul Bakalım",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tabu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Benzemez Kimse Sana",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zuhal Topal'la Sofrada",
+          "tier": "nadir"
+        },
+        {
+          "name": "Doya Doya Moda",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rising Star Türkiye",
+          "tier": "nadir"
+        },
+        {
+          "name": "Big Brother Türkiye",
+          "tier": "nadir"
+        },
+        {
+          "name": "X Factor Star Işığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hadi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ben Bilmem Eşim Bilir",
+          "tier": "hamsilyon"
+        }
+      ]
+    }
+  ]
+}
