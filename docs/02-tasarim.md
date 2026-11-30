@@ -1,0 +1,124 @@
+# Tasarım: Hamsilyon — Krillion'un Türkiye sürümü
+
+## İsim
+
+**Hamsilyon** = *hamsi* + *milyon*. Orijinaldeki "one in a krillion" esprisinin birebir karşılığı: **"hamsilyonda bir"**. Kril yerine Karadeniz'in simgesi hamsi dalıyor.
+
+## Çekirdek döngü (orijinalle aynı)
+
+1. Günde 7 soru, Türkiye'deki herkes için aynı.
+2. Her soruda 3 sn önizleme, ardından 25 sn cevap süresi, tek cevap.
+3. Cevap kümede varsa basamağına göre puan; yoksa 0; süre biterse 0.
+4. Her puan 10 m derinlik; 700 puan = 7.000 m, hendek tabanı.
+5. Günde bir dalış. Gün **Europe/Istanbul** gece yarısında değişir.
+
+## Nadirlik basamakları
+
+| Emoji | Basamak | Puan | Açıklama |
+| --- | --- | --- | --- |
+| 🫧 | Plankton | 10 | Herkesin ağzından ilk çıkan. |
+| 🤡 | Çok Bilmiş | 15 | "Bunu kimse bilmez" diye herkesin seçtiği. |
+| 🐟 | Hamsi Sürüsü | 30 | Sağlam ama sürüyle yüzüyorsun. |
+| 🦑 | Nadir | 60 | Gerçekten az rastlanır. Güzel avlanış. |
+| 🏮 | Dip Avı | 85 | Gerçek derinlik. Buraya az kişi iner. |
+| 🌟 | Hamsilyonda Bir | 100 | Sorunun seçilmiş mücevheri. Her soruda tek. |
+
+Gün sonu hükümleri: 0–150 Plankton · 151–250 Hamsi sürüsü · 251–350 Nadir · 351–449 Dip avı · 450+ Hamsilyonda bir.
+
+## Yerelleştirme
+
+- **Sorular tamamen Türkiye'ye özgü:** 81 il, yöresel yemekler, Yeşilçam, Süper Lig, Türkçe pop/arabesk, Osmanlı padişahları, İstanbul semtleri, Türk markaları, deyimler, TDK sözcükleri…
+- **Çok Bilmiş tuzakları yerel kültürden:** ör. "bir il" sorusunda *Bayburt* ("Bayburt diye bir yer yok" esprisi), "bir padişah" sorusunda *Fatih* değil ama *Yavuz* gibi.
+- **Derinlik çizgisi Türk denizleriyle:** Kaş'taki batık Dakota, Uluburun batığı (MÖ 14. yy, 44–61 m), Karadeniz'de oksijenin bittiği ~150 m, Marmara'nın dibi (~1.300 m), Karadeniz'in dibi (2.212 m), Akdeniz'in dibi (Calypso Derinliği, 5.267 m).
+- **Dil:** Arayüz metinlerinin tamamı Türkçe; sayı biçimi `tr-TR` (7.000 m).
+
+## İyileştirmeler (orijinale göre)
+
+| # | İyileştirme | Neden |
+| --- | --- | --- |
+| 1 | Türkçe karakter katlama: `sanliurfa` = `Şanlıurfa`, `I/ı/İ/i` doğru | Türkçe klavyesi olmayan/acele eden oyuncu cezalandırılmasın |
+| 2 | Kesme işaretli ekleri at (`Ankara'da` → `Ankara`), boşluk-bağımsız eşleşme (`çiğköfte` = `çiğ köfte`) | Türkçe eklemeli dil |
+| 3 | Güvenli bulanık eşleşme: ≤4 harfte kapalı, 5–7 harfte 1, 8+ harfte 2 hata; eşit uzaklıkta iki aday varsa **reddet** | Orijinalin "sea monkey" sorunu |
+| 4 | Eşleşen resmi ad her zaman gösterilir ("*sanlıurfa* → Şanlıurfa") | Şeffaflık |
+| 5 | Ücretsiz arşiv (geçmiş dalışlar) ve sınırsız pratik modu | Orijinalde 5 $ |
+| 6 | Oyun sonu **Cevaplar** ekranı: her soru için basamak örnekleri + mücevher | Üçüncü parti "answers today" sitelerine gerek kalmasın |
+| 7 | "Bu cevap kabul edilmeliydi" bildirimi: hazır doldurulmuş GitHub issue linki | Eksik cevap kümeleri topluluğa açık şekilde büyür |
+| 8 | Seri (streak), en iyi skor, basamak dağılımı istatistikleri (localStorage) | Wordle tarzı bağlılık |
+| 9 | Yenilemeye dayanıklı: durum her adımda kaydedilir; yarıda kalan soru süre dolmuş sayılır | Hile önleme + kaza ile kayıp yok |
+| 10 | Emoji ızgaralı Türkçe paylaşım metni, Web Share API + panoya kopyalama | Viral döngü |
+| 11 | Erişilebilirlik: klavyeyle tam oynanır, `aria-live` geri bildirim, `prefers-reduced-motion` | — |
+| 12 | Backend yok, reklam yok, hesap yok; statik site | Ucuz, hızlı, gizlilik dostu |
+
+## Mimari
+
+Statik site, **Vite + TypeScript**, framework yok (tek ekranlık durum makinesi; React gereksiz yük).
+
+```
+src/
+  core/            saf mantık, test edilir
+    normalize.ts   Türkçe küçük harf, katlama, ek/kesme temizliği
+    match.ts       tam + güvenli bulanık eşleşme
+    schedule.ts    İstanbul tarihi, dalış numarası, günün 7 sorusu
+    scoring.ts     basamaklar, hükümler, derinlik
+    share.ts       paylaşım metni
+    storage.ts     localStorage durum/istatistik
+  data/
+    types.ts       Prompt / Answer / Tier
+    packs/*.json   kategori bazlı soru paketleri
+    index.ts       paketleri birleştirir
+  ui/              DOM ekranları
+scripts/
+  validate-content.ts  içerik doğrulayıcı (CI'da da koşar)
+```
+
+### İçerik şeması
+
+```jsonc
+{
+  "pack": "cografya",
+  "prompts": [
+    {
+      "id": "il",                         // benzersiz, değişmez (seçim tohumu buna bağlı)
+      "text": "Türkiye'nin bir ilini söyle",
+      "hint": "81 ilden biri",            // isteğe bağlı kısıt metni
+      "answers": [
+        { "name": "İstanbul", "tier": "plankton" },
+        { "name": "Bayburt", "tier": "cokbilmis" },
+        { "name": "Afyonkarahisar", "aliases": ["Afyon"], "tier": "suru" }
+      ]
+    }
+  ]
+}
+```
+
+Basamak kimlikleri: `plankton`, `cokbilmis`, `suru`, `nadir`, `dipavi`, `hamsilyon`.
+
+Doğrulayıcı kuralları: her soruda **tam bir** `hamsilyon`; en az bir `plankton`; katlanmış ad/alias çakışması yok; geçerli basamak; `id` benzersiz.
+
+### Günlük seçim
+
+- `dalış no = İstanbul takvim günü − 2026-12-01 + 1` (dalış #1 = 1 Aralık 2026).
+- Program **commit'lenen** `src/data/schedule.json` dosyasında: `[["il","padisah",…7 id], …]`, indis = dalış no − 1.
+- `pnpm schedule` betiği programı uzatır: henüz programda olmayan soruları tohumlu karıştırır, kategori çeşitliliğini gözeterek 7'şerli günlere ekler. **Var olan günlere asla dokunmaz** → yeni soru eklemek geçmiş/gelecek dalışları değiştirmez, arşiv sabit kalır.
+- Program biterse yedek: tüm havuzdan dalış numarasıyla tohumlanmış seçim (içerik eklenene kadar oyun durmaz).
+- Herkes aynı soruları görür, sunucu gerekmez.
+
+### Durum makinesi
+
+```mermaid
+stateDiagram-v2
+  [*] --> Giris
+  Giris --> Onizleme: Dalışa başla
+  Onizleme --> Cevap: 3 sn
+  Cevap --> Sonuc: Gönder / 25 sn doldu
+  Sonuc --> Onizleme: Sonraki (soru < 7)
+  Sonuc --> Ozet: 7. soru bitti
+  Ozet --> Cevaplar
+  Giris --> Ozet: Bugün zaten oynandı
+```
+
+## Kapsam dışı (şimdilik)
+
+- Canlı oyuncu istatistiği ("oyuncuların %X'i bunu dedi") — backend gerektirir.
+- Çok oyunculu Puffer Party muadili.
+- Mobil uygulama.
