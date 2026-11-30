@@ -1,0 +1,134 @@
+import { describe, expect, it } from "vitest";
+import { AnswerIndex } from "../src/core/match.ts";
+import { foldKey } from "../src/core/normalize.ts";
+import { diveNumber, extendSchedule, msUntilNextDive, promptsForDive } from "../src/core/schedule.ts";
+import { Store } from "../src/core/storage.ts";
+import { POOL, SCHEDULE } from "../src/data/index.ts";
+import type { Answer, PromptWithPack } from "../src/data/types.ts";
+
+describe("foldKey", () => {
+  it("Türkçe büyük/küçük harf ve klavyesiz yazımı eşitler", () => {
+    expect(foldKey("ŞANLIURFA")).toBe("sanliurfa");
+    expect(foldKey("sanliurfa")).toBe("sanliurfa");
+    expect(foldKey("İzmir")).toBe(foldKey("izmir"));
+    expect(foldKey("IĞDIR")).toBe("igdir");
+  });
+
+  it("kesme işaretli eki ve boşlukları atar", () => {
+    expect(foldKey("Ankara'da")).toBe("ankara");
+    expect(foldKey("Ankara’nın")).toBe("ankara");
+    expect(foldKey("çiğ köfte")).toBe(foldKey("Çiğköfte"));
+  });
+});
+
+describe("AnswerIndex", () => {
+  const answers: Answer[] = [
+    { name: "Kahramanmaraş", aliases: ["Maraş"], tier: "suru" },
+    { name: "Van", tier: "plankton" },
+    { name: "Bayburt", tier: "cokbilmis" },
+    { name: "Bartın", tier: "nadir" },
+    { name: "Batman", tier: "nadir" },
+    { name: "Mersin", tier: "plankton" },
+  ];
+  const index = new AnswerIndex(answers);
+
+  it("alias ve katlanmış yazımı tam eşleşme sayar", () => {
+    expect(index.match("maras")).toMatchObject({ answer: { name: "Kahramanmaraş" }, exact: true });
+  });
+
+  it("uzun kelimede küçük yazım hatasını düzeltir", () => {
+    expect(index.match("Kahramanmars")?.answer.name).toBe("Kahramanmaraş");
+    expect(index.match("Baybrut")?.answer.name).toBe("Bayburt");
+  });
+
+  it("kısa kelimede bulanık eşleşme yapmaz", () => {
+    expect(index.match("Vab")).toBeNull();
+  });
+
+  it("eşit uzaklıkta iki farklı cevap varsa reddeder", () => {
+    // "Batrın" → Bartın: tek yer değiştirme, en yakın aday tek → kabul.
+    expect(index.match("Batrın")?.answer.name).toBe("Bartın");
+    // "Karntal": Kartal ve Kantal'a eşit uzaklıkta → reddet.
+    const tie = new AnswerIndex([
+      { name: "Kartal", tier: "plankton" },
+      { name: "Kantal", tier: "hamsilyon" },
+    ]);
+    expect(tie.match("Karntal")).toBeNull();
+  });
+
+  it("çoğul eki atılmış hali dener", () => {
+    const animals = new AnswerIndex([{ name: "Kedi", tier: "plankton" }, { name: "Köpek", tier: "plankton" }]);
+    expect(animals.match("köpekler")?.answer.name).toBe("Köpek");
+  });
+});
+
+describe("schedule", () => {
+  it("gün İstanbul gece yarısında değişir (UTC 21:00)", () => {
+    const before = new Date("2026-12-01T20:59:59Z");
+    const after = new Date("2026-12-01T21:00:00Z");
+    expect(diveNumber(before)).toBe(2);
+    expect(diveNumber(after)).toBe(3);
+    expect(msUntilNextDive(before)).toBe(1000);
+  });
+
+  it("lansmandan önce dalış #1 gösterilir", () => {
+    expect(diveNumber(new Date("2026-11-29T12:00:00Z"))).toBe(1);
+  });
+
+  it("her gün 7 farklı soru verir; program bitince de", () => {
+    for (const dive of [1, SCHEDULE.length, SCHEDULE.length + 1, 500]) {
+      const ids = promptsForDive(dive, POOL, SCHEDULE).map((p) => p.id);
+      expect(ids).toHaveLength(7);
+      expect(new Set(ids).size).toBe(7);
+    }
+  });
+
+  it("programı uzatmak var olan günleri değiştirmez ve tekrar etmez", () => {
+    const extra: PromptWithPack[] = Array.from({ length: 9 }, (_, i) => ({
+      id: `yeni-${i}`,
+      pack: `p${i % 3}`,
+      text: "x",
+      answers: [],
+    }));
+    const extended = extendSchedule(SCHEDULE, [...POOL, ...extra]);
+    expect(extended.slice(0, SCHEDULE.length)).toEqual(SCHEDULE.map((d) => [...d]));
+    const flat = extended.flat();
+    expect(new Set(flat).size).toBe(flat.length);
+  });
+});
+
+describe("Store", () => {
+  function memory() {
+    const m = new Map<string, string>();
+    return { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => void m.set(k, v) };
+  }
+  const ids = ["a", "b", "c", "d", "e", "f", "g"];
+  const hit = (promptId: string) => ({ promptId, input: "x", answerName: "X", tier: "nadir" as const, points: 60, timedOut: false });
+
+  it("yenilemede açık kalan soru süre dolmuş sayılır", () => {
+    const backend = memory();
+    const s1 = new Store(backend);
+    const rec = s1.startDive(1, ids, false);
+    s1.recordRound(rec, hit("a"));
+    s1.openRound(rec, 1);
+
+    const s2 = new Store(backend);
+    const reloaded = s2.dive(1)!;
+    s2.settleOpenRound(reloaded);
+    expect(reloaded.results).toHaveLength(2);
+    expect(reloaded.results[1]).toMatchObject({ promptId: "b", points: 0, timedOut: true });
+  });
+
+  it("ardışık günlük dalışlar seriyi artırır, arşiv etkilemez", () => {
+    const s = new Store(memory());
+    for (const [dive, archive] of [[1, false], [2, false], [5, true]] as const) {
+      const rec = s.startDive(dive, ids, archive);
+      for (const id of ids) s.recordRound(rec, hit(id));
+    }
+    expect(s.stats.streak).toBe(2);
+    expect(s.stats.played).toBe(3);
+    expect(s.stats.best).toBe(420);
+    expect(s.currentStreak(3)).toBe(2);
+    expect(s.currentStreak(4)).toBe(0);
+  });
+});
