@@ -1,6 +1,6 @@
 import { AnswerIndex } from "../core/match.ts";
 import { foldKey } from "../core/normalize.ts";
-import { ANSWER_MS, MAX_ANSWER_LENGTH, PREVIEW_MS, TIERS, TIER_BY_ID, depthMeters, formatMeters } from "../core/scoring.ts";
+import { ANSWER_MS, MAX_ANSWER_LENGTH, PREVIEW_MS, TIER_BY_ID, depthMeters, formatMeters } from "../core/scoring.ts";
 import type { RoundResult } from "../core/storage.ts";
 import type { Answer, PromptWithPack } from "../data/types.ts";
 import { h } from "./dom.ts";
@@ -272,7 +272,6 @@ export class Game {
     if (this.stopped) return;
     sound.tier(result.tier);
 
-    const gem = prompt.answers.find((a) => a.tier === "hamsilyon");
     const last = index === this.prompts.length - 1;
     const next = h("button", { class: "btn-px", type: "button" }, last ? "SONUÇLAR ▼" : "SONRAKİ SORU ▼");
     next.addEventListener("click", () => this.next());
@@ -286,7 +285,6 @@ export class Game {
         result.answerName ? h("p", { class: "result-answer" }, `“${result.answerName}”`) : null,
         h("p", { class: "result-points" }, `+${result.points} PUAN`, tier ? ` · ${formatMeters(depthMeters(result.points))} dal` : ""),
         h("p", { class: "result-blurb" }, tier ? tier.blurb : result.input ? `Son denemen “${result.input}” listede yoktu.` : "Bu soruda yüzeyde kaldın."),
-        gem && result.tier !== "hamsilyon" ? h("p", { class: "result-gem" }, "🌟 hamsilyonda bir: ", h("b", null, gem.name)) : null,
         !tier && result.input
           ? h("a", { class: "link-quiet", href: reportUrl(prompt, result.input), target: "_blank", rel: "noopener" }, "bu cevap kabul edilmeliydi →")
           : null,
@@ -295,12 +293,4 @@ export class Game {
     this.root.querySelector(".dock")!.replaceChildren(next);
     next.focus();
   }
-}
-
-/** Cevaplar listesi için basamağa göre gruplanmış cevaplar (derinden sığa). */
-export function answersByTier(prompt: PromptWithPack) {
-  return [...TIERS].reverse().map((tier) => ({
-    tier,
-    names: prompt.answers.filter((a) => a.tier === tier.id).map((a) => a.name),
-  }));
 }

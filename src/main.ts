@@ -7,7 +7,7 @@ import { Store, diveScore, type RoundResult } from "./core/storage.ts";
 import { POOL, SCHEDULE } from "./data/index.ts";
 import type { PromptWithPack } from "./data/types.ts";
 import { h } from "./ui/dom.ts";
-import { Game, Hud, answersByTier } from "./ui/game.ts";
+import { Game, Hud } from "./ui/game.ts";
 import { reportUrl } from "./ui/report.ts";
 import { Scene } from "./ui/scene.ts";
 import { sound } from "./ui/sound.ts";
@@ -251,6 +251,11 @@ function renderSummary(mode: Mode, prompts: readonly PromptWithPack[], results: 
 
 function roundRow(prompt: PromptWithPack, r: RoundResult | undefined): HTMLElement {
   const tier = r?.tier ? TIER_BY_ID[r.tier] : null;
+  const gem = prompt.answers.find((a) => a.tier === "hamsilyon");
+  // Orijinaldeki gibi: mücevher en üstte, gerisi puana (sonra alfabeye) göre.
+  const rest = prompt.answers
+    .filter((a) => a !== gem)
+    .sort((a, b) => TIER_BY_ID[b.tier].points - TIER_BY_ID[a.tier].points || a.name.localeCompare(b.name, "tr"));
   return h(
     "details",
     { class: `round tier-${r?.tier ?? "miss"}` },
@@ -273,9 +278,29 @@ function roundRow(prompt: PromptWithPack, r: RoundResult | undefined): HTMLEleme
     h(
       "div",
       { class: "round-body" },
-      answersByTier(prompt)
-        .filter((g) => g.names.length)
-        .map((g) => h("div", { class: `answer-group tier-${g.tier.id}` }, h("h3", null, `${g.tier.emoji} ${g.tier.label.toLocaleUpperCase("tr")} · ${g.tier.points}`), h("p", null, g.names.join(", ")))),
+      gem
+        ? h(
+            "div",
+            { class: `catch catch-gem tier-hamsilyon${gem.name === r?.answerName ? " catch-you" : ""}` },
+            h("span", { class: "catch-emoji", "aria-hidden": "true" }, "🌟"),
+            h("span", { class: "catch-main" }, h("b", null, gem.name, gem.name === r?.answerName ? h("em", null, "SEN") : null), gem.fact ? h("small", null, gem.fact) : null),
+            h("span", { class: "catch-pts" }, "+100"),
+          )
+        : null,
+      h(
+        "ul",
+        { class: "catch-list" },
+        rest.map((a) => {
+          const t = TIER_BY_ID[a.tier];
+          return h(
+            "li",
+            { class: `catch tier-${a.tier}${a.name === r?.answerName ? " catch-you" : ""}` },
+            h("span", { class: "catch-emoji", "aria-hidden": "true" }, t.emoji),
+            h("span", { class: "catch-main" }, a.name, a.name === r?.answerName ? h("em", null, "SEN") : null),
+            h("span", { class: "catch-pts" }, `+${t.points}`),
+          );
+        }),
+      ),
       r && !r.answerName && r.input
         ? h("a", { class: "link-quiet", href: reportUrl(prompt, r.input), target: "_blank", rel: "noopener" }, `“${r.input}” kabul edilmeliydi →`)
         : null,

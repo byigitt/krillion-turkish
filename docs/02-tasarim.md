@@ -51,7 +51,7 @@ Gün sonu hükümleri: 0–150 Plankton · 151–250 Hamsi sürüsü · 251–35
 | 3 | Güvenli bulanık eşleşme: ≤4 harfte kapalı, 5–7 harfte 1, 8+ harfte 2 hata; eşit uzaklıkta iki aday varsa **reddet** | Orijinalin "sea monkey" sorunu |
 | 4 | Eşleşen resmi ad her zaman gösterilir ("*sanlıurfa* → Şanlıurfa") | Şeffaflık |
 | 5 | Ücretsiz arşiv (geçmiş dalışlar) ve sınırsız pratik modu | Orijinalde 5 $ |
-| 6 | Oyun sonu **Cevaplar** ekranı: her soru için basamak örnekleri + mücevher | Üçüncü parti "answers today" sitelerine gerek kalmasın |
+| 6 | Oyun sonu **Cevaplar** ekranı: mücevher en üstte kısa ilginç bilgisiyle, ardından tüm cevaplar puana göre, senin cevabın "SEN" ile işaretli. Mücevher tur sırasında gösterilmez (orijinaldeki gibi) | Üçüncü parti "answers today" sitelerine gerek kalmasın |
 | 7 | "Bu cevap kabul edilmeliydi" bildirimi: hazır doldurulmuş GitHub issue linki | Eksik cevap kümeleri topluluğa açık şekilde büyür |
 | 8 | Seri (streak), en iyi skor, basamak dağılımı istatistikleri (localStorage) | Wordle tarzı bağlılık |
 | 9 | Yenilemeye dayanıklı: durum her adımda kaydedilir; yarıda kalan soru süre dolmuş sayılır | Hile önleme + kaza ile kayıp yok |
@@ -94,7 +94,8 @@ scripts/
       "answers": [
         { "name": "İstanbul", "tier": "plankton" },
         { "name": "Bayburt", "tier": "cokbilmis" },
-        { "name": "Afyonkarahisar", "aliases": ["Afyon"], "tier": "suru" }
+        { "name": "Afyonkarahisar", "aliases": ["Afyon"], "tier": "suru" },
+        { "name": "Düzce", "tier": "hamsilyon", "fact": "1999'da Bolu'dan ayrılarak 81. il oldu." }
       ]
     }
   ]
@@ -103,7 +104,7 @@ scripts/
 
 Basamak kimlikleri: `plankton`, `cokbilmis`, `suru`, `nadir`, `dipavi`, `hamsilyon`.
 
-Doğrulayıcı kuralları: her soruda **tam bir** `hamsilyon`; en az bir `plankton`; katlanmış ad/alias çakışması yok; geçerli basamak; `id` benzersiz.
+Doğrulayıcı kuralları: her soruda **tam bir** `hamsilyon` ve onda zorunlu `fact`; `fact` başka basamakta olmaz; en az bir `plankton`; katlanmış ad/alias çakışması yok; geçerli basamak; `id` benzersiz.
 
 ### Günlük seçim
 

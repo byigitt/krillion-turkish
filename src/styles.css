@@ -1068,16 +1068,6 @@ input {
   color: var(--muted);
 }
 
-.result-gem {
-  font-size: 19px;
-  color: #a9c2e0;
-}
-
-.result-gem b {
-  color: var(--pink);
-  font-weight: 400;
-}
-
 /* ───────── Özet ───────── */
 .summary {
   width: min(620px, 100%);
@@ -1178,19 +1168,77 @@ input {
 
 .round-body {
   display: grid;
-  gap: 10px;
+  gap: 6px;
   padding: 0 0 16px 30px;
-  font-size: 18px;
+  font-size: 19px;
 }
 
-.answer-group h3 {
+.catch-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+}
+
+.catch {
+  display: grid;
+  grid-template-columns: 26px 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 8px;
+}
+
+.catch-emoji {
   font-size: 15px;
+  text-align: center;
+}
+
+.catch-main {
+  display: grid;
+  color: #c9d8ea;
+}
+
+.catch-main em {
+  font-style: normal;
+  font-size: 14px;
   letter-spacing: 0.18em;
+  margin-left: 10px;
+  color: var(--pink);
+}
+
+.catch-pts {
+  font-size: 16px;
   color: var(--tc);
 }
 
-.answer-group p {
-  color: #b5c8e0;
+.catch-gem {
+  padding: 10px 8px;
+  background: rgba(255, 93, 143, 0.08);
+  box-shadow: inset 2px 0 0 var(--pink);
+}
+
+.catch-gem b {
+  font-weight: 400;
+  font-size: 22px;
+  color: var(--ink);
+}
+
+.catch-gem small {
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.catch-gem .catch-pts {
+  color: var(--gold);
+}
+
+.catch-you {
+  background: rgba(77, 227, 255, 0.08);
+}
+
+.catch-you .catch-main {
+  color: var(--ink);
 }
 
 .archive {
