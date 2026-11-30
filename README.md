@@ -1,5 +1,7 @@
 # Hamsilyon 🐟
 
+**Canlı:** https://hamsilyon.bayburt.lu
+
 Günlük, nadir cevap bilgi oyunu. [Krillion](https://krillion.io)'dan esinlenen Türkiye sürümü.
 
 - Günde 7 soru, herkes için aynı.
@@ -21,7 +23,7 @@ pnpm test       # eşleştirme, program, kayıt testleri
 pnpm build      # içerik doğrulama + tip kontrolü + dist/
 ```
 
-Statik site: `dist/` herhangi bir statik barındırmaya (Cloudflare Pages, Vercel, Nginx) konabilir.
+Statik site: `Dockerfile` Vite çıktısını nginx ile sunar. Dokploy'da `hamsilyon` projesi, `hamsilyon-web` uygulaması; `main`'e her push otomatik deploy eder.
 
 ## Soru eklemek
 
