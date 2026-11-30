@@ -17,7 +17,7 @@ Krillion, tarayıcıda oynanan **günlük, açık uçlu bir "nadir cevap" bilgi 
 | Günlük soru sayısı | 7, herkes için aynı | krillion.io ana sayfa |
 | Önizleme süresi | 3 sn (soru okunur, yazılamaz) | [krillion.run/how-to-play](https://krillion.run/how-to-play/) (prod JS sabitleri `PREVIEW_MS`) |
 | Cevap süresi | 25 sn | ana sayfa, `ANSWER_MS` |
-| Cevap sayısı | Soru başına **tek** cevap, tek gönderim | ana sayfa |
+| Cevap sayısı | Soru başına **tek** kabul edilen cevap | ana sayfa |
 | Maks. cevap uzunluğu | 256 karakter | `MAX_ANSWER_LENGTH` |
 | Listede olmayan cevap | Süre bitene kadar tekrar denenir ("no echo. try again") | 30.11.2026 oynanarak gözlendi |
 | Otomatik düzeltme | Düzeltilen cevap ikinci gönderimde onaylanır ("submit again to confirm · or edit") | 30.11.2026 oynanarak gözlendi |
