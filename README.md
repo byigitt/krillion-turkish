@@ -11,3 +11,22 @@ Günlük, nadir cevap bilgi oyunu. [Krillion](https://krillion.io)'dan esinlenen
 
 - [Araştırma: orijinal oyun nasıl çalışıyor](docs/01-arastirma.md)
 - [Tasarım: Türkiye sürümü, yerelleştirme ve iyileştirmeler](docs/02-tasarim.md)
+
+## Geliştirme
+
+```sh
+pnpm install
+pnpm dev        # http://localhost:5173
+pnpm test       # eşleştirme, program, kayıt testleri
+pnpm build      # içerik doğrulama + tip kontrolü + dist/
+```
+
+Statik site: `dist/` herhangi bir statik barındırmaya (Cloudflare Pages, Vercel, Nginx) konabilir.
+
+## Soru eklemek
+
+1. `src/data/packs/<paket>.json` içine soru ekle (şema: [tasarım dokümanı](docs/02-tasarim.md#i̇çerik-şeması)).
+2. `pnpm validate` — her soruda tam bir 🌟 hamsilyon, çakışan alias yok.
+3. `pnpm schedule` — yeni soruları programın sonuna ekler; var olan günler değişmez.
+
+Eksik cevap bildirimleri `eksik-cevap` etiketli issue olarak gelir.
