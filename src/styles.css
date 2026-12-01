@@ -1344,3 +1344,78 @@ input {
 @media (max-width: 720px) {
   .result { padding: 20px 12px; }
 }
+
+/* ───────── Topluluk istatistiği ───────── */
+.crowd {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.crowd-inner {
+  width: 100%;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+}
+
+.crowd-head {
+  font-size: 18px;
+  letter-spacing: 0.2em;
+  color: #a9c2e0;
+}
+
+.crowd-head b {
+  font-weight: 400;
+  color: var(--cyan);
+  font-size: 26px;
+}
+
+.crowd-sub {
+  font-size: 15px;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.crowd-curve {
+  width: 100%;
+  height: auto;
+  font-family: var(--px);
+  font-size: 12px;
+}
+
+.crowd-curve text {
+  fill: var(--muted);
+}
+
+.crowd-fill {
+  fill: rgba(77, 227, 255, 0.12);
+}
+
+.crowd-line {
+  fill: none;
+  stroke: var(--cyan);
+  stroke-width: 2;
+}
+
+.crowd-me {
+  stroke: var(--pink);
+  stroke-width: 2;
+}
+
+.crowd-curve .crowd-me-label {
+  fill: var(--pink);
+  font-size: 13px;
+}
+
+.round-crowd {
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: var(--cyan);
+}
+
+.round-crowd:empty {
+  display: none;
+}

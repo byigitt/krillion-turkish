@@ -3,9 +3,11 @@ import "./styles.css";
 import { diveDate, diveNumber, msUntilNextDive, promptsForDive, randomPrompts } from "./core/schedule.ts";
 import { ANSWER_MS, MAX_SCORE, MISS_EMOJI, ROUNDS, TIERS, TIER_BY_ID, depthMeters, formatMeters, verdict } from "./core/scoring.ts";
 import { shareText } from "./core/share.ts";
-import { Store, diveScore, type RoundResult } from "./core/storage.ts";
+import { Store, diveScore, type DiveRecord, type RoundResult } from "./core/storage.ts";
 import { POOL, SCHEDULE } from "./data/index.ts";
 import type { PromptWithPack } from "./data/types.ts";
+import { getStats, submitDive } from "./ui/api.ts";
+import { renderCrowd } from "./ui/crowd.ts";
 import { h } from "./ui/dom.ts";
 import { Game, Hud } from "./ui/game.ts";
 import { reportUrl } from "./ui/report.ts";
@@ -150,7 +152,7 @@ function home(): void {
         h("span", { class: "dive-no" }, `DALIŞ #${today} · sonraki `, countdown()),
         h("div", { class: "home-links" }, button("ARŞİV ⟲", archive), button("PRATİK ∞", () => play({ kind: "practice" }))),
       ),
-      h("p", { class: "footer" }, "Krillion'dan esinlenmiştir · reklam yok · skorların sadece bu cihazda"),
+      h("p", { class: "footer" }, "Krillion'dan esinlenmiştir · reklam yok · hesap yok · anonim istatistik"),
     ),
   );
 }
@@ -187,6 +189,20 @@ function summary(mode: { kind: "daily" | "archive"; dive: number }): void {
   const byId = new Map(POOL.map((p) => [p.id, p]));
   const prompts = rec.promptIds.map((id) => byId.get(id)).filter((p): p is PromptWithPack => !!p);
   renderSummary(mode, prompts, rec.results);
+  void loadCrowd(rec);
+}
+
+/** Günlük dalışı bir kez gönderir; arşiv ya da daha önce gönderilmiş dalış için sadece okur. */
+async function loadCrowd(rec: DiveRecord): Promise<void> {
+  const picks = rec.results.map((r) => ({ promptId: r.promptId, answerName: r.answerName, points: r.points }));
+  const canSubmit = !rec.archive && !rec.submitted && rec.dive === diveNumber(new Date());
+  const stats = canSubmit ? await submitDive(rec.dive, picks) : await getStats(rec.dive);
+  if (canSubmit && stats) store.markSubmitted(rec);
+  if (!stats) {
+    app.querySelector(".crowd")?.remove();
+    return;
+  }
+  renderCrowd(app, stats, picks, !!rec.submitted);
 }
 
 function renderSummary(mode: Mode, prompts: readonly PromptWithPack[], results: readonly RoundResult[]): void {
@@ -232,6 +248,7 @@ function renderSummary(mode: Mode, prompts: readonly PromptWithPack[], results: 
         { class: "squares squares-lg", "aria-hidden": "true" },
         results.map((r) => h("i", { class: `sq tier-${r.tier ?? "miss"}` })),
       ),
+      mode.kind === "practice" ? null : h("div", { class: "crowd" }, h("p", { class: "crowd-sub" }, "dalgıçlar sayılıyor…")),
       h(
         "div",
         { class: "summary-actions" },
@@ -272,6 +289,7 @@ function roundRow(prompt: PromptWithPack, r: RoundResult | undefined): HTMLEleme
           { class: "round-answer" },
           !r ? "—" : r.answerName ? `${r.answerName} · ${tier!.label}` : r.input ? `“${r.input}” · listede yok` : "süre doldu",
         ),
+        h("span", { class: "round-crowd", "data-crowd": prompt.id }),
       ),
       h("b", { class: "round-points" }, `+${r?.points ?? 0}`),
     ),

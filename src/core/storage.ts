@@ -19,6 +19,8 @@ export interface DiveRecord {
   finished: boolean;
   /** Arşivden oynanan dalış seriyi etkilemez. */
   archive: boolean;
+  /** Sonuç topluluk istatistiğine gönderildi mi (sadece günlük dalış). */
+  submitted?: boolean;
 }
 
 export interface Stats {
@@ -118,6 +120,11 @@ export class Store {
     const k = result.tier ?? "miss";
     counts[k] = (counts[k] ?? 0) + 1;
     if (rec.results.length >= rec.promptIds.length) this.finish(rec);
+    this.save();
+  }
+
+  markSubmitted(rec: DiveRecord): void {
+    rec.submitted = true;
     this.save();
   }
 

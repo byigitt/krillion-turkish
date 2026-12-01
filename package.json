@@ -6,14 +6,16 @@
   "packageManager": "pnpm@11.24.0",
   "scripts": {
     "dev": "vite",
-    "build": "pnpm validate && tsc --noEmit && vite build",
+    "build": "pnpm validate && pnpm check && vite build",
     "preview": "vite preview",
-    "check": "tsc --noEmit",
+    "check": "tsc --noEmit && tsc --noEmit -p server",
     "test": "vitest run",
     "validate": "tsx scripts/validate-content.ts",
-    "schedule": "tsx scripts/extend-schedule.ts"
+    "schedule": "tsx scripts/extend-schedule.ts",
+    "server": "bun --watch server/index.ts"
   },
   "devDependencies": {
+    "@types/bun": "^1.4.5",
     "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2",
