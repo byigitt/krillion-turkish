@@ -23,7 +23,7 @@ pnpm test       # eşleştirme, program, kayıt testleri
 pnpm build      # içerik doğrulama + tip kontrolü + dist/
 ```
 
-Statik site: `Dockerfile` Vite çıktısını nginx ile sunar. Dokploy'da `hamsilyon` projesi, `hamsilyon-web` uygulaması; `main`'e her push otomatik deploy eder.
+Dokploy `hamsilyon` projesi: `hamsilyon-web` (`Dockerfile`, nginx ile statik site), `hamsilyon-api` (`server/Dockerfile`, Bun, `/api` yolu), `hamsilyon-db` (Postgres), `umami` (site analitiği, umami.bayburt.lu). `main`'e her push web ve API'yi otomatik deploy eder. Yerelde API için `DATABASE_URL=... pnpm server`.
 
 ## Soru eklemek
 
@@ -31,4 +31,4 @@ Statik site: `Dockerfile` Vite çıktısını nginx ile sunar. Dokploy'da `hamsi
 2. `pnpm validate` — her soruda tam bir 🌟 hamsilyon, çakışan alias yok.
 3. `pnpm schedule` — yeni soruları programın sonuna ekler; var olan günler değişmez.
 
-Eksik cevap bildirimleri `eksik-cevap` etiketli issue olarak gelir.
+Eksik cevap bildirimleri oyundaki linkten hazır doldurulmuş GitHub issue olarak gelir.

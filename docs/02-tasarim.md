@@ -57,11 +57,11 @@ Gün sonu hükümleri: 0–150 Plankton · 151–250 Hamsi sürüsü · 251–35
 | 9 | Yenilemeye dayanıklı: durum her adımda kaydedilir; yarıda kalan soru süre dolmuş sayılır | Hile önleme + kaza ile kayıp yok |
 | 10 | Emoji ızgaralı Türkçe paylaşım metni, Web Share API + panoya kopyalama | Viral döngü |
 | 11 | Erişilebilirlik: klavyeyle tam oynanır, `aria-live` geri bildirim, `prefers-reduced-motion` | — |
-| 12 | Backend yok, reklam yok, hesap yok; statik site | Ucuz, hızlı, gizlilik dostu |
+| 12 | Reklam yok, hesap yok. Oyun statik; sadece anonim topluluk istatistiği için küçük bir API | Ucuz, hızlı, gizlilik dostu |
 
 ## Mimari
 
-Statik site, **Vite + TypeScript**, framework yok (tek ekranlık durum makinesi; React gereksiz yük).
+Oyun statik site: **Vite + TypeScript**, framework yok (tek ekranlık durum makinesi; React gereksiz yük). Topluluk istatistiği için ayrı bir **Bun + Postgres** API, site analitiği için **Umami**; üçü de Dokploy'da.
 
 ```
 src/
@@ -72,11 +72,15 @@ src/
     scoring.ts     basamaklar, hükümler, derinlik
     share.ts       paylaşım metni
     storage.ts     localStorage durum/istatistik
+    crowd.ts       istemci↔sunucu sözleşmesi, gönderim doğrulama, "kaç kişi seçti" hesabı
   data/
     types.ts       Prompt / Answer / Tier
     packs/*.json   kategori bazlı soru paketleri
-    index.ts       paketleri birleştirir
-  ui/              DOM ekranları
+    index.ts       paketleri birleştirir (Vite)
+    load-fs.ts     aynı paketleri diskten okur (betikler, sunucu)
+  ui/              DOM ekranları, api.ts (istatistik istemcisi), track.ts (Umami olayları)
+server/
+  index.ts         Bun.serve + Bun SQL: GET/POST /api/dives/:dive
 scripts/
   validate-content.ts  içerik doğrulayıcı (CI'da da koşar)
 ```
@@ -128,8 +132,19 @@ stateDiagram-v2
   Giris --> Ozet: Bugün zaten oynandı
 ```
 
+### Topluluk istatistiği
+
+- Günlük dalış bitince istemci tek seferlik anonim kimlikle (`crypto.randomUUID`, localStorage) 7 cevabı `POST /api/dives/:dive` ile gönderir. Sadece **bugünün** dalışı kabul edilir; arşiv sadece `GET` ile okur.
+- Sunucu, istemcinin kullandığı aynı paketleri ve programı okuyup gönderimi doğrular: soru seti o günün programı, cevap listede, puan basamakla aynı. Aynı oyuncu ikinci kez gönderirse ilk sonuç kalır.
+- Yanıt: oyuncu sayısı, skor → oyuncu sayısı, soru → cevap → seçen sayısı. Özet ekranı buradan skor dağılımı eğrisi ("SEN" işaretiyle), "senden sığda kalan oyuncu: %X" ve her cevapta "N oyuncu daha bunu seçti" üretir.
+- API'ye ulaşılamazsa istatistik bölümü sessizce gizlenir; oyun etkilenmez.
+
+### Site analitiği
+
+Umami (`umami.bayburt.lu`): sayfa görüntüleme + `dalis-basla`, `dalis-bitti` (mod, skor), `paylas` olayları. Çerez yok.
+
 ## Kapsam dışı (şimdilik)
 
-- Canlı oyuncu istatistiği ("oyuncuların %X'i bunu dedi") — backend gerektirir.
+- Kötü niyetli toplu gönderime karşı hız sınırı (şimdilik oyuncu kimliği + içerik doğrulaması var).
 - Çok oyunculu Puffer Party muadili.
 - Mobil uygulama.

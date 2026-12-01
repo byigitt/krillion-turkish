@@ -13,6 +13,7 @@ import { Game, Hud } from "./ui/game.ts";
 import { reportUrl } from "./ui/report.ts";
 import { Scene } from "./ui/scene.ts";
 import { sound } from "./ui/sound.ts";
+import { track } from "./ui/track.ts";
 
 const app = document.getElementById("app")!;
 const scene = new Scene(document.getElementById("scene")!);
@@ -159,12 +160,18 @@ function home(): void {
 
 function play(mode: Mode): void {
   leave("game");
+  track("dalis-basla", { mod: mode.kind });
+  const done = (results: readonly RoundResult[]) =>
+    track("dalis-bitti", { mod: mode.kind, skor: results.reduce((s, r) => s + r.points, 0) });
   if (mode.kind === "practice") {
     const prompts = randomPrompts(POOL);
     current = new Game(app, scene, prompts, [], {
       onOpen() {},
       onResult() {},
-      onDone: (results) => renderSummary(mode, prompts, results),
+      onDone: (results) => {
+        done(results);
+        renderSummary(mode, prompts, results);
+      },
     });
     current.start();
     return;
@@ -178,7 +185,10 @@ function play(mode: Mode): void {
   current = new Game(app, scene, prompts, rec.results, {
     onOpen: (i) => store.openRound(rec, i),
     onResult: (r) => store.recordRound(rec, r),
-    onDone: () => summary(mode),
+    onDone: (results) => {
+      done(results);
+      summary(mode);
+    },
   });
   current.start();
 }
@@ -220,6 +230,7 @@ function renderSummary(mode: Mode, prompts: readonly PromptWithPack[], results: 
       : button(
           "PAYLAŞ",
           async () => {
+            track("paylas");
             const text = shareText(mode.dive, results, location.origin + location.pathname);
             try {
               if (matchMedia("(pointer: coarse)").matches && navigator.share) await navigator.share({ text });
