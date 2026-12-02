@@ -1,17 +1,34 @@
 /** NFD, ç/ğ/ö/ş/ü/â/î/û'yu taban harf + birleştirici işarete böler (işaret sonra atılır); ı ayrışmaz. */
 const DOTLESS_I = "ı";
 
-/** Kelime kelime katlama: Türkçe küçük harf, kesmeden sonraki ek atılır, Türkçe harfler/aksanlar tabana iner. */
+const ROMAN = /^(x{0,3})(ix|iv|v?i{0,3})$/;
+const ROMAN_VALUE: Record<string, number> = { i: 1, v: 5, x: 10 };
+
+/** "iv" → "4" (I–XXXIX). Padişah/papa sıra adları için: "IV. Murad" = "4. Murat". */
+function romanToArabic(word: string): string {
+  if (!word || !ROMAN.test(word)) return word;
+  let total = 0;
+  for (let i = 0; i < word.length; i++) {
+    const v = ROMAN_VALUE[word[i]!]!;
+    total += v < (ROMAN_VALUE[word[i + 1] ?? ""] ?? 0) ? -v : v;
+  }
+  return String(total);
+}
+
+/** Kelime kelime katlama: Türkçe küçük harf, kesmeden sonraki ek atılır, Türkçe harfler/aksanlar tabana iner, Roma rakamı sayıya döner. */
 export function foldWords(input: string): string[] {
   const words: string[] = [];
   for (const word of input.trim().toLocaleLowerCase("tr").split(/\s+/)) {
-    // "Ankara'da", "Ankara’nın" → "ankara". Tek tırnak/kesme işaretinden sonrası ek kabul edilir.
-    const stem = word.split(/['’`´]/)[0] ?? "";
+    // "Ankara'da", "Ankara’nın" → "ankara": kesmeden sonrası Türkçe ek. Ama "O'Neal", "D'Artagnan" gibi
+    // 1–2 harfli başlı adlarda kesme adın parçasıdır, birleştirilir.
+    const [head = "", ...tail] = word.split(/['’`´]/);
+    const stem = head.length <= 2 && tail.length ? head + tail.join("") : head;
     let out = "";
     for (const ch of stem.normalize("NFD")) {
       const folded = ch === DOTLESS_I ? "i" : ch;
       if (/[a-z0-9]/.test(folded)) out += folded;
     }
+    out = romanToArabic(out);
     if (out) words.push(out);
   }
   return words;
@@ -46,6 +63,6 @@ export function looseKey(input: string): string {
     else if (last.length >= 5 && /[^aeiou][iu]$/.test(last)) last = last.slice(0, -1);
     else break;
   }
-  last = last.slice(0, -1) + (DEVOICE[last.at(-1) ?? ""] ?? last.at(-1) ?? "");
-  return [...words, last].join("");
+  // Son ünsüz sertleşmesi her kelimede: "Mehmed" = "Mehmet", "kebab" = "kebap".
+  return [...words, last].map((w) => w.slice(0, -1) + (DEVOICE[w.at(-1) ?? ""] ?? w.at(-1) ?? "")).join("");
 }

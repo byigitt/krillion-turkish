@@ -73,7 +73,7 @@ describe("AnswerIndex", () => {
     expect(dishes.match("mercimek corba")?.answer.name).toBe("Mercimek çorbası");
   });
 
-  it("tek kelime bir cevabın adındaki tek eşleşen kelimeyse kabul eder, belirsizse reddeder", () => {
+  it("tek kelime bir cevabın adındaki kelimeyse kabul eder; birden çok uyarsa en yaygınını önerir", () => {
     const people = new AnswerIndex([
       { name: "Sezen Aksu", tier: "plankton" },
       { name: "Barış Manço", tier: "plankton" },
@@ -83,7 +83,7 @@ describe("AnswerIndex", () => {
     ]);
     expect(people.match("aksu")).toMatchObject({ answer: { name: "Sezen Aksu" }, exact: false });
     expect(people.match("mercimek")?.answer.name).toBe("Mercimek çorbası");
-    expect(people.match("barış")).toBeNull();
+    expect(people.match("barış")?.answer.name).toBe("Barış Manço");
     expect(people.match("çorbası")).toBeNull();
   });
 
@@ -182,5 +182,19 @@ describe("Store", () => {
     expect(s.stats.best).toBe(420);
     expect(s.currentStreak(3)).toBe(2);
     expect(s.currentStreak(4)).toBe(0);
+  });
+});
+
+describe("normalize ek durumlar", () => {
+  it("Roma rakamını, son ünsüzü ve kesmeli adları eşitler", () => {
+    const sultans = new AnswerIndex([
+      { name: "IV. Murad", tier: "suru" },
+      { name: "II. Mehmed", aliases: ["Fatih"], tier: "plankton" },
+      { name: "Shaquille O'Neal", tier: "plankton" },
+    ]);
+    expect(sultans.match("4. Murat")?.answer.name).toBe("IV. Murad");
+    expect(sultans.match("2. mehmet")?.answer.name).toBe("II. Mehmed");
+    expect(sultans.match("oneal")?.answer.name).toBe("Shaquille O'Neal");
+    expect(foldKey("İstanbul'da")).toBe("istanbul");
   });
 });

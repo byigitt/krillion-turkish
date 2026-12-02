@@ -1,5 +1,6 @@
 import type { Answer } from "../data/types.ts";
 import { foldKey, foldWords, looseKey, stripPlural } from "./normalize.ts";
+import { TIER_BY_ID } from "./scoring.ts";
 
 export interface Match {
   answer: Answer;
@@ -89,19 +90,29 @@ export class AnswerIndex {
   private matchWords(input: string): Answer | null {
     const words = foldWords(input).map(looseKey);
     if (!words.some((w) => w.length >= 3 && !this.generic.has(w))) return null;
-    const unique = (pred: (s: WordSet) => boolean): Answer | null => {
-      let found: Answer | null = null;
-      for (const { answer, words: set } of this.labels) {
-        if (!pred(set)) continue;
-        if (found && found !== answer) return null;
-        found = answer;
-      }
-      return found;
-    };
-    return (
-      unique((set) => words.every((w) => set.has(w))) ??
-      unique((set) => [...set].some((w) => w.length >= 4 && !this.generic.has(w)) && [...set].every((w) => words.includes(w)))
-    );
+
+    // Girdi birden çok cevaba uyuyorsa ("barış" → Barış Manço / Barış Akarsu, "hababam" → serinin filmleri):
+    // en az fazladan kelimesi olan, o da eşitse en yaygın (en düşük puanlı) cevap önerilir; oyuncu onay adımında düzeltebilir.
+    const best = new Map<Answer, number>();
+    for (const { answer, words: set } of this.labels) {
+      if (!words.every((w) => set.has(w))) continue;
+      best.set(answer, Math.min(best.get(answer) ?? Infinity, set.size));
+    }
+    if (best.size) {
+      const ranked = [...best].sort((a, b) => a[1] - b[1] || TIER_BY_ID[a[0].tier].points - TIER_BY_ID[b[0].tier].points);
+      const [first, second] = ranked;
+      const tied = second && second[1] === first![1] && TIER_BY_ID[second[0].tier].points === TIER_BY_ID[first![0].tier].points;
+      return tied ? null : first![0];
+    }
+
+    let found: Answer | null = null;
+    for (const { answer, words: set } of this.labels) {
+      const fits = [...set].some((w) => w.length >= 4 && !this.generic.has(w)) && [...set].every((w) => words.includes(w));
+      if (!fits) continue;
+      if (found && found !== answer) return null;
+      found = answer;
+    }
+    return found;
   }
 
   match(input: string): Match | null {
