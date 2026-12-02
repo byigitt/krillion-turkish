@@ -1,5 +1,5 @@
 import type { Answer } from "../data/types.ts";
-import { foldKey, stripPlural } from "./normalize.ts";
+import { foldKey, foldWords, looseKey, stripPlural } from "./normalize.ts";
 
 export interface Match {
   answer: Answer;
@@ -40,14 +40,28 @@ export function osaDistance(a: string, b: string, limit: number): number {
   return rows[a.length]![b.length]!;
 }
 
+/** Tekil eşleşen cevap; birden fazla farklı cevaba giden anahtar belirsizdir (null). */
+function addUnique(map: Map<string, Answer | null>, key: string, answer: Answer): void {
+  if (!key) return;
+  const prev = map.get(key);
+  map.set(key, prev === undefined || prev === answer ? answer : null);
+}
+
 export class AnswerIndex {
   private readonly byKey = new Map<string, Answer>();
+  /** Tamlama eki/ünsüz yumuşaması atılmış anahtarlar ("adana kebabı" → "adanakebap"). */
+  private readonly byLoose = new Map<string, Answer | null>();
+  /** Çok kelimeli adların tek kelimeleri: soyadı ("aksu" → Sezen Aksu), "mercimek" → Mercimek çorbası. */
+  private readonly byToken = new Map<string, Answer | null>();
 
   constructor(answers: readonly Answer[]) {
     for (const answer of answers) {
       for (const label of [answer.name, ...(answer.aliases ?? [])]) {
         const key = foldKey(label);
         if (key) this.byKey.set(key, answer);
+        addUnique(this.byLoose, looseKey(label), answer);
+        const words = foldWords(label);
+        if (words.length > 1) for (const w of words) if (w.length >= 4) addUnique(this.byToken, w, answer);
       }
     }
   }
@@ -62,6 +76,16 @@ export class AnswerIndex {
     const singular = stripPlural(key);
     const fromPlural = singular ? this.byKey.get(singular) : undefined;
     if (fromPlural) return { answer: fromPlural, exact: false };
+
+    const loose = this.byLoose.get(looseKey(input));
+    if (loose) return { answer: loose, exact: false };
+
+    // Tek kelimelik girdi, tek bir cevabın adındaki bir kelimeyse (ör. sadece soyadı). Başka bir cevabın tam adı olamaz:
+    // o durumda yukarıdaki tam eşleşme zaten kazanırdı.
+    if (foldWords(input).length === 1) {
+      const token = this.byToken.get(key) ?? (singular ? this.byToken.get(singular) : undefined);
+      if (token) return { answer: token, exact: false };
+    }
 
     // Bulanık eşleşme: en yakın tek bir cevap varsa kabul; eşit uzaklıkta iki farklı cevap varsa reddet.
     const limit = maxTypos(key.length);

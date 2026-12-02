@@ -60,6 +60,32 @@ describe("AnswerIndex", () => {
     const animals = new AnswerIndex([{ name: "Kedi", tier: "plankton" }, { name: "Köpek", tier: "plankton" }]);
     expect(animals.match("köpekler")?.answer.name).toBe("Köpek");
   });
+
+  it("tamlama eki ve ünsüz yumuşamasını tolere eder", () => {
+    const dishes = new AnswerIndex([
+      { name: "Adana kebap", tier: "plankton" },
+      { name: "Kayseri mantısı", tier: "suru" },
+      { name: "Mercimek çorbası", tier: "plankton" },
+      { name: "Ezogelin çorbası", tier: "plankton" },
+    ]);
+    expect(dishes.match("adana kebabı")?.answer.name).toBe("Adana kebap");
+    expect(dishes.match("kayseri manti")?.answer.name).toBe("Kayseri mantısı");
+    expect(dishes.match("mercimek corba")?.answer.name).toBe("Mercimek çorbası");
+  });
+
+  it("tek kelime bir cevabın adındaki tek eşleşen kelimeyse kabul eder, belirsizse reddeder", () => {
+    const people = new AnswerIndex([
+      { name: "Sezen Aksu", tier: "plankton" },
+      { name: "Barış Manço", tier: "plankton" },
+      { name: "Barış Akarsu", tier: "nadir" },
+      { name: "Mercimek çorbası", tier: "plankton" },
+      { name: "Ezogelin çorbası", tier: "plankton" },
+    ]);
+    expect(people.match("aksu")).toMatchObject({ answer: { name: "Sezen Aksu" }, exact: false });
+    expect(people.match("mercimek")?.answer.name).toBe("Mercimek çorbası");
+    expect(people.match("barış")).toBeNull();
+    expect(people.match("çorbası")).toBeNull();
+  });
 });
 
 describe("schedule", () => {
