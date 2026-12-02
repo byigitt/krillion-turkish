@@ -1,4 +1,3 @@
-import type { PromptWithPack } from "../data/types.ts";
 import { mulberry32, shuffled } from "./random.ts";
 import { ROUNDS } from "./scoring.ts";
 
@@ -38,17 +37,20 @@ export function msUntilNextDive(now: Date): number {
   return nextMidnightUtc - now.getTime();
 }
 
+/** Programın ihtiyaç duyduğu kadarı: soru kimliği ve paketi. Tam soru ya da hafif manifest kaydı olabilir. */
+export interface PromptRef {
+  id: string;
+  pack: string;
+}
+
 /**
  * Günün soruları: önce commit'lenmiş programdan, yoksa dalış numarasıyla tohumlanmış yedek seçim.
  * Programda olup havuzda bulunmayan id'ler (silinmiş soru) atlanır ve yedekle tamamlanır.
+ * Havuz sırası istemci manifesti ile sunucuda aynıdır (paket dosya adı, sonra dosya içi sıra).
  */
-export function promptsForDive(
-  dive: number,
-  pool: readonly PromptWithPack[],
-  schedule: readonly (readonly string[])[],
-): PromptWithPack[] {
+export function promptsForDive<T extends PromptRef>(dive: number, pool: readonly T[], schedule: readonly (readonly string[])[]): T[] {
   const byId = new Map(pool.map((p) => [p.id, p]));
-  const picked: PromptWithPack[] = [];
+  const picked: T[] = [];
   for (const id of schedule[dive - 1] ?? []) {
     const p = byId.get(id);
     if (p && !picked.includes(p)) picked.push(p);
@@ -63,7 +65,7 @@ export function promptsForDive(
 }
 
 /** Pratik modu: programdan bağımsız rastgele 7 soru. */
-export function randomPrompts(pool: readonly PromptWithPack[], rand: () => number = Math.random): PromptWithPack[] {
+export function randomPrompts<T extends PromptRef>(pool: readonly T[], rand: () => number = Math.random): T[] {
   return shuffled(pool, rand).slice(0, ROUNDS);
 }
 
@@ -71,10 +73,7 @@ export function randomPrompts(pool: readonly PromptWithPack[], rand: () => numbe
  * Programı uzatır: henüz kullanılmamış soruları karıştırıp kategori çeşitliliğiyle 7'li günlere böler.
  * Var olan günler değişmez; 7'ye tamamlanamayan artık sorular sonraki uzatmaya kalır.
  */
-export function extendSchedule(
-  schedule: readonly (readonly string[])[],
-  pool: readonly PromptWithPack[],
-): string[][] {
+export function extendSchedule(schedule: readonly (readonly string[])[], pool: readonly PromptRef[]): string[][] {
   const used = new Set(schedule.flat());
   const rest = shuffled(
     pool.filter((p) => !used.has(p.id)),
@@ -82,7 +81,7 @@ export function extendSchedule(
   );
   const days: string[][] = [];
   while (rest.length >= ROUNDS) {
-    const day: PromptWithPack[] = [];
+    const day: PromptRef[] = [];
     while (day.length < ROUNDS) {
       const packs = new Set(day.map((p) => p.pack));
       const i = rest.findIndex((p) => !packs.has(p.pack));

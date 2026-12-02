@@ -4,7 +4,7 @@ import { diveDate, diveNumber, msUntilNextDive, promptsForDive, randomPrompts } 
 import { ANSWER_MS, MAX_SCORE, MISS_EMOJI, ROUNDS, TIERS, TIER_BY_ID, depthMeters, formatMeters, verdict } from "./core/scoring.ts";
 import { shareText } from "./core/share.ts";
 import { Store, diveScore, type DiveRecord, type RoundResult } from "./core/storage.ts";
-import { POOL, SCHEDULE } from "./data/index.ts";
+import { MANIFEST, SCHEDULE, loadPrompts } from "./data/index.ts";
 import type { PromptWithPack } from "./data/types.ts";
 import { getStats, submitDive } from "./ui/api.ts";
 import { renderCrowd } from "./ui/crowd.ts";
@@ -20,10 +20,13 @@ const scene = new Scene(document.getElementById("scene")!);
 const store = new Store();
 let current: Game | null = null;
 let clock = 0;
+/** Her ekran değişiminde artar; geç gelen ağ yanıtları eski ekrana yazmasın. */
+let navToken = 0;
 
 type Mode = { kind: "daily" | "archive"; dive: number } | { kind: "practice" };
 
 function leave(screen: "home" | "game" | "scroll"): void {
+  navToken++;
   current?.stop();
   current = null;
   clearInterval(clock);
@@ -158,13 +161,36 @@ function home(): void {
   );
 }
 
-function play(mode: Mode): void {
+/** Ağdan soru yüklerken ekranı tutar; kullanıcı bu sırada başka ekrana geçtiyse null döner. */
+async function fetchPrompts(ids: readonly string[], retry: () => void): Promise<PromptWithPack[] | null> {
+  const token = ++navToken;
+  app.replaceChildren(h("p", { class: "px-pill loading" }, "dalış hazırlanıyor…"));
+  const prompts = await loadPrompts(ids);
+  if (token !== navToken) return null;
+  if (prompts.length < ids.length) {
+    app.replaceChildren(
+      h(
+        "section",
+        { class: "px-panel archive enter" },
+        h("p", { class: "prompt-label" }, "BAĞLANTI YOK"),
+        h("p", { class: "muted" }, "Sorular yüklenemedi. İnternet bağlantını kontrol edip tekrar dene."),
+        button("TEKRAR DENE", retry),
+        button("ANA SAYFA", home),
+      ),
+    );
+    return null;
+  }
+  return prompts;
+}
+
+async function play(mode: Mode): Promise<void> {
   leave("game");
-  track("dalis-basla", { mod: mode.kind });
   const done = (results: readonly RoundResult[]) =>
     track("dalis-bitti", { mod: mode.kind, skor: results.reduce((s, r) => s + r.points, 0) });
   if (mode.kind === "practice") {
-    const prompts = randomPrompts(POOL);
+    const prompts = await fetchPrompts(randomPrompts(MANIFEST).map((p) => p.id), () => void play(mode));
+    if (!prompts) return;
+    track("dalis-basla", { mod: mode.kind });
     current = new Game(app, scene, prompts, [], {
       onOpen() {},
       onResult() {},
@@ -176,28 +202,33 @@ function play(mode: Mode): void {
     current.start();
     return;
   }
-  const prompts = promptsForDive(mode.dive, POOL, SCHEDULE);
-  const rec = store.startDive(mode.dive, prompts.map((p) => p.id), mode.kind === "archive");
+  const existing = store.dive(mode.dive);
+  const ids = existing?.promptIds ?? promptsForDive(mode.dive, MANIFEST, SCHEDULE).map((p) => p.id);
+  const prompts = await fetchPrompts(ids, () => void play(mode));
+  if (!prompts) return;
+  const rec = store.startDive(mode.dive, ids, mode.kind === "archive");
   if (store.settleOpenRound(rec) || rec.finished) {
-    summary(mode);
+    void summary(mode);
     return;
   }
+  track("dalis-basla", { mod: mode.kind });
   current = new Game(app, scene, prompts, rec.results, {
     onOpen: (i) => store.openRound(rec, i),
     onResult: (r) => store.recordRound(rec, r),
     onDone: (results) => {
       done(results);
-      summary(mode);
+      void summary(mode);
     },
   });
   current.start();
 }
 
-function summary(mode: { kind: "daily" | "archive"; dive: number }): void {
+async function summary(mode: { kind: "daily" | "archive"; dive: number }): Promise<void> {
   const rec = store.dive(mode.dive);
   if (!rec) return home();
-  const byId = new Map(POOL.map((p) => [p.id, p]));
-  const prompts = rec.promptIds.map((id) => byId.get(id)).filter((p): p is PromptWithPack => !!p);
+  leave("scroll");
+  const prompts = await fetchPrompts(rec.promptIds, () => void summary(mode));
+  if (!prompts) return;
   renderSummary(mode, prompts, rec.results);
   void loadCrowd(rec);
 }

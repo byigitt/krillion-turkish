@@ -3,7 +3,10 @@ import { AnswerIndex } from "../src/core/match.ts";
 import { foldKey } from "../src/core/normalize.ts";
 import { diveNumber, extendSchedule, msUntilNextDive, promptsForDive } from "../src/core/schedule.ts";
 import { Store } from "../src/core/storage.ts";
-import { POOL, SCHEDULE } from "../src/data/index.ts";
+import { loadPool, loadSchedule } from "../src/data/load-fs.ts";
+
+const POOL = loadPool();
+const SCHEDULE = loadSchedule();
 import type { Answer, PromptWithPack } from "../src/data/types.ts";
 
 describe("foldKey", () => {
