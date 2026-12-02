@@ -114,10 +114,10 @@ Doğrulayıcı kuralları: her soruda **tam bir** `hamsilyon` ve onda zorunlu `f
 ### Günlük seçim
 
 - `dalış no = İstanbul takvim günü − 2026-11-30 + 1` (dalış #1 = 30 Kasım 2026).
-- Program **commit'lenen** `src/data/schedule.json` dosyasında: `[["il","padisah",…7 id], …]`, indis = dalış no − 1.
-- `pnpm schedule` betiği programı uzatır: henüz programda olmayan soruları tohumlu karıştırır, kategori çeşitliliğini gözeterek 7'şerli günlere ekler. **Var olan günlere asla dokunmaz** → yeni soru eklemek geçmiş/gelecek dalışları değiştirmez, arşiv sabit kalır.
-- Program biterse yedek: tüm havuzdan dalış numarasıyla tohumlanmış seçim (içerik eklenene kadar oyun durmaz).
-- Herkes aynı soruları görür, sunucu gerekmez.
+- **Kaynak sunucu (Krillion'daki `/api/today` gibi):** istemci `GET /api/days/:dive` ile günün 7 soru kimliğini alır, içerikleri `/prompts/<id>.json`'dan indirir. Sunucu günü ilk istendiğinde `days` tablosuna yazar; **yazılan gün bir daha değişmez** (içerik eklense, soru silinse bile arşiv ve istatistik sabit).
+- Günün seti: `src/data/schedule.json`'da elle/`pnpm schedule` ile kürate edilmiş gün varsa o; yoksa **sonsuz tazelik seçimi** (`pickFreshDay`): hiç sorulmamış sorular önce, sonra en uzun süredir sorulmamışlar; en taze 21 aday içinde paket çeşitliliği. Böylece Wordle gibi süresiz devam eder; bir soru havuz dönmeden (≈ soru sayısı / 7 gün; 248 soruda ~35 gün) tekrar gelmez. Yeni eklenen sorular "hiç sorulmamış" olduğu için hemen öne geçer.
+- Gelecek günler sunucuda sorulamaz (önceden bakma yok); gönderim doğrulaması sabitlenmiş güne göre yapılır.
+- Sunucuya ulaşılamazsa istemci aynı program dosyasına/yerel yedek seçime düşer (oyun durmaz, istatistik o gün gönderilemez).
 
 ### Durum makinesi
 
