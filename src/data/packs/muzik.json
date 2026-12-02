@@ -5798,7 +5798,10 @@
         },
         {
           "name": "Dumanlı Dumanlı Oy Bizim Eller",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Dumanlı Dumanlı Oy Bizim Elin Dağları"
+          ]
         },
         {
           "name": "Maçka Yolları",
@@ -7082,6 +7085,34 @@
         {
           "name": "Niye Böyle Dargın Bakarsın",
           "tier": "dipavi"
+        },
+        {
+          "name": "Hoş Gelişler Ola",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çayın Öte Yüzünde",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ela Gözlü Pirim",
+          "tier": "nadir"
+        },
+        {
+          "name": "Odam Kireç Tutmuyor",
+          "tier": "nadir"
+        },
+        {
+          "name": "Gine Mi Çiçek Açtın",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mehmet Emmi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yağmur Yağar Taş Üstüne",
+          "tier": "nadir"
         }
       ]
     },
@@ -11847,7 +11878,10 @@
         },
         {
           "name": "Dünya Dönüyor",
-          "tier": "nadir"
+          "tier": "nadir",
+          "aliases": [
+            "Atlı Karınca"
+          ]
         },
         {
           "name": "Düşman mısın Aşık mı",
@@ -12551,7 +12585,10 @@
         },
         {
           "name": "Bilsen Sevgilim",
-          "tier": "nadir"
+          "tier": "nadir",
+          "aliases": [
+            "Seni Sevmiyorum"
+          ]
         },
         {
           "name": "Korkusuzum",
@@ -12791,6 +12828,58 @@
         {
           "name": "Nikah",
           "tier": "nadir"
+        },
+        {
+          "name": "Sen Sevme Beni",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şeytana Uyduk Bir Kere",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Casatchock",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ben Seni Unutmak İçin Sevmedim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bir Kere Sevdim Diye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hep Seni Andım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yaşamışım Bilmeden Ben",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaderimde Hep Güzeli Aradım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elveda Bütün Hatıralar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gülünce Gözlerinin İçi Gülüyor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kederden Mi Neden Bilmem",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dediler Zamanla Hep",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aşkım Bahardı Ümitler Vardı",
+          "tier": "dipavi"
         }
       ]
     },
@@ -15878,7 +15967,10 @@
         },
         {
           "name": "İzmir Marşı",
-          "tier": "plankton"
+          "tier": "plankton",
+          "aliases": [
+            "İzmir'in Dağlarında"
+          ]
         },
         {
           "name": "Gençlik Marşı",
@@ -16035,7 +16127,10 @@
         },
         {
           "name": "Alay Marşı",
-          "tier": "nadir"
+          "tier": "nadir",
+          "aliases": [
+            "Annem Beni Yetiştirdi"
+          ]
         },
         {
           "name": "Anadolu Marşı",
@@ -16215,6 +16310,34 @@
         {
           "name": "Trabzonspor Marşı",
           "tier": "suru"
+        },
+        {
+          "name": "Hücum Marşı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mehmetçik Marşı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kara Kuvvetleri Marşı",
+          "tier": "suru"
+        },
+        {
+          "name": "Deniz Kuvvetleri Marşı",
+          "tier": "suru"
+        },
+        {
+          "name": "Hava Kuvvetleri Marşı",
+          "tier": "suru"
+        },
+        {
+          "name": "Erzurum Marşı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Selanik Marşı",
+          "tier": "dipavi"
         }
       ]
     },

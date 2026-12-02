@@ -8522,6 +8522,29 @@
         {
           "name": "Bergama halısı",
           "tier": "nadir"
+        },
+        {
+          "name": "Kangal köpeği",
+          "tier": "nadir",
+          "aliases": [
+            "Sivas kangalı",
+            "Kangal"
+          ]
+        },
+        {
+          "name": "Van kahvaltısı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Divriği pilavı",
+          "tier": "dipavi",
+          "aliases": [
+            "Alatlı pilavı"
+          ]
+        },
+        {
+          "name": "Mengen peyniri",
+          "tier": "dipavi"
         }
       ]
     },

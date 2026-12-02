@@ -21525,6 +21525,21 @@
         {
           "name": "Rantanplan",
           "tier": "nadir"
+        },
+        {
+          "name": "Kırmızı Başlıklı Kız",
+          "tier": "suru"
+        },
+        {
+          "name": "Bremen Mızıkacıları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hansel ile Gretel",
+          "aliases": [
+            "Hansel ve Gretel"
+          ],
+          "tier": "nadir"
         }
       ],
       "hint": "Türk yapımı ya da Türkiye'de çok sevilmiş; gölge oyunu, masal ve fıkra kahramanları dahil"
@@ -22328,6 +22343,38 @@
         {
           "name": "Ünlülerle Gelinim Mutfakta",
           "tier": "nadir"
+        },
+        {
+          "name": "Para Bende",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ver Fırına",
+          "tier": "nadir"
+        },
+        {
+          "name": "Turnike",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kapışma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cevap Ver Türkiye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Söyle Söyleyebilirsen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "MasterChef Junior",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ben Eşimi Bilmez Miyim",
+          "tier": "dipavi"
         }
       ]
     }

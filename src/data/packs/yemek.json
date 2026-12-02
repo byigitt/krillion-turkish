@@ -8471,7 +8471,8 @@
         {
           "name": "İç pilav",
           "aliases": [
-            "İç pilavı"
+            "İç pilavı",
+            "Dolmalık iç pilav"
           ],
           "tier": "plankton"
         },
@@ -8969,6 +8970,22 @@
         {
           "name": "Mandi",
           "tier": "dipavi"
+        },
+        {
+          "name": "Akçadağ pilavı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kengerli bulgur pilavı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şebit pilavı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Simit pilavı",
+          "tier": "dipavi"
         }
       ]
     },
@@ -9001,7 +9018,8 @@
         {
           "name": "Lahana sarması",
           "aliases": [
-            "Lahana dolması"
+            "Lahana dolması",
+            "Kelem dolması"
           ],
           "tier": "plankton"
         },
@@ -9254,6 +9272,60 @@
         },
         {
           "name": "Sakala çarpan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ekşili dolma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İlibada sarması",
+          "tier": "dipavi",
+          "aliases": [
+            "İlibada dolması"
+          ]
+        },
+        {
+          "name": "Baklalı dolma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zılk sarması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Allı yeşilli dolma",
+          "tier": "dipavi",
+          "aliases": [
+            "Nakışlı dolma"
+          ]
+        },
+        {
+          "name": "Lor dolması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Katıklı dolma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pırasa dolması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İlisıra dolması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuru kabak sarması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tevek yaprağı sarması",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaldırık dolması",
           "tier": "dipavi"
         }
       ]
@@ -10672,6 +10744,46 @@
             "Kızarmış köfte"
           ],
           "tier": "nadir"
+        },
+        {
+          "name": "Arnavut köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahmetbey köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şapşap köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lepik köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tokmak köfte",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırklareli köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hırçikli köfte",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Milas köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muş köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pirinçli köfte",
+          "tier": "nadir"
         }
       ]
     },
@@ -11799,6 +11911,26 @@
         {
           "name": "Turunçlu",
           "tier": "dipavi"
+        },
+        {
+          "name": "Nogger",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Twister",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mini Milk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Grom",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pinkberry",
+          "tier": "dipavi"
         }
       ]
     },
@@ -12558,7 +12690,9 @@
           "tier": "dipavi",
           "aliases": [
             "Ayvalı kuzu",
-            "Ayvalı et"
+            "Ayvalı et",
+            "Ayva yemeği",
+            "Etli ayva"
           ]
         },
         {
@@ -12775,6 +12909,18 @@
         {
           "name": "Etli yeşil mercimek",
           "tier": "nadir"
+        },
+        {
+          "name": "Alluciye",
+          "tier": "dipavi",
+          "aliases": [
+            "Erik yahnisi",
+            "Ekşili erik yahnisi"
+          ]
+        },
+        {
+          "name": "Kuşkonmaz yemeği",
+          "tier": "dipavi"
         }
       ]
     }

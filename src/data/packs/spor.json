@@ -19236,6 +19236,10 @@
         {
           "name": "Mehmet Bedestenlioğlu",
           "tier": "dipavi"
+        },
+        {
+          "name": "Erman Toroğlu",
+          "tier": "nadir"
         }
       ]
     },
@@ -36010,7 +36014,10 @@
         },
         {
           "name": "50 hamle kuralı",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Elli hamle kuralı"
+          ]
         },
         {
           "name": "Sicilya savunması",
@@ -36041,11 +36048,17 @@
         },
         {
           "name": "Şah gambiti",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Kral gambiti"
+          ]
         },
         {
           "name": "Kral Hint savunması",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "King's Indian"
+          ]
         },
         {
           "name": "Satranç tahtası",

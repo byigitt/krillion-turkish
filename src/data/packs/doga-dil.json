@@ -4681,6 +4681,14 @@
           "aliases": [
             "Sürmeli"
           ]
+        },
+        {
+          "name": "Garzani",
+          "aliases": [
+            "Garzan",
+            "Garzan halayı"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -4769,7 +4777,10 @@
         },
         {
           "name": "Zil",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Parmak zili"
+          ]
         },
         {
           "name": "Çifte",
@@ -5000,6 +5011,36 @@
         {
           "name": "Sinekeman",
           "tier": "nadir"
+        },
+        {
+          "name": "Iklığ",
+          "aliases": [
+            "Yörük kemanesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Girift",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dutar",
+          "aliases": [
+            "Dütar"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nısfiye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırnata",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ağız kopuzu",
+          "tier": "dipavi"
         }
       ]
     },
@@ -10695,6 +10736,14 @@
         {
           "name": "Çayır kelebeği",
           "tier": "nadir"
+        },
+        {
+          "name": "Kızböceği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karafatma",
+          "tier": "suru"
         }
       ]
     },

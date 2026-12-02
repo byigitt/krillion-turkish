@@ -3908,7 +3908,10 @@
         },
         {
           "name": "Babagannuş",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Tahinli patlıcan"
+          ]
         },
         {
           "name": "Atom",
@@ -4815,6 +4818,13 @@
         {
           "name": "Çoban kavurma",
           "tier": "nadir"
+        },
+        {
+          "name": "Kavurmalı humus",
+          "tier": "dipavi",
+          "aliases": [
+            "Humus kavurma"
+          ]
         }
       ]
     },
@@ -7300,7 +7310,10 @@
         },
         {
           "name": "Şalgam",
-          "tier": "plankton"
+          "tier": "plankton",
+          "aliases": [
+            "Şalgam suyu"
+          ]
         },
         {
           "name": "Boza",
@@ -7866,6 +7879,30 @@
         {
           "name": "Kırmızı çay",
           "tier": "nadir"
+        },
+        {
+          "name": "Koruk suyu",
+          "tier": "dipavi",
+          "aliases": [
+            "Koruk şerbeti",
+            "Bademli koruk şerbeti"
+          ]
+        },
+        {
+          "name": "Reyhan şerbeti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ravanda şerbeti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarçınlı süt",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zencefil çayı",
+          "tier": "dipavi"
         }
       ]
     },
@@ -9574,6 +9611,18 @@
         {
           "name": "Hatay tuzlu yoğurt",
           "tier": "nadir"
+        },
+        {
+          "name": "Muş köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Milas köftesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırklareli köftesi",
+          "tier": "dipavi"
         }
       ]
     },

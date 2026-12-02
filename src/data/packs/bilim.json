@@ -15175,6 +15175,14 @@
         {
           "name": "Ağaç boası",
           "tier": "dipavi"
+        },
+        {
+          "name": "Ova engereği",
+          "aliases": [
+            "Vipera ursinii",
+            "Çayır engereği"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -15261,7 +15269,8 @@
           "name": "Deniz kaplumbağası",
           "aliases": [
             "Caretta caretta",
-            "Caretta"
+            "Caretta",
+            "Kaplumbağa"
           ],
           "tier": "suru"
         },
@@ -15332,7 +15341,10 @@
         },
         {
           "name": "Krill",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Kril"
+          ]
         },
         {
           "name": "Deniz samuru",
@@ -16418,7 +16430,8 @@
           "name": "Akdeniz foku",
           "aliases": [
             "Akdeniz keşiş foku",
-            "Monachus monachus"
+            "Monachus monachus",
+            "Ayıbalığı"
           ],
           "tier": "hamsilyon",
           "fact": "Akdeniz foku dünyanın en nadir fok türlerinden biridir ve Türkiye kıyılarında hâlâ yaşar."

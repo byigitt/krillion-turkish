@@ -4765,7 +4765,9 @@
         {
           "name": "Neşeli Günler",
           "aliases": [
-            "The Sound of Music"
+            "The Sound of Music",
+            "Ses Müziği",
+            "Müzik Sesi"
           ],
           "tier": "suru"
         },
@@ -4798,7 +4800,8 @@
           "name": "Zoraki Kral",
           "aliases": [
             "The King's Speech",
-            "Kral Konuşuyor"
+            "Kral Konuşuyor",
+            "Kralın Konuşması"
           ],
           "tier": "nadir"
         },
@@ -4835,7 +4838,9 @@
           "name": "Suyun Sesi",
           "aliases": [
             "The Shape of Water",
-            "Su Sesi"
+            "Su Sesi",
+            "Su Şekli",
+            "Suyun Şekli"
           ],
           "tier": "nadir"
         },
@@ -4843,7 +4848,8 @@
           "name": "Göçebeler Diyarı",
           "aliases": [
             "Nomadland",
-            "Göçebe Ülkesi"
+            "Göçebe Ülkesi",
+            "Göçebe Diyarı"
           ],
           "tier": "nadir"
         },
@@ -5058,7 +5064,8 @@
         {
           "name": "Garp Cephesinde Yeni Bir Şey Yok",
           "aliases": [
-            "All Quiet on the Western Front"
+            "All Quiet on the Western Front",
+            "Batı Cephesinde Yeni Bir Şey Yok"
           ],
           "tier": "dipavi"
         },
@@ -14128,7 +14135,8 @@
         {
           "name": "Bamsı Beyrek",
           "aliases": [
-            "Bamsı"
+            "Bamsı",
+            "Bamsı Bey"
           ],
           "tier": "suru"
         },
@@ -15312,6 +15320,73 @@
         {
           "name": "Selim",
           "tier": "nadir"
+        },
+        {
+          "name": "Pala",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erhan Ufuk",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cahit Kaya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Safiye Karahanlı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ebru Duru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Leyla Türkmen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nazife Candan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deli Hikmet",
+          "tier": "nadir"
+        },
+        {
+          "name": "Elif Alemdar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Pusat Çakır",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kenan Katırcı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüsnü Yalınkılıç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cevat Akarsu",
+          "aliases": [
+            "Kibritçi Cevat"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Palaska Zafer",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meral Kendir",
+          "tier": "nadir"
+        },
+        {
+          "name": "Toprak Eren",
+          "tier": "dipavi"
         }
       ]
     },

@@ -1579,7 +1579,9 @@
           "name": "Hasan Tahsin",
           "tier": "suru",
           "aliases": [
-            "Osman Nevres"
+            "Osman Nevres",
+            "Gazeteci Hasan Tahsin",
+            "İlk Kurşun Hasan Tahsin"
           ]
         },
         {
@@ -3204,6 +3206,14 @@
             "Binbaşı Mahmut Sabri",
             "Mahmut Sabri Bayur"
           ]
+        },
+        {
+          "name": "Tophaneli Hakkı Bey",
+          "aliases": [
+            "Nusret Komutanı Hakkı Bey",
+            "Hakkı Bey"
+          ],
+          "tier": "dipavi"
         }
       ],
       "hint": "Türk tarafından"
@@ -4178,7 +4188,8 @@
           "aliases": [
             "Selimiye",
             "Edirne Selimiye Camii",
-            "Selimiye Külliyesi"
+            "Selimiye Külliyesi",
+            "Edirne Selimiye"
           ],
           "tier": "plankton"
         },
@@ -4442,7 +4453,9 @@
           "tier": "dipavi",
           "aliases": [
             "Lüleburgaz Sokullu Mehmed Paşa Camii",
-            "Lüleburgaz Sokullu Mehmed Paşa Külliyesi"
+            "Lüleburgaz Sokullu Mehmed Paşa Külliyesi",
+            "Lüleburgaz Sokollu Külliyesi",
+            "Sokullu Külliyesi Lüleburgaz"
           ]
         },
         {
@@ -4530,7 +4543,8 @@
           "name": "Mustafa Paşa Köprüsü",
           "tier": "suru",
           "aliases": [
-            "Svilengrad Köprüsü"
+            "Svilengrad Köprüsü",
+            "Çoban Mustafa Paşa Köprüsü"
           ]
         },
         {
@@ -5388,7 +5402,10 @@
         },
         {
           "name": "Ayasofya Payandaları",
-          "tier": "nadir"
+          "tier": "nadir",
+          "aliases": [
+            "Ayasofya Minareleri"
+          ]
         },
         {
           "name": "Topkapı Sarayı Mutfakları",
@@ -5409,7 +5426,9 @@
           "name": "Defterdar Mahmud Çelebi Camii",
           "tier": "nadir",
           "aliases": [
-            "Defterdar Camii"
+            "Defterdar Camii",
+            "Defterdar Mahmut Efendi Camii",
+            "Defterdar Mahmud Efendi Camii"
           ]
         },
         {
@@ -5484,7 +5503,9 @@
           "name": "Fatih Yavuz Sultan Selim Medresesi",
           "tier": "dipavi",
           "aliases": [
-            "Selimiye Medresesi (İstanbul)"
+            "Selimiye Medresesi (İstanbul)",
+            "Yavuz Selim Medresesi",
+            "Yavuz Selim Camii Medresesi"
           ]
         },
         {
@@ -7451,6 +7472,44 @@
             "Harem-i Hümayun",
             "Harem Dairesi"
           ]
+        },
+        {
+          "name": "Sadberk Hanım Yalısı",
+          "aliases": [
+            "Azaryan Yalısı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ostrorog Yalısı",
+          "aliases": [
+            "Kont Ostrorog Yalısı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fethi Ahmed Paşa Yalısı",
+          "aliases": [
+            "Ahmet Fethi Paşa Yalısı",
+            "Fethi Paşa Yalısı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hekimbaşı Salih Efendi Köşkü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zarif Mustafa Paşa Yalısı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ethem Pertev Yalısı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şerifler Yalısı",
+          "tier": "dipavi"
         }
       ],
       "hint": "Osmanlı döneminden saray, kasır, köşk ya da yalı"
@@ -10558,7 +10617,8 @@
         {
           "name": "Ayasofya",
           "aliases": [
-            "Ayasofya Müzesi"
+            "Ayasofya Müzesi",
+            "Hagia Sophia"
           ],
           "tier": "plankton"
         },
@@ -13997,6 +14057,10 @@
             "Atatürk Müzesi",
             "İstanbul Atatürk Müzesi"
           ]
+        },
+        {
+          "name": "Çanakkale Savaşları Mobil Müzesi",
+          "tier": "dipavi"
         }
       ]
     },
@@ -14016,7 +14080,8 @@
           "name": "Frigler",
           "aliases": [
             "Frigya",
-            "Frig"
+            "Frig",
+            "Gordion"
           ],
           "tier": "plankton"
         },
@@ -14162,7 +14227,8 @@
         {
           "name": "Misyalılar",
           "aliases": [
-            "Misya"
+            "Misya",
+            "Mysia"
           ],
           "tier": "nadir"
         },
@@ -14268,7 +14334,11 @@
         },
         {
           "name": "Hayaşa-Azzi",
-          "tier": "dipavi"
+          "tier": "dipavi",
+          "aliases": [
+            "Hayaşa",
+            "Hayasa"
+          ]
         },
         {
           "name": "Çatalhöyük",
@@ -14439,6 +14509,22 @@
         },
         {
           "name": "Aşıklıhöyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuvana Krallığı",
+          "aliases": [
+            "Tuvana",
+            "Tyana"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Assuva Konfederasyonu",
+          "aliases": [
+            "Assuva",
+            "Assuwa"
+          ],
           "tier": "dipavi"
         }
       ]

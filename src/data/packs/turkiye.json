@@ -2785,6 +2785,10 @@
       "id": "turkiye-selale",
       "text": "Türkiye'de bir şelale söyle",
       "answers": [
+        { "name": "Karapınar Şelalesi", "tier": "dipavi" },
+        { "name": "Aktaş Şelalesi", "tier": "dipavi" },
+        { "name": "Köroğlu Şelalesi", "tier": "dipavi" },
+        { "name": "Suçatı Şelalesi", "tier": "dipavi" },
         {
           "name": "Düden Şelalesi",
           "aliases": [
@@ -3348,6 +3352,9 @@
       "id": "turkiye-magara",
       "text": "Türkiye'de bir mağara söyle",
       "answers": [
+        { "name": "Evren Günay Düdeni", "tier": "dipavi" },
+        { "name": "Peynirlikönü Düdeni", "tier": "dipavi" },
+        { "name": "Çukurpınar Düdeni", "tier": "dipavi" },
         {
           "name": "Karain Mağarası",
           "tier": "plankton"
@@ -3851,8 +3858,19 @@
       "id": "turkiye-kanyon",
       "text": "Türkiye'de bir kanyon söyle",
       "answers": [
+        { "name": "Tokatlı Kanyonu", "aliases": ["Tokatlı"], "tier": "suru" },
+        { "name": "Çatak Kanyonu", "tier": "nadir" },
+        { "name": "Kızılin Kanyonu", "tier": "dipavi" },
+        { "name": "Günpınar Kanyonu", "aliases": ["Günpınar Şelalesi Kanyonu"], "tier": "dipavi" },
+        { "name": "Göksu Kanyonu", "tier": "dipavi" },
+        { "name": "Değirmendere Kanyonu", "tier": "dipavi" },
+        { "name": "Saklıkapı Kanyonu", "tier": "dipavi" },
+        { "name": "Karaleylek Kanyonu", "tier": "dipavi" },
+        { "name": "Harmankaya Kanyonu", "tier": "dipavi" },
+        { "name": "Kısık Kanyonu", "tier": "dipavi" },
         {
           "name": "Saklıkent Kanyonu",
+          "aliases": ["Saklıkent"],
           "tier": "plankton"
         },
         {
@@ -5288,8 +5306,11 @@
       "id": "turkiye-kaplica",
       "text": "Türkiye'de bir kaplıca ya da termal bölge söyle",
       "answers": [
+        { "name": "Ayder Kaplıcaları", "aliases": ["Ayder"], "tier": "nadir" },
+        { "name": "Karaada", "aliases": ["Bodrum Karaada"], "tier": "dipavi" },
         {
           "name": "Pamukkale",
+          "aliases": ["Hierapolis", "Pamukkale Termal"],
           "tier": "plankton"
         },
         {
@@ -5308,6 +5329,7 @@
         },
         {
           "name": "Kızılcahamam",
+          "aliases": ["Kızılcahamam Termal"],
           "tier": "plankton"
         },
         {
@@ -6993,6 +7015,8 @@
       "id": "turkiye-kopru-tunel",
       "text": "Türkiye'de bir köprü ya da tünel söyle",
       "answers": [
+        { "name": "Vespasianus Titus Tüneli", "aliases": ["Titus Tüneli"], "tier": "nadir" },
+        { "name": "Eğribel Tüneli", "tier": "dipavi" },
         {
           "name": "Boğaziçi Köprüsü",
           "aliases": [
@@ -7693,6 +7717,26 @@
       "id": "turkiye-masal",
       "text": "Bir masal ya da halk hikâyesi kahramanı söyle",
       "answers": [
+        { "name": "Sinbad", "aliases": ["Denizci Sinbad", "Sindbad"], "tier": "suru" },
+        { "name": "Şehrazat", "aliases": ["Şehrazad", "Scheherazade"], "tier": "suru" },
+        { "name": "Şehriyar", "tier": "dipavi" },
+        { "name": "Parmak Çocuk", "aliases": ["Tom Thumb"], "tier": "nadir" },
+        { "name": "Parmak Kız", "aliases": ["Thumbelina"], "tier": "dipavi" },
+        { "name": "Rumpelstiltskin", "aliases": ["Rumplestiltskin"], "tier": "dipavi" },
+        { "name": "Baba Yaga", "tier": "dipavi" },
+        { "name": "Küçük Deniz Kızı", "aliases": ["Deniz Kızı", "Ariel"], "tier": "suru" },
+        { "name": "Kurbağa Prens", "tier": "nadir" },
+        { "name": "Bremen Mızıkacıları", "tier": "nadir" },
+        { "name": "Kar Kraliçesi", "tier": "nadir" },
+        { "name": "Fareli Köyün Kavalcısı", "aliases": ["Hamelin'in Kavalcısı"], "tier": "nadir" },
+        { "name": "Güzel ve Çirkin", "tier": "suru" },
+        { "name": "Mavi Sakal", "tier": "dipavi" },
+        { "name": "Bezelye Prensesi", "aliases": ["Prenses ve Bezelye"], "tier": "dipavi" },
+        { "name": "Kurşun Asker", "aliases": ["Kararlı Kurşun Asker"], "tier": "dipavi" },
+        { "name": "Manas", "tier": "nadir" },
+        { "name": "Er Töştük", "tier": "dipavi" },
+        { "name": "Alpamış", "tier": "dipavi" },
+        { "name": "Alp Er Tunga", "aliases": ["Afrasiyab"], "tier": "nadir" },
         {
           "name": "Nasreddin Hoca",
           "tier": "plankton"
@@ -7928,7 +7972,7 @@
           ]
         },
         {
-          "name": "Kirmizi Başlıklı Kız",
+          "name": "Kırmızı Başlıklı Kız",
           "tier": "plankton",
           "aliases": [
             "Kırmızı Başlıklı"

@@ -9323,12 +9323,16 @@
           "name": "Kireç çözücü",
           "tier": "suru",
           "aliases": [
-            "Viakal"
+            "Viakal",
+            "Porçöz"
           ]
         },
         {
           "name": "Elektrik süpürgesi",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Elektrikli süpürge"
+          ]
         },
         {
           "name": "Faraş",
@@ -9700,7 +9704,8 @@
           "name": "Tuvalet temizleyici",
           "tier": "suru",
           "aliases": [
-            "Klozet temizleme jeli"
+            "Klozet temizleme jeli",
+            "Harpic"
           ]
         },
         {
@@ -9791,7 +9796,9 @@
         {
           "name": "Sihirli sünger",
           "aliases": [
-            "Melamin sünger"
+            "Melamin sünger",
+            "Sihirli silgi",
+            "Silgi sünger"
           ],
           "tier": "suru"
         },
@@ -9960,7 +9967,8 @@
         {
           "name": "Kuş tüyü toz alıcı",
           "aliases": [
-            "Tüy toz alıcı"
+            "Tüy toz alıcı",
+            "Toz alıcı"
           ],
           "tier": "nadir"
         },

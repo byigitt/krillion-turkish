@@ -7549,7 +7549,9 @@
           "name": "Haçka Yaylası",
           "tier": "dipavi",
           "aliases": [
-            "Haçka"
+            "Haçka",
+            "Haçkalı Baba",
+            "Haçkalı Baba Yaylası"
           ]
         },
         {
@@ -10043,6 +10045,20 @@
           "aliases": [
             "Şorah"
           ]
+        },
+        {
+          "name": "Sorkun Yaylası",
+          "aliases": [
+            "Sorkun"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yıldıztepe Yaylası",
+          "aliases": [
+            "Yıldıztepe"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
