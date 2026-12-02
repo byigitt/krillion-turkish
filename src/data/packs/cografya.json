@@ -489,7 +489,10 @@
         },
         {
           "name": "Gaziosmanpaşa",
-          "tier": "nadir"
+          "tier": "nadir",
+          "aliases": [
+            "GOP"
+          ]
         },
         {
           "name": "Arnavutköy",
@@ -624,7 +627,10 @@
         },
         {
           "name": "Şereflikoçhisar",
-          "tier": "dipavi"
+          "tier": "dipavi",
+          "aliases": [
+            "Koçhisar"
+          ]
         },
         {
           "name": "Kalecik",
@@ -907,6 +913,444 @@
           ],
           "tier": "hamsilyon",
           "fact": "Nemrut Krater Gölü'nün yanında sıcak su kaynaklarıyla beslenen ikinci, küçük bir göl daha bulunur."
+        },
+        {
+          "name": "Karakaya Baraj Gölü",
+          "aliases": [
+            "Karakaya Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hirfanlı Baraj Gölü",
+          "aliases": [
+            "Hirfanlı Barajı",
+            "Hirfanlı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Ilısu Baraj Gölü",
+          "aliases": [
+            "Ilısu Barajı",
+            "Ilısu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Ömerli Barajı",
+          "aliases": [
+            "Ömerli Baraj Gölü",
+            "Ömerli"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Seyhan Baraj Gölü",
+          "aliases": [
+            "Seyhan Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Balıklıgöl",
+          "aliases": [
+            "Halil-ür Rahman Gölü"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Meke Krater Gölü",
+          "aliases": [
+            "Meke Gölü",
+            "Meke Tuzlası"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sülüklü Göl",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Limni Gölü",
+          "aliases": [
+            "Limni"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kuyucuk Gölü",
+          "aliases": [
+            "Kuyucuk"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Gala Gölü",
+          "aliases": [
+            "Gala"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Arin Gölü",
+          "aliases": [
+            "Arin"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Haçlı Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aygır Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akgöl",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Efteni Gölü",
+          "aliases": [
+            "Efteni"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Poyrazlar Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karamık Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Düden Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuzla Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıkum Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Simenit Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dipsiz Göl",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kartalkaya Baraj Gölü",
+          "aliases": [
+            "Kartalkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alibey Barajı",
+          "aliases": [
+            "Alibey Baraj Gölü"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Elmalı Barajı",
+          "aliases": [
+            "Elmalı Baraj Gölü"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sarıyar Baraj Gölü",
+          "aliases": [
+            "Sarıyar Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kesikköprü Baraj Gölü",
+          "aliases": [
+            "Kesikköprü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Altınkaya Baraj Gölü",
+          "aliases": [
+            "Altınkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hasan Uğurlu Baraj Gölü",
+          "aliases": [
+            "Hasan Uğurlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Birecik Baraj Gölü",
+          "aliases": [
+            "Birecik Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Oymapınar Baraj Gölü",
+          "aliases": [
+            "Oymapınar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gökçekaya Baraj Gölü",
+          "aliases": [
+            "Gökçekaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Menzelet Baraj Gölü",
+          "aliases": [
+            "Menzelet Gölü",
+            "Menzelet Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kemer Baraj Gölü",
+          "aliases": [
+            "Kemer Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Porsuk Baraj Gölü",
+          "aliases": [
+            "Porsuk Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çubuk Barajı",
+          "aliases": [
+            "Çubuk Baraj Gölü"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kurtboğazı Barajı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sazlıdere Barajı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Darlık Barajı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tahtalı Barajı",
+          "aliases": [
+            "Tahtalı Göleti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deriner Baraj Gölü",
+          "aliases": [
+            "Deriner Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yusufeli Baraj Gölü",
+          "aliases": [
+            "Yusufeli Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kılıçkaya Baraj Gölü",
+          "aliases": [
+            "Kılıçkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Almus Baraj Gölü",
+          "aliases": [
+            "Almus Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zinav Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Durugöl",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Narlıgöl",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akdoğan Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Avlan Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yarışlı Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bolluk Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çavuşçu Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tersakan Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızören Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karataş Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yay Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akyayan Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dalyan Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deniz Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Batmış Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çöl Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gaga Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ulugöl",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taşkısığı Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kestel Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keşiş Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yenişehir Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sera Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızılçan Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Timraş Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tödürge Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Palas Tuzla Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kâmil Abduş Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arpaçay Baraj Gölü",
+          "aliases": [
+            "Arpaçay Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dil Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gölhisar Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bafra Balık Gölleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gölbaşı Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çamlıdere Baraj Gölü",
+          "aliases": [
+            "Çamlıdere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayaboğazı Baraj Gölü",
+          "aliases": [
+            "Kayaboğazı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yamula Barajı",
+          "tier": "dipavi",
+          "aliases": [
+            "Yamula Baraj Gölü"
+          ]
         }
       ]
     },
@@ -937,7 +1381,10 @@
         },
         {
           "name": "Asi",
-          "tier": "cokbilmis"
+          "tier": "cokbilmis",
+          "aliases": [
+            "Asi Nehri"
+          ]
         },
         {
           "name": "Yeşilırmak",
@@ -1165,6 +1612,361 @@
           "name": "Göksu",
           "tier": "hamsilyon",
           "fact": "Kutsal Roma İmparatoru Friedrich Barbarossa, 1190'da Üçüncü Haçlı Seferi sırasında Göksu'da boğuldu."
+        },
+        {
+          "name": "Afrin Çayı",
+          "aliases": [
+            "Afrin"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Akarçay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akçay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alakır Çayı",
+          "aliases": [
+            "Alakır"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anamur Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Araç Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Banaz Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Barhal Çayı",
+          "aliases": [
+            "Barhal"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Batman Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Berta Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bolaman Irmağı",
+          "aliases": [
+            "Bolaman Çayı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çarşamba Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çekerek Çayı",
+          "aliases": [
+            "Çekerek Irmağı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Çine Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oltu Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Murgul Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çubuk Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Devrekani Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dim Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Engil Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ermenek Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fırtına Deresi",
+          "aliases": [
+            "Fırtına Çayı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Havran Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hezil Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İyidere",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kâğıthane Deresi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kali Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kirmir Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kocasu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kufi Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madra Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melendiz Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melen Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meles Çayı",
+          "aliases": [
+            "Meles"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Meram Deresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mert Irmağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peri Suyu",
+          "aliases": [
+            "Peri Çayı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Mustafakemalpaşa Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tortum Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Posof Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Riva Deresi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Terme Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuzla Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dalyan Çayı",
+          "aliases": [
+            "Dalyan Kanalı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kocaçay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Değirmendere",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Solaklı Deresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hurman Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göksun Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tunca",
+          "tier": "nadir"
+        },
+        {
+          "name": "Arda",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayamama Deresi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kurbağalıdere",
+          "tier": "nadir"
+        },
+        {
+          "name": "Haramidere",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Garzan Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zilan Deresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nizip Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sacır Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karpuz Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sabun Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Soğanlı Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tömük Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yanarsu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dandalaz Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kars Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ağasar Deresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alibey Deresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çark Suyu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meydan Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tersakan Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demre Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Düden Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bitlis Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pülümür Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göynük Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yağlıdere",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pazarsuyu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Batlama Deresi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Turnasuyu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elekçi Irmağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kocabaş Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarısu",
+          "tier": "dipavi"
         }
       ]
     },
@@ -1218,7 +2020,8 @@
         {
           "name": "Kaçkar Dağları",
           "aliases": [
-            "Kaçkar"
+            "Kaçkar",
+            "Kaçkar Dağı"
           ],
           "tier": "suru"
         },
@@ -1231,6 +2034,9 @@
         },
         {
           "name": "Hasan Dağı",
+          "aliases": [
+            "Hasandağı"
+          ],
           "tier": "suru"
         },
         {
@@ -1335,7 +2141,8 @@
         {
           "name": "Nur Dağları",
           "aliases": [
-            "Amanos"
+            "Amanos",
+            "Gavur Dağları"
           ],
           "tier": "nadir"
         },
@@ -1402,6 +2209,381 @@
           "name": "Kızıldağ",
           "tier": "hamsilyon",
           "fact": "Isparta'daki Kızıldağ, Beyşehir Gölü kıyısında aynı adlı bir milli parka ev sahipliği yapar."
+        },
+        {
+          "name": "Küçükağrı Dağı",
+          "aliases": [
+            "Küçük Ağrı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızılkaya Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demirkazık Dağı",
+          "aliases": [
+            "Demirkazık"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Verçenik Dağı",
+          "aliases": [
+            "Verçenik"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Artos Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Medetsiz Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kösedağ",
+          "aliases": [
+            "Köse Dağı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Aydos Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Marsis Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nurhak Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bey Dağları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çakmak Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ulgar Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kato Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melendiz Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Engizek Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Barla Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tutak Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Davraz Dağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tekeli Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akdoğan Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yıldız Dağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lifos Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yalnızçam Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Düldül Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Susuz Dağlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alacadağ",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahır Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kumalar Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sis Dağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Göllü Dağ",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ekecik Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keş Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bulkaz Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İdris Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koramaz Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İnegöl Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tırıl Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küpeli Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türkmen Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madran Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kel Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nif Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Avup Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dilek Dağı",
+          "aliases": [
+            "Samsun Dağı",
+            "Mykale"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseyingazi Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yamanlar Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mahya Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aydos Tepesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alemdağ",
+          "aliases": [
+            "Alemdağı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Büyük Çamlıca Tepesi",
+          "aliases": [
+            "Çamlıca Tepesi",
+            "Çamlıca"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Uludoruk",
+          "aliases": [
+            "Reşko"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Doğu Karadeniz Dağları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Batı Karadeniz Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuzey Anadolu Dağları",
+          "aliases": [
+            "Karadeniz Dağları"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Aladağ",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ilgaz Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bozdağlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akdağlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Geyik Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bolu Dağı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kartepe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sandras Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beşparmak Dağları",
+          "aliases": [
+            "Latmos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elmadağ",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Emirdağları",
+          "aliases": [
+            "Emir Dağı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şaphane Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eğrigöz Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Simav Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Domaniç Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çamlıbel Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tecer Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hınzır Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Binboğa Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ziyaret Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mazı Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Herekol Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gabar Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Andok Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yaralıgöz Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Samanlı Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dumanlı Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ali Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Işık Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zap Dağları",
+          "tier": "dipavi"
         }
       ]
     },
@@ -1431,7 +2613,8 @@
         {
           "name": "Akdamar Adası",
           "aliases": [
-            "Akdamar"
+            "Akdamar",
+            "Ahtamar"
           ],
           "tier": "cokbilmis"
         },
@@ -1502,7 +2685,10 @@
         },
         {
           "name": "Gemiler Adası",
-          "tier": "nadir"
+          "tier": "nadir",
+          "aliases": [
+            "Gemile"
+          ]
         },
         {
           "name": "Güvercinada",
@@ -1510,6 +2696,9 @@
         },
         {
           "name": "Yassıada",
+          "aliases": [
+            "Demokrasi ve Özgürlükler Adası"
+          ],
           "tier": "nadir"
         },
         {
@@ -1546,6 +2735,1201 @@
           ],
           "tier": "hamsilyon",
           "fact": "Kekova kıyılarında depremle sulara gömülmüş antik bir kentin kalıntıları cam gibi sudan görülebilir."
+        },
+        {
+          "name": "Ayvalık Adaları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Marmara Adaları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hoynat Adası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kefken Adası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Eşek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İncir Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kahırsız Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Galatasaray Adası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Şemsiye Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halilbey Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mutlu Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melekler Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karayer Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Minik Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Böcek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Defne Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yunus Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ortafener Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İncirli Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük Eşek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mavna Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yıldız Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sıçan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taş Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zorlu Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aksaz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sıçancık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavşanlı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçükada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yumurtaada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mola Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akoğlu Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büyük İlyosta Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büyük Karaada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maden Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çıplak Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Raftel Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kamış Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalın Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kılavuz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pınar Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mosko Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kumru Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük İlyosta Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kutu Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balkan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük Maden Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lale Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dolap Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Öker Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sefil Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayabaşı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taşlı Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavuk Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yalnız Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yelken Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yellice Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Poyraz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yuvarlak Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akvaryum Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaada",
+          "tier": "nadir",
+          "aliases": [
+            "Bodrum Kara Ada"
+          ]
+        },
+        {
+          "name": "İkizkayalar Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalemli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sazlıada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tüzüner Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Işık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayainönü Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türkeli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adataş Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fener Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hızır Reis Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koyun Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bala Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pala Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kötürüm Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mamalı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mamalya Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Martı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Soğan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yer Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zeytinli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Asmalı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hali Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akçaada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçükerdek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Garip Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çiçek Adaları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tasilhli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çiğdem Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tava Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çırakan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bozalan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çarufa Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Böğürtlen Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akkuş Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bahadır Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balta Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boş Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sahip Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çiftekale Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çıfıtkalesi Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doğanbey Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doğan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eçek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gerence Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güvendik Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kel Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hekim Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pırnarlı Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sağırada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gönye Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Goni Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karabağ Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karantina Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mardaliç Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Körmen Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bölme Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Metelik Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mustafaçelebi Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nergis Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oğlak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Raks Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Süngükaya Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alev Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Platya Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zafer Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boğaz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pide Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayrak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abanoz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çil Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dil Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Panayır Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Altınada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sandal Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saplı Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Su Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Plaka Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dalyan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dipburnu Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İkizce Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karahayıt Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuyulu Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deliktaş Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hisarönü Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaincir Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yassıca Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yıldız Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Paşa Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pırasa Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çatalada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çobanada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuyruk Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıot Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tüllüce Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Katrancık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dişlice Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kameriye Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıliman Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızlan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göcek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacıhalil Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alagün Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balaban Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anani Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bedir Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büyükkiremit Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çatal Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çavuş Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eski Fener Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çelebi Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çiftlik Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çiftlik Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Değirmen Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Delikada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gelibolu Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hasanhüseyin Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kâhya Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaca Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karga Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kargataşı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keçi Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızılağaç Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kiseli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçükkiremit Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçüktavşan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mersincik Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Palamutbükü Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peksimet Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pitta Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Salih Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Som Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ata Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Söğüt Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şövalye Adası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Meğri Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fetkiye Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Suluca Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taşlıca Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavşanbükü Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Toprak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tüysüzce Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırmızı Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yılancık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zeytin Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ziraat Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arap Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Badem Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boncuklu Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Domuz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Görecek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güllük İkiz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İçada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kargıcıkbükü Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çardak Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük Tüllüce Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nar Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orhaniye Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şehir Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tersane Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yılanlıada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yassıca Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Devecitaşı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük Pighi Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Besmi Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boğazcık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çılpacık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gürmenli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Körmenli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güvercinliada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Suluada",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kovan Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büyük Makri Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kovanlı Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük Makri Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Öksüz Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ufakada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıbelen Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sidek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akıntı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Topak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aşırlı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kakava Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Geyikova Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kişneli Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sezgin Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tek Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Siğtaş Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ateş Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Başak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çam Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gönül Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kolaytaşı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şıldanlar Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuzla Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aydıncık Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Babadıl Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boğsak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dana Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ovacık Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güvercin Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saplı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yelkenli Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nergizi Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Üçada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adır Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çarpanak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuş Adası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Akburun Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aygır Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacıâkif Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İğdeli Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızkulesi Adası",
+          "aliases": [
+            "Kız Kulesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Külbent Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Can Ada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mada Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızıl Ada",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kerpe Adası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kerpe"
+          ]
+        },
+        {
+          "name": "Orak Adası",
+          "tier": "dipavi",
+          "aliases": [
+            "Orak"
+          ]
+        },
+        {
+          "name": "Kardak",
+          "tier": "nadir",
+          "aliases": [
+            "Kardak Kayalıkları"
+          ]
+        },
+        {
+          "name": "Kargı Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kavak Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kocaada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hasır Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cennet Adası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Amazon Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Garip Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bahariye Adaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Foça Adaları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fenerbahçe Adası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızkalesi",
+          "tier": "suru"
         }
       ]
     },
@@ -1608,6 +3992,9 @@
         },
         {
           "name": "Zeugma",
+          "aliases": [
+            "Belkıs"
+          ],
           "tier": "suru"
         },
         {
@@ -1683,7 +4070,8 @@
         {
           "name": "Sardes",
           "aliases": [
-            "Sardis"
+            "Sardis",
+            "Sart"
           ],
           "tier": "nadir"
         },
@@ -1837,6 +4225,548 @@
           "name": "Kaunos",
           "tier": "hamsilyon",
           "fact": "Kaunos'un ünlü kaya mezarları, Dalyan Çayı'na bakan kayalıklara tapınak cephesi gibi oyulmuştur."
+        },
+        {
+          "name": "Arslantepe",
+          "aliases": [
+            "Arslantepe Höyüğü"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kültepe",
+          "aliases": [
+            "Kaniş"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hasankeyf",
+          "tier": "nadir"
+        },
+        {
+          "name": "Harran",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karahantepe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lagina",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Myndos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bargylia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pedasa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mylasa",
+          "aliases": [
+            "Milas"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Herakleia",
+          "aliases": [
+            "Latmos Herakleiası"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kyme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Phokaia",
+          "aliases": [
+            "Foça"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Smyrna",
+          "aliases": [
+            "Smyrna Agorası"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kolophon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Notion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Klaros",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lebedos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Metropolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Larisa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aigai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gryneion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Myrina",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pitane",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adramytteion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antandros",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kyzikos",
+          "tier": "nadir"
+        },
+        {
+          "name": "Apollonia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nikaia",
+          "aliases": [
+            "İznik Antik Kenti"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Nikomedia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Khalkedon",
+          "aliases": [
+            "Kalkedon"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Byzantion",
+          "aliases": [
+            "Bizans"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Prusa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amastris",
+          "aliases": [
+            "Amasra"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sinope",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amisos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Trapezus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pompeiopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hadrianopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aizanoi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kotiaion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Midas Şehri",
+          "aliases": [
+            "Midas Kenti"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Amorion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pisidia Antiocheia",
+          "aliases": [
+            "Antiocheia",
+            "Yalvaç Antik Kenti"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kremna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ariassos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lyrbe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seleukeia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kelenderis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Korykos",
+          "aliases": [
+            "Kızkalesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Soli",
+          "aliases": [
+            "Soli Pompeiopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarsus Antik Kenti",
+          "aliases": [
+            "Tarsus"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Diokaisareia",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kastabala",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Issos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Epiphaneia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antiokheia",
+          "aliases": [
+            "Antakya"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Seleukeia Pieria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doliche",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Perrhe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arsameia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Samosata",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Edessa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amida",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuşpa",
+          "aliases": [
+            "Van Kalesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Ayanis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çavuştepe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Altıntepe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kerkenes",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuşaklı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yazılıkaya Tapınağı",
+          "aliases": [
+            "Yazılıkaya"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alişar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Acemhöyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Komana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sebastopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Andriake",
+          "tier": "nadir"
+        },
+        {
+          "name": "Limyra",
+          "tier": "nadir"
+        },
+        {
+          "name": "Rhodiapolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Olympos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadyanda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Telmessos",
+          "aliases": [
+            "Fethiye Antik Kenti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaya Köyü",
+          "aliases": [
+            "Karmylassos",
+            "Kayaköy"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sidyma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kekova",
+          "tier": "nadir"
+        },
+        {
+          "name": "Teimiussa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aperlai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antiphellos",
+          "aliases": [
+            "Kaş Antik Kenti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Phellos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kyaneai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Trysa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oinoanda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balbura",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bubon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lystra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Derbe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ikonion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tyana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nazianzos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaymaklı Yeraltı Şehri",
+          "aliases": [
+            "Kaymaklı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Derinkuyu Yeraltı Şehri",
+          "aliases": [
+            "Derinkuyu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Zelve",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Soğanlı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mokissos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Blaundos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tripolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kolossai",
+          "aliases": [
+            "Kolossai Antik Kenti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Attouda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tabae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Herakleia Salbake",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alabanda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gerga",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amyzon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Magnesia ad Sipylum",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Thyateira",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apollonis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hierokaisareia",
+          "tier": "dipavi"
         }
       ]
     },
@@ -1980,6 +4910,10 @@
           "name": "Brezilya",
           "tier": "hamsilyon",
           "fact": "Brezilya, beş Dünya Kupası ile turnuvanın en çok şampiyon olan ülkesidir."
+        },
+        {
+          "name": "Japonya",
+          "tier": "suru"
         }
       ]
     },
@@ -1994,6 +4928,9 @@
         },
         {
           "name": "Londra",
+          "aliases": [
+            "London"
+          ],
           "tier": "plankton"
         },
         {
@@ -2010,6 +4947,9 @@
         },
         {
           "name": "Washington",
+          "aliases": [
+            "Washington DC"
+          ],
           "tier": "plankton"
         },
         {
@@ -2041,6 +4981,9 @@
         },
         {
           "name": "Pekin",
+          "aliases": [
+            "Beijing"
+          ],
           "tier": "suru"
         },
         {
@@ -2053,6 +4996,9 @@
         },
         {
           "name": "Brüksel",
+          "aliases": [
+            "Brussels"
+          ],
           "tier": "suru"
         },
         {
@@ -2073,6 +5019,9 @@
         },
         {
           "name": "Lizbon",
+          "aliases": [
+            "Lisbon"
+          ],
           "tier": "suru"
         },
         {
@@ -2081,6 +5030,10 @@
         },
         {
           "name": "Lefkoşa",
+          "aliases": [
+            "Nicosia",
+            "Lefkosia"
+          ],
           "tier": "suru"
         },
         {
@@ -2092,10 +5045,16 @@
         },
         {
           "name": "Varşova",
+          "aliases": [
+            "Warsaw"
+          ],
           "tier": "suru"
         },
         {
           "name": "Budapeşte",
+          "aliases": [
+            "Budapest"
+          ],
           "tier": "suru"
         },
         {
@@ -2116,10 +5075,16 @@
         },
         {
           "name": "Stokholm",
+          "aliases": [
+            "Stockholm"
+          ],
           "tier": "nadir"
         },
         {
           "name": "Kopenhag",
+          "aliases": [
+            "Kopenhagen"
+          ],
           "tier": "nadir"
         },
         {
@@ -2136,6 +5101,9 @@
         },
         {
           "name": "Belgrad",
+          "aliases": [
+            "Beograd"
+          ],
           "tier": "nadir"
         },
         {
@@ -2148,14 +5116,23 @@
         },
         {
           "name": "Üsküp",
+          "aliases": [
+            "Skopje"
+          ],
           "tier": "nadir"
         },
         {
           "name": "Tiflis",
+          "aliases": [
+            "Tbilisi"
+          ],
           "tier": "nadir"
         },
         {
           "name": "Erivan",
+          "aliases": [
+            "Yerevan"
+          ],
           "tier": "nadir"
         },
         {
@@ -2164,19 +5141,22 @@
         },
         {
           "name": "Astana",
+          "aliases": [
+            "Nur-Sultan"
+          ],
           "tier": "nadir"
         },
         {
           "name": "Bişkek",
-          "tier": "nadir"
+          "tier": "dipavi"
         },
         {
           "name": "Aşkabat",
-          "tier": "nadir"
+          "tier": "dipavi"
         },
         {
           "name": "Duşanbe",
-          "tier": "nadir"
+          "tier": "dipavi"
         },
         {
           "name": "Kabil",
@@ -2192,6 +5172,9 @@
         },
         {
           "name": "Seul",
+          "aliases": [
+            "Seoul"
+          ],
           "tier": "nadir"
         },
         {
@@ -2208,10 +5191,16 @@
         },
         {
           "name": "Cakarta",
+          "aliases": [
+            "Jakarta"
+          ],
           "tier": "nadir"
         },
         {
           "name": "Riyad",
+          "aliases": [
+            "Riyadh"
+          ],
           "tier": "nadir"
         },
         {
@@ -2240,7 +5229,9 @@
         {
           "name": "Mexico City",
           "aliases": [
-            "Meksiko"
+            "Meksiko",
+            "Meksiko City",
+            "Ciudad de México"
           ],
           "tier": "nadir"
         },
@@ -2270,6 +5261,9 @@
         },
         {
           "name": "Cezayir",
+          "aliases": [
+            "Algiers"
+          ],
           "tier": "nadir"
         },
         {
@@ -2278,6 +5272,9 @@
         },
         {
           "name": "Kişinev",
+          "aliases": [
+            "Chișinău"
+          ],
           "tier": "nadir"
         },
         {
@@ -2318,10 +5315,16 @@
         },
         {
           "name": "Reykjavik",
+          "aliases": [
+            "Reykjavík"
+          ],
           "tier": "nadir"
         },
         {
           "name": "Bogota",
+          "aliases": [
+            "Bogotá"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2339,7 +5342,8 @@
         {
           "name": "Asunción",
           "aliases": [
-            "Asuncion"
+            "Asuncion",
+            "Asunsiyon"
           ],
           "tier": "dipavi"
         },
@@ -2353,6 +5357,9 @@
         },
         {
           "name": "Addis Ababa",
+          "aliases": [
+            "Addis Abeba"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2361,6 +5368,9 @@
         },
         {
           "name": "Akra",
+          "aliases": [
+            "Accra"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2397,26 +5407,44 @@
         },
         {
           "name": "Katmandu",
+          "aliases": [
+            "Kathmandu"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Thimphu",
+          "aliases": [
+            "Timpu"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Dakka",
+          "aliases": [
+            "Dhaka"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Kolombo",
+          "aliases": [
+            "Colombo"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Naypyidaw",
+          "aliases": [
+            "Naypyitaw"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Vientiane",
+          "aliases": [
+            "Viyentiyan"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2433,14 +5461,23 @@
         },
         {
           "name": "Maskat",
+          "aliases": [
+            "Muscat"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Sana",
+          "aliases": [
+            "Sanaa"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Abu Dabi",
+          "aliases": [
+            "Abu Dhabi"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2453,6 +5490,9 @@
         },
         {
           "name": "Nuakşot",
+          "aliases": [
+            "Nouakchott"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2465,10 +5505,16 @@
         },
         {
           "name": "Ndjamena",
+          "aliases": [
+            "N'Djamena"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Hartum",
+          "aliases": [
+            "Khartoum"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2481,6 +5527,9 @@
         },
         {
           "name": "Mogadişu",
+          "aliases": [
+            "Mogadishu"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2504,6 +5553,9 @@
         },
         {
           "name": "Kinşasa",
+          "aliases": [
+            "Kinshasa"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2528,6 +5580,9 @@
         },
         {
           "name": "Priştine",
+          "aliases": [
+            "Priştina"
+          ],
           "tier": "dipavi"
         },
         {
@@ -2546,6 +5601,313 @@
           "name": "Kuala Lumpur",
           "tier": "hamsilyon",
           "fact": "Kuala Lumpur'un adı Malayca 'çamurlu kavşak' demektir; kent iki nehrin birleştiği yerde kuruldu."
+        },
+        {
+          "name": "Ankara",
+          "tier": "plankton"
+        },
+        {
+          "name": "Singapur",
+          "aliases": [
+            "Singapore"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Pyongyang",
+          "aliases": [
+            "Piyongyang",
+            "Phenyan"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Pretoria",
+          "tier": "suru"
+        },
+        {
+          "name": "Monako",
+          "aliases": [
+            "Monaco"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Vatikan",
+          "aliases": [
+            "Vatikan Şehri"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kingston",
+          "tier": "nadir"
+        },
+        {
+          "name": "Panama City",
+          "aliases": [
+            "Panama"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "San José",
+          "tier": "nadir"
+        },
+        {
+          "name": "Santo Domingo",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tegucigalpa",
+          "tier": "nadir"
+        },
+        {
+          "name": "Managua",
+          "tier": "nadir"
+        },
+        {
+          "name": "San Salvador",
+          "tier": "nadir"
+        },
+        {
+          "name": "Guatemala City",
+          "aliases": [
+            "Guatemala"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Juba",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cape Town",
+          "aliases": [
+            "Kap Town",
+            "Kapstadt"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Mbabane",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dodoma",
+          "tier": "nadir"
+        },
+        {
+          "name": "Konakri",
+          "aliases": [
+            "Conakry"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Monrovia",
+          "tier": "nadir"
+        },
+        {
+          "name": "Freetown",
+          "tier": "nadir"
+        },
+        {
+          "name": "Belmopan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nassau",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Port-au-Prince",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Port of Spain",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bridgetown",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Castries",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kingstown",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Roseau",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Basseterre",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saint John's",
+          "aliases": [
+            "St. Johns"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saint George's",
+          "aliases": [
+            "St. Georges"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Georgetown",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Paramaribo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Praia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bissau",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Banjul",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lome",
+          "aliases": [
+            "Lomé"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Porto-Novo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vagadugu",
+          "aliases": [
+            "Ouagadougou"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yamusukro",
+          "aliases": [
+            "Yamoussoukro"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bangui",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malabo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "São Tomé",
+          "aliases": [
+            "Sao Tome"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gitega",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lilongwe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maseru",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lobamba",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bloemfontein",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Port Louis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Moroni",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Victoria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sri Jayawardenepura Kotte",
+          "aliases": [
+            "Kotte"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Suva",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nuku'alofa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Port Vila",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Honiara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarava",
+          "aliases": [
+            "Tarawa",
+            "Güney Tarava"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Majuro",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Palikir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yaren",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ngerulmud",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Funafuti",
+          "tier": "dipavi"
         }
       ]
     },
@@ -2573,7 +5935,7 @@
           "aliases": [
             "Pokut"
           ],
-          "tier": "suru"
+          "tier": "plankton"
         },
         {
           "name": "Sis Dağı Yaylası",
@@ -2587,7 +5949,7 @@
           "aliases": [
             "Kümbet"
           ],
-          "tier": "suru"
+          "tier": "plankton"
         },
         {
           "name": "Bektaş Yaylası",
@@ -2729,13 +6091,3965 @@
           ],
           "tier": "hamsilyon",
           "fact": "Fındıkpınarı Yaylası, Mersin'in sıcağından kaçanların asırlardır göç ettiği Toros yaylalarındandır."
+        },
+        {
+          "name": "Kayabaşı Yaylası",
+          "aliases": [
+            "Kayabaşı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Karagöl Yaylası",
+          "aliases": [
+            "Karagöl"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hazindak Yaylası",
+          "aliases": [
+            "Hazindak"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amlakit Yaylası",
+          "aliases": [
+            "Amlakit"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Samistal Yaylası",
+          "aliases": [
+            "Samistal"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çat Yaylası",
+          "aliases": [
+            "Çat"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Çağrankaya Yaylası",
+          "aliases": [
+            "Çağrankaya"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bilbilan Yaylası",
+          "aliases": [
+            "Bilbilan"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keyfalan Yaylası",
+          "aliases": [
+            "Keyfalan"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kulakkaya Yaylası",
+          "aliases": [
+            "Kulakkaya"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erikbeli Yaylası",
+          "aliases": [
+            "Erikbeli"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şolma Yaylası",
+          "aliases": [
+            "Şolma"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çakırgöl Yaylası",
+          "aliases": [
+            "Çakırgöl"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gömbe Yaylası",
+          "aliases": [
+            "Gömbe"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gölcük Yaylası",
+          "aliases": [
+            "Gölcük"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kozak Yaylası",
+          "aliases": [
+            "Kozak"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bozdağ Yaylası",
+          "aliases": [
+            "Bozdağ",
+            "Ödemiş Bozdağ"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Namrun Yaylası",
+          "aliases": [
+            "Namrun"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Tekir Yaylası",
+          "aliases": [
+            "Tekir"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akçatekir Yaylası",
+          "aliases": [
+            "Akçatekir"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Horzum Yaylası",
+          "aliases": [
+            "Horzum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıalan Yaylası",
+          "aliases": [
+            "Sarıalan"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Berçelan Yaylası",
+          "aliases": [
+            "Berçelan"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Avusor Yaylası",
+          "aliases": [
+            "Avusor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ceymakçur Yaylası",
+          "aliases": [
+            "Ceymakçur"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uzungöl",
+          "tier": "suru"
+        },
+        {
+          "name": "Abant",
+          "tier": "suru"
+        },
+        {
+          "name": "Yedigöller",
+          "tier": "nadir"
+        },
+        {
+          "name": "Spil",
+          "tier": "nadir"
+        },
+        {
+          "name": "Uludağ",
+          "tier": "suru"
+        },
+        {
+          "name": "Sırakayalar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karester Yaylası",
+          "tier": "nadir",
+          "aliases": [
+            "Karester"
+          ]
+        },
+        {
+          "name": "Yaylalar köyü",
+          "tier": "nadir",
+          "aliases": [
+            "Yaylalar"
+          ]
+        },
+        {
+          "name": "Pişkankara Yaylası",
+          "tier": "nadir",
+          "aliases": [
+            "Pişkankara"
+          ]
+        },
+        {
+          "name": "Tirovit Yaylası",
+          "tier": "nadir",
+          "aliases": [
+            "Tirovit"
+          ]
+        },
+        {
+          "name": "Cimil Yaylası",
+          "tier": "nadir",
+          "aliases": [
+            "Cimil"
+          ]
+        },
+        {
+          "name": "Ayeser Yaylası",
+          "tier": "nadir",
+          "aliases": [
+            "Ayeser"
+          ]
+        },
+        {
+          "name": "Abandümera Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Abandümera"
+          ]
+        },
+        {
+          "name": "Abaz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Abaz"
+          ]
+        },
+        {
+          "name": "Abdullah Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Abdullah"
+          ]
+        },
+        {
+          "name": "Abegadüzü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Abegadüzü"
+          ]
+        },
+        {
+          "name": "Ablayaras Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ablayaras"
+          ]
+        },
+        {
+          "name": "Acrut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Acrut"
+          ]
+        },
+        {
+          "name": "Adisa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Adisa"
+          ]
+        },
+        {
+          "name": "Aistofor Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Aistofor"
+          ]
+        },
+        {
+          "name": "Akarca Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Akarca"
+          ]
+        },
+        {
+          "name": "Akbelen Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Akbelen"
+          ]
+        },
+        {
+          "name": "Akboran Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Akboran"
+          ]
+        },
+        {
+          "name": "Akkaya Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Akkaya"
+          ]
+        },
+        {
+          "name": "Akkese Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Akkese"
+          ]
+        },
+        {
+          "name": "Akkıranı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Akkıranı"
+          ]
+        },
+        {
+          "name": "Aksu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Aksu"
+          ]
+        },
+        {
+          "name": "Aksüt Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Aksüt"
+          ]
+        },
+        {
+          "name": "Alaca Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Alaca"
+          ]
+        },
+        {
+          "name": "Alagavur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Alagavur"
+          ]
+        },
+        {
+          "name": "Alaysa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Alaysa"
+          ]
+        },
+        {
+          "name": "Alazlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Alazlı"
+          ]
+        },
+        {
+          "name": "Alistira Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Alistira"
+          ]
+        },
+        {
+          "name": "Ambarlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ambarlı"
+          ]
+        },
+        {
+          "name": "Anbarlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Anbarlı"
+          ]
+        },
+        {
+          "name": "Arabın Yurt Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arabın Yurt"
+          ]
+        },
+        {
+          "name": "Ardıçlık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ardıçlık"
+          ]
+        },
+        {
+          "name": "Arkeleç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arkeleç"
+          ]
+        },
+        {
+          "name": "Armutlu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Armutlu"
+          ]
+        },
+        {
+          "name": "Arnastal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arnastal"
+          ]
+        },
+        {
+          "name": "Arpalı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arpalı"
+          ]
+        },
+        {
+          "name": "Arpaçay Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arpaçay"
+          ]
+        },
+        {
+          "name": "Arpaçayır Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arpaçayır"
+          ]
+        },
+        {
+          "name": "Arpaözü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arpaözü"
+          ]
+        },
+        {
+          "name": "Arsiyan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arsiyan"
+          ]
+        },
+        {
+          "name": "Arçevit Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arçevit"
+          ]
+        },
+        {
+          "name": "Arçikan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Arçikan"
+          ]
+        },
+        {
+          "name": "Avazan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Avazan"
+          ]
+        },
+        {
+          "name": "Avusa Yurdu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Avusa Yurdu"
+          ]
+        },
+        {
+          "name": "Ayralaksa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ayralaksa"
+          ]
+        },
+        {
+          "name": "Ayralaçka Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ayralaçka"
+          ]
+        },
+        {
+          "name": "Ayven Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ayven"
+          ]
+        },
+        {
+          "name": "Ağalık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ağalık"
+          ]
+        },
+        {
+          "name": "Ağaçbaşı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ağaçbaşı"
+          ]
+        },
+        {
+          "name": "Ağdonar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ağdonar"
+          ]
+        },
+        {
+          "name": "Aşağı Mavyeras Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Aşağı Mavyeras"
+          ]
+        },
+        {
+          "name": "Aşağısalar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Aşağısalar"
+          ]
+        },
+        {
+          "name": "Aşkenç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Aşkenç"
+          ]
+        },
+        {
+          "name": "Babun Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Babun"
+          ]
+        },
+        {
+          "name": "Balahor Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Balahor"
+          ]
+        },
+        {
+          "name": "Balcı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Balcı"
+          ]
+        },
+        {
+          "name": "Ballıdere Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ballıdere"
+          ]
+        },
+        {
+          "name": "Balıklı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Balıklı"
+          ]
+        },
+        {
+          "name": "Barma Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Barma"
+          ]
+        },
+        {
+          "name": "Batmantaş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Batmantaş"
+          ]
+        },
+        {
+          "name": "Bayraklı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bayraklı"
+          ]
+        },
+        {
+          "name": "Bayırmah Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bayırmah"
+          ]
+        },
+        {
+          "name": "Bağbaşı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bağbaşı"
+          ]
+        },
+        {
+          "name": "Başoba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Başoba"
+          ]
+        },
+        {
+          "name": "Bekçiler Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bekçiler"
+          ]
+        },
+        {
+          "name": "Bela Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bela"
+          ]
+        },
+        {
+          "name": "Beyazsu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Beyazsu"
+          ]
+        },
+        {
+          "name": "Beypınarı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Beypınarı"
+          ]
+        },
+        {
+          "name": "Beşevler Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Beşevler"
+          ]
+        },
+        {
+          "name": "Beşkardeş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Beşkardeş"
+          ]
+        },
+        {
+          "name": "Bilidere Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bilidere"
+          ]
+        },
+        {
+          "name": "Boyun Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Boyun"
+          ]
+        },
+        {
+          "name": "Bozönü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bozönü"
+          ]
+        },
+        {
+          "name": "Boğalı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Boğalı"
+          ]
+        },
+        {
+          "name": "Budanmişkiye Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Budanmişkiye"
+          ]
+        },
+        {
+          "name": "Bunrak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Bunrak"
+          ]
+        },
+        {
+          "name": "Büyük Ova Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Büyük Ova"
+          ]
+        },
+        {
+          "name": "Büyük Yayla Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Büyük Yayla"
+          ]
+        },
+        {
+          "name": "Büyükdüz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Büyükdüz"
+          ]
+        },
+        {
+          "name": "Büyükoba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Büyükoba"
+          ]
+        },
+        {
+          "name": "Büyükselen Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Büyükselen"
+          ]
+        },
+        {
+          "name": "Camiboğazı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Camiboğazı"
+          ]
+        },
+        {
+          "name": "Cera Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Cera"
+          ]
+        },
+        {
+          "name": "Cerrah Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Cerrah"
+          ]
+        },
+        {
+          "name": "Cifin Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Cifin"
+          ]
+        },
+        {
+          "name": "Dalahet Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dalahet"
+          ]
+        },
+        {
+          "name": "Danalet Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Danalet"
+          ]
+        },
+        {
+          "name": "Daçişveri Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Daçişveri"
+          ]
+        },
+        {
+          "name": "Dedetaşı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dedetaşı"
+          ]
+        },
+        {
+          "name": "Dekapa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dekapa"
+          ]
+        },
+        {
+          "name": "Demirtaş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Demirtaş"
+          ]
+        },
+        {
+          "name": "Demlisu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Demlisu"
+          ]
+        },
+        {
+          "name": "Deremezra Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Deremezra"
+          ]
+        },
+        {
+          "name": "Derindere Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Derindere"
+          ]
+        },
+        {
+          "name": "Derinoba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Derinoba"
+          ]
+        },
+        {
+          "name": "Dernek Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dernek"
+          ]
+        },
+        {
+          "name": "Devarın Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Devarın"
+          ]
+        },
+        {
+          "name": "Deveçimen Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Deveçimen"
+          ]
+        },
+        {
+          "name": "Didingola Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Didingola"
+          ]
+        },
+        {
+          "name": "Dikme Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dikme"
+          ]
+        },
+        {
+          "name": "Dipyatağı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dipyatağı"
+          ]
+        },
+        {
+          "name": "Doloktoni Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Doloktoni"
+          ]
+        },
+        {
+          "name": "Doniket Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Doniket"
+          ]
+        },
+        {
+          "name": "Dubeiki Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dubeiki"
+          ]
+        },
+        {
+          "name": "Dudkamagesti Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dudkamagesti"
+          ]
+        },
+        {
+          "name": "Dulağa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dulağa"
+          ]
+        },
+        {
+          "name": "Dübe Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Dübe"
+          ]
+        },
+        {
+          "name": "Düden Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Düden"
+          ]
+        },
+        {
+          "name": "Düzköy Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Düzköy"
+          ]
+        },
+        {
+          "name": "Düzyayla Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Düzyayla"
+          ]
+        },
+        {
+          "name": "Düzyollar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Düzyollar"
+          ]
+        },
+        {
+          "name": "Elenos Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Elenos"
+          ]
+        },
+        {
+          "name": "Elmadağ Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Elmadağ"
+          ]
+        },
+        {
+          "name": "Erenler Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Erenler"
+          ]
+        },
+        {
+          "name": "Erikli Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Erikli"
+          ]
+        },
+        {
+          "name": "Eskale Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Eskale"
+          ]
+        },
+        {
+          "name": "Eski Arpalı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Eski Arpalı"
+          ]
+        },
+        {
+          "name": "Evoşka Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Evoşka"
+          ]
+        },
+        {
+          "name": "Ezoğza Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ezoğza"
+          ]
+        },
+        {
+          "name": "Eğnaçor Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Eğnaçor"
+          ]
+        },
+        {
+          "name": "Eğridere Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Eğridere"
+          ]
+        },
+        {
+          "name": "Eğrisu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Eğrisu"
+          ]
+        },
+        {
+          "name": "Fengo Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Fengo"
+          ]
+        },
+        {
+          "name": "Fistal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Fistal"
+          ]
+        },
+        {
+          "name": "Furniyas Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Furniyas"
+          ]
+        },
+        {
+          "name": "Fındıcak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Fındıcak"
+          ]
+        },
+        {
+          "name": "Fındık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Fındık"
+          ]
+        },
+        {
+          "name": "Fındıklı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Fındıklı"
+          ]
+        },
+        {
+          "name": "Fındığın Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Fındığın"
+          ]
+        },
+        {
+          "name": "Fırınoba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Fırınoba"
+          ]
+        },
+        {
+          "name": "Gagale Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gagale"
+          ]
+        },
+        {
+          "name": "Galis Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Galis"
+          ]
+        },
+        {
+          "name": "Garzavan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Garzavan"
+          ]
+        },
+        {
+          "name": "Garç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Garç"
+          ]
+        },
+        {
+          "name": "Gebe Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gebe"
+          ]
+        },
+        {
+          "name": "Gencebay Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gencebay"
+          ]
+        },
+        {
+          "name": "Gencehol Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gencehol"
+          ]
+        },
+        {
+          "name": "Gerikli Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gerikli"
+          ]
+        },
+        {
+          "name": "Giresunda Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Giresunda"
+          ]
+        },
+        {
+          "name": "Gitmir Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gitmir"
+          ]
+        },
+        {
+          "name": "Gobarbaşı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gobarbaşı"
+          ]
+        },
+        {
+          "name": "Gocuk Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gocuk"
+          ]
+        },
+        {
+          "name": "Goflagoz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Goflagoz"
+          ]
+        },
+        {
+          "name": "Golazena Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Golazena"
+          ]
+        },
+        {
+          "name": "Goleren Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Goleren"
+          ]
+        },
+        {
+          "name": "Gomozor Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gomozor"
+          ]
+        },
+        {
+          "name": "Guguda Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Guguda"
+          ]
+        },
+        {
+          "name": "Gurduhan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gurduhan"
+          ]
+        },
+        {
+          "name": "Göl Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Göl"
+          ]
+        },
+        {
+          "name": "Gölaskur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gölaskur"
+          ]
+        },
+        {
+          "name": "Gölceğiz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gölceğiz"
+          ]
+        },
+        {
+          "name": "Göleteği Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Göleteği"
+          ]
+        },
+        {
+          "name": "Görnek Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Görnek"
+          ]
+        },
+        {
+          "name": "Güloğlu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Güloğlu"
+          ]
+        },
+        {
+          "name": "Gündihan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gündihan"
+          ]
+        },
+        {
+          "name": "Gürcüdüzü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gürcüdüzü"
+          ]
+        },
+        {
+          "name": "Gürgendağ Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Gürgendağ"
+          ]
+        },
+        {
+          "name": "Güzelyayla Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Güzelyayla"
+          ]
+        },
+        {
+          "name": "Hacıpos Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hacıpos"
+          ]
+        },
+        {
+          "name": "Halbur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Halbur"
+          ]
+        },
+        {
+          "name": "Haliya Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haliya"
+          ]
+        },
+        {
+          "name": "Halkomas Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Halkomas"
+          ]
+        },
+        {
+          "name": "Hamza Ağa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hamza Ağa"
+          ]
+        },
+        {
+          "name": "Hancuka Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hancuka"
+          ]
+        },
+        {
+          "name": "Handüzü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Handüzü"
+          ]
+        },
+        {
+          "name": "Haniçik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haniçik"
+          ]
+        },
+        {
+          "name": "Hanırmak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hanırmak"
+          ]
+        },
+        {
+          "name": "Hapivanak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hapivanak"
+          ]
+        },
+        {
+          "name": "Haranı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haranı"
+          ]
+        },
+        {
+          "name": "Hargivor Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hargivor"
+          ]
+        },
+        {
+          "name": "Harman Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Harman"
+          ]
+        },
+        {
+          "name": "Harmantepe Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Harmantepe"
+          ]
+        },
+        {
+          "name": "Hasan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hasan"
+          ]
+        },
+        {
+          "name": "Hasangözü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hasangözü"
+          ]
+        },
+        {
+          "name": "Haviyana Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haviyana"
+          ]
+        },
+        {
+          "name": "Havres Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Havres"
+          ]
+        },
+        {
+          "name": "Haya Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haya"
+          ]
+        },
+        {
+          "name": "Haçevik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haçevik"
+          ]
+        },
+        {
+          "name": "Haçinik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haçinik"
+          ]
+        },
+        {
+          "name": "Haçivanak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haçivanak"
+          ]
+        },
+        {
+          "name": "Haçka Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Haçka"
+          ]
+        },
+        {
+          "name": "Heba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Heba"
+          ]
+        },
+        {
+          "name": "Hemligürgen Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hemligürgen"
+          ]
+        },
+        {
+          "name": "Hendek Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hendek"
+          ]
+        },
+        {
+          "name": "Heremis Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Heremis"
+          ]
+        },
+        {
+          "name": "Hoca Mezarı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hoca Mezarı"
+          ]
+        },
+        {
+          "name": "Hohmela Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hohmela"
+          ]
+        },
+        {
+          "name": "Hohor Düzü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hohor Düzü"
+          ]
+        },
+        {
+          "name": "Holo Mavyeras Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Holo Mavyeras"
+          ]
+        },
+        {
+          "name": "Homeze Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Homeze"
+          ]
+        },
+        {
+          "name": "Hondiri Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hondiri"
+          ]
+        },
+        {
+          "name": "Honefter Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Honefter"
+          ]
+        },
+        {
+          "name": "Horhat Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Horhat"
+          ]
+        },
+        {
+          "name": "Horomoda Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Horomoda"
+          ]
+        },
+        {
+          "name": "Horçan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Horçan"
+          ]
+        },
+        {
+          "name": "Horşan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Horşan"
+          ]
+        },
+        {
+          "name": "Hırsafa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hırsafa"
+          ]
+        },
+        {
+          "name": "Hırçık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Hırçık"
+          ]
+        },
+        {
+          "name": "Ilıca Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ilıca"
+          ]
+        },
+        {
+          "name": "Irmak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Irmak"
+          ]
+        },
+        {
+          "name": "Kadrok Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kadrok"
+          ]
+        },
+        {
+          "name": "Kadıkale Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kadıkale"
+          ]
+        },
+        {
+          "name": "Kadınlar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kadınlar"
+          ]
+        },
+        {
+          "name": "Kadıra Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kadıra"
+          ]
+        },
+        {
+          "name": "Kafkuma Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kafkuma"
+          ]
+        },
+        {
+          "name": "Kahvedüzü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kahvedüzü"
+          ]
+        },
+        {
+          "name": "Kal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kal"
+          ]
+        },
+        {
+          "name": "Kaldırım Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kaldırım"
+          ]
+        },
+        {
+          "name": "Kale Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kale"
+          ]
+        },
+        {
+          "name": "Kalecik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kalecik"
+          ]
+        },
+        {
+          "name": "Kamanındibi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kamanındibi"
+          ]
+        },
+        {
+          "name": "Kandemir Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kandemir"
+          ]
+        },
+        {
+          "name": "Kangal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kangal"
+          ]
+        },
+        {
+          "name": "Kangel Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kangel"
+          ]
+        },
+        {
+          "name": "Kankana Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kankana"
+          ]
+        },
+        {
+          "name": "Kanlıpınar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kanlıpınar"
+          ]
+        },
+        {
+          "name": "Karaağaç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karaağaç"
+          ]
+        },
+        {
+          "name": "Karabalcık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karabalcık"
+          ]
+        },
+        {
+          "name": "Karadağ Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karadağ"
+          ]
+        },
+        {
+          "name": "Karadoğa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karadoğa"
+          ]
+        },
+        {
+          "name": "Karakapan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karakapan"
+          ]
+        },
+        {
+          "name": "Karakısrak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karakısrak"
+          ]
+        },
+        {
+          "name": "Karamapan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karamapan"
+          ]
+        },
+        {
+          "name": "Karap Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karap"
+          ]
+        },
+        {
+          "name": "Kardüz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kardüz"
+          ]
+        },
+        {
+          "name": "Karmik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karmik"
+          ]
+        },
+        {
+          "name": "Karos Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karos"
+          ]
+        },
+        {
+          "name": "Karunç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Karunç"
+          ]
+        },
+        {
+          "name": "Kavalik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kavalik"
+          ]
+        },
+        {
+          "name": "Kayadibi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kayadibi"
+          ]
+        },
+        {
+          "name": "Kaynarca Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kaynarca"
+          ]
+        },
+        {
+          "name": "Kazançukur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kazançukur"
+          ]
+        },
+        {
+          "name": "Kaçkar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kaçkar"
+          ]
+        },
+        {
+          "name": "Kerenkaş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kerenkaş"
+          ]
+        },
+        {
+          "name": "Keut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Keut"
+          ]
+        },
+        {
+          "name": "Kevut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kevut"
+          ]
+        },
+        {
+          "name": "Keçe Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Keçe"
+          ]
+        },
+        {
+          "name": "Kiraklıkbaşı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kiraklıkbaşı"
+          ]
+        },
+        {
+          "name": "Kiraz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kiraz"
+          ]
+        },
+        {
+          "name": "Klaskur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Klaskur"
+          ]
+        },
+        {
+          "name": "Kocabey Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kocabey"
+          ]
+        },
+        {
+          "name": "Kocakarı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kocakarı"
+          ]
+        },
+        {
+          "name": "Kocüvazeni Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kocüvazeni"
+          ]
+        },
+        {
+          "name": "Kofrakol Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kofrakol"
+          ]
+        },
+        {
+          "name": "Komati Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Komati"
+          ]
+        },
+        {
+          "name": "Korellik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Korellik"
+          ]
+        },
+        {
+          "name": "Korhan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Korhan"
+          ]
+        },
+        {
+          "name": "Kortukonak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kortukonak"
+          ]
+        },
+        {
+          "name": "Kotençur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kotençur"
+          ]
+        },
+        {
+          "name": "Kotoflar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kotoflar"
+          ]
+        },
+        {
+          "name": "Kovanlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kovanlı"
+          ]
+        },
+        {
+          "name": "Kovuktaş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kovuktaş"
+          ]
+        },
+        {
+          "name": "Koçdüzü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Koçdüzü"
+          ]
+        },
+        {
+          "name": "Koçinbola Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Koçinbola"
+          ]
+        },
+        {
+          "name": "Koşacık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Koşacık"
+          ]
+        },
+        {
+          "name": "Koşmer Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Koşmer"
+          ]
+        },
+        {
+          "name": "Kulindağı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kulindağı"
+          ]
+        },
+        {
+          "name": "Kurgeç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kurgeç"
+          ]
+        },
+        {
+          "name": "Kuricol Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kuricol"
+          ]
+        },
+        {
+          "name": "Kursal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kursal"
+          ]
+        },
+        {
+          "name": "Kurtlusu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kurtlusu"
+          ]
+        },
+        {
+          "name": "Kurugöl Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kurugöl"
+          ]
+        },
+        {
+          "name": "Kuruyatak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kuruyatak"
+          ]
+        },
+        {
+          "name": "Kuti Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kuti"
+          ]
+        },
+        {
+          "name": "Kuyruk Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kuyruk"
+          ]
+        },
+        {
+          "name": "Kuzmuku Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kuzmuku"
+          ]
+        },
+        {
+          "name": "Kuşyalar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kuşyalar"
+          ]
+        },
+        {
+          "name": "Kvaburç̌uli Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kvaburç̌uli"
+          ]
+        },
+        {
+          "name": "Kvahit Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kvahit"
+          ]
+        },
+        {
+          "name": "Köşk Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Köşk"
+          ]
+        },
+        {
+          "name": "Kürdün Yurdu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kürdün Yurdu"
+          ]
+        },
+        {
+          "name": "Kürt Mezarı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kürt Mezarı"
+          ]
+        },
+        {
+          "name": "Kürtlerin Yurdu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kürtlerin Yurdu"
+          ]
+        },
+        {
+          "name": "Küskürme Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Küskürme"
+          ]
+        },
+        {
+          "name": "Küçük Yayla Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Küçük Yayla"
+          ]
+        },
+        {
+          "name": "Küçükyurt Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Küçükyurt"
+          ]
+        },
+        {
+          "name": "Kıranay Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kıranay"
+          ]
+        },
+        {
+          "name": "Kıranoba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kıranoba"
+          ]
+        },
+        {
+          "name": "Kızılbel Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kızılbel"
+          ]
+        },
+        {
+          "name": "Kızılkaya Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Kızılkaya"
+          ]
+        },
+        {
+          "name": "Labazan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Labazan"
+          ]
+        },
+        {
+          "name": "Lakubar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lakubar"
+          ]
+        },
+        {
+          "name": "Laleci Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Laleci"
+          ]
+        },
+        {
+          "name": "Layna Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Layna"
+          ]
+        },
+        {
+          "name": "Lazlakar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lazlakar"
+          ]
+        },
+        {
+          "name": "Lekoban Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lekoban"
+          ]
+        },
+        {
+          "name": "Lemşone Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lemşone"
+          ]
+        },
+        {
+          "name": "Lenda Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lenda"
+          ]
+        },
+        {
+          "name": "Limbosona Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Limbosona"
+          ]
+        },
+        {
+          "name": "Limonsuyu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Limonsuyu"
+          ]
+        },
+        {
+          "name": "Lisehor Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lisehor"
+          ]
+        },
+        {
+          "name": "Livaloba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Livaloba"
+          ]
+        },
+        {
+          "name": "Lişer Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lişer"
+          ]
+        },
+        {
+          "name": "Lişit Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lişit"
+          ]
+        },
+        {
+          "name": "Lordeçur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lordeçur"
+          ]
+        },
+        {
+          "name": "Lori Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Lori"
+          ]
+        },
+        {
+          "name": "Maden Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Maden"
+          ]
+        },
+        {
+          "name": "Maglagamboz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Maglagamboz"
+          ]
+        },
+        {
+          "name": "Mahca Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mahca"
+          ]
+        },
+        {
+          "name": "Mahura Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mahura"
+          ]
+        },
+        {
+          "name": "Makrel Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Makrel"
+          ]
+        },
+        {
+          "name": "Malipınarı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Malipınarı"
+          ]
+        },
+        {
+          "name": "Mandagözü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mandagözü"
+          ]
+        },
+        {
+          "name": "Mantalar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mantalar"
+          ]
+        },
+        {
+          "name": "Marbudam Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Marbudam"
+          ]
+        },
+        {
+          "name": "Marzalak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Marzalak"
+          ]
+        },
+        {
+          "name": "Mağara Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mağara"
+          ]
+        },
+        {
+          "name": "Mec Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mec"
+          ]
+        },
+        {
+          "name": "Mecra Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mecra"
+          ]
+        },
+        {
+          "name": "Menderus Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Menderus"
+          ]
+        },
+        {
+          "name": "Mendoğan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mendoğan"
+          ]
+        },
+        {
+          "name": "Menteşe Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Menteşe"
+          ]
+        },
+        {
+          "name": "Mereta Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mereta"
+          ]
+        },
+        {
+          "name": "Merzel Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Merzel"
+          ]
+        },
+        {
+          "name": "Mesebet Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mesebet"
+          ]
+        },
+        {
+          "name": "Mesoroş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mesoroş"
+          ]
+        },
+        {
+          "name": "Metu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Metu"
+          ]
+        },
+        {
+          "name": "Meydancık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Meydancık"
+          ]
+        },
+        {
+          "name": "Meşeli Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Meşeli"
+          ]
+        },
+        {
+          "name": "Mile Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mile"
+          ]
+        },
+        {
+          "name": "Mincanos Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mincanos"
+          ]
+        },
+        {
+          "name": "Moryan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Moryan"
+          ]
+        },
+        {
+          "name": "Movri Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Movri"
+          ]
+        },
+        {
+          "name": "Mulona Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mulona"
+          ]
+        },
+        {
+          "name": "Multat Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Multat"
+          ]
+        },
+        {
+          "name": "Mühürcü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Mühürcü"
+          ]
+        },
+        {
+          "name": "Nafkar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nafkar"
+          ]
+        },
+        {
+          "name": "Nagiş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nagiş"
+          ]
+        },
+        {
+          "name": "Namazgah Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Namazgah"
+          ]
+        },
+        {
+          "name": "Nebiyurt Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nebiyurt"
+          ]
+        },
+        {
+          "name": "Neknari Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Neknari"
+          ]
+        },
+        {
+          "name": "Nepsiloz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nepsiloz"
+          ]
+        },
+        {
+          "name": "Niyort Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Niyort"
+          ]
+        },
+        {
+          "name": "Nobacule Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nobacule"
+          ]
+        },
+        {
+          "name": "Nokavare Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nokavare"
+          ]
+        },
+        {
+          "name": "Nolaşkar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nolaşkar"
+          ]
+        },
+        {
+          "name": "Nopapeni Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Nopapeni"
+          ]
+        },
+        {
+          "name": "Okurdağı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Okurdağı"
+          ]
+        },
+        {
+          "name": "Olgunlar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Olgunlar"
+          ]
+        },
+        {
+          "name": "Olukman Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Olukman"
+          ]
+        },
+        {
+          "name": "Omela Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Omela"
+          ]
+        },
+        {
+          "name": "Orta Kıran Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Orta Kıran"
+          ]
+        },
+        {
+          "name": "Ortayayla Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ortayayla"
+          ]
+        },
+        {
+          "name": "Osmancık Başpınar Karaca Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Osmancık Başpınar Karaca"
+          ]
+        },
+        {
+          "name": "Otdamları Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Otdamları"
+          ]
+        },
+        {
+          "name": "Palakçur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Palakçur"
+          ]
+        },
+        {
+          "name": "Paparza Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Paparza"
+          ]
+        },
+        {
+          "name": "Papazyurdu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Papazyurdu"
+          ]
+        },
+        {
+          "name": "Papuzeni Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Papuzeni"
+          ]
+        },
+        {
+          "name": "Parti Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Parti"
+          ]
+        },
+        {
+          "name": "Patikara Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Patikara"
+          ]
+        },
+        {
+          "name": "Pazarcık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pazarcık"
+          ]
+        },
+        {
+          "name": "Paşalık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Paşalık"
+          ]
+        },
+        {
+          "name": "Paşaçayırı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Paşaçayırı"
+          ]
+        },
+        {
+          "name": "Pelat Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pelat"
+          ]
+        },
+        {
+          "name": "Pendazlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pendazlı"
+          ]
+        },
+        {
+          "name": "Pervanoğlu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pervanoğlu"
+          ]
+        },
+        {
+          "name": "Peryatak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Peryatak"
+          ]
+        },
+        {
+          "name": "Petran Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Petran"
+          ]
+        },
+        {
+          "name": "Pilencut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pilencut"
+          ]
+        },
+        {
+          "name": "Pimpilona Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pimpilona"
+          ]
+        },
+        {
+          "name": "Pinalar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pinalar"
+          ]
+        },
+        {
+          "name": "Pişnar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pişnar"
+          ]
+        },
+        {
+          "name": "Polut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Polut"
+          ]
+        },
+        {
+          "name": "Poseler Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Poseler"
+          ]
+        },
+        {
+          "name": "Pınarbaşı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Pınarbaşı"
+          ]
+        },
+        {
+          "name": "Raşi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Raşi"
+          ]
+        },
+        {
+          "name": "Risafa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Risafa"
+          ]
+        },
+        {
+          "name": "Ruba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ruba"
+          ]
+        },
+        {
+          "name": "Rüş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Rüş"
+          ]
+        },
+        {
+          "name": "Sakandoz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sakandoz"
+          ]
+        },
+        {
+          "name": "Sakura Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sakura"
+          ]
+        },
+        {
+          "name": "Salamadi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Salamadi"
+          ]
+        },
+        {
+          "name": "Salarut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Salarut"
+          ]
+        },
+        {
+          "name": "Salayurt Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Salayurt"
+          ]
+        },
+        {
+          "name": "Salikvan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Salikvan"
+          ]
+        },
+        {
+          "name": "Salmanlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Salmanlı"
+          ]
+        },
+        {
+          "name": "Sarpinovit Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sarpinovit"
+          ]
+        },
+        {
+          "name": "Sarıdolakza Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sarıdolakza"
+          ]
+        },
+        {
+          "name": "Sarıkaya Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sarıkaya"
+          ]
+        },
+        {
+          "name": "Sarımangana Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sarımangana"
+          ]
+        },
+        {
+          "name": "Sarıtaş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sarıtaş"
+          ]
+        },
+        {
+          "name": "Sataple Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sataple"
+          ]
+        },
+        {
+          "name": "Satelef Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Satelef"
+          ]
+        },
+        {
+          "name": "Savanlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Savanlı"
+          ]
+        },
+        {
+          "name": "Saveriksa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Saveriksa"
+          ]
+        },
+        {
+          "name": "Sazalan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sazalan"
+          ]
+        },
+        {
+          "name": "Sazlık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sazlık"
+          ]
+        },
+        {
+          "name": "Sefail Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sefail"
+          ]
+        },
+        {
+          "name": "Sel Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sel"
+          ]
+        },
+        {
+          "name": "Selboğazı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Selboğazı"
+          ]
+        },
+        {
+          "name": "Selkıran Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Selkıran"
+          ]
+        },
+        {
+          "name": "Seloba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Seloba"
+          ]
+        },
+        {
+          "name": "Semer Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Semer"
+          ]
+        },
+        {
+          "name": "Serda Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Serda"
+          ]
+        },
+        {
+          "name": "Simene Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Simene"
+          ]
+        },
+        {
+          "name": "Sinanlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sinanlı"
+          ]
+        },
+        {
+          "name": "Sinba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sinba"
+          ]
+        },
+        {
+          "name": "Siprekçesi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Siprekçesi"
+          ]
+        },
+        {
+          "name": "Siprona Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Siprona"
+          ]
+        },
+        {
+          "name": "Sisirna Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sisirna"
+          ]
+        },
+        {
+          "name": "Sivrikaya Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sivrikaya"
+          ]
+        },
+        {
+          "name": "Siçoğ Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Siçoğ"
+          ]
+        },
+        {
+          "name": "Sokovit Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sokovit"
+          ]
+        },
+        {
+          "name": "Soğuksu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Soğuksu"
+          ]
+        },
+        {
+          "name": "Staronar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Staronar"
+          ]
+        },
+        {
+          "name": "Suda Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Suda"
+          ]
+        },
+        {
+          "name": "Sulak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sulak"
+          ]
+        },
+        {
+          "name": "Sulakyurt Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sulakyurt"
+          ]
+        },
+        {
+          "name": "Suleminta Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Suleminta"
+          ]
+        },
+        {
+          "name": "Sulora Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sulora"
+          ]
+        },
+        {
+          "name": "Sultan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sultan"
+          ]
+        },
+        {
+          "name": "Söbüce Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Söbüce"
+          ]
+        },
+        {
+          "name": "Sümeğiyatağı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sümeğiyatağı"
+          ]
+        },
+        {
+          "name": "Sıcakoba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sıcakoba"
+          ]
+        },
+        {
+          "name": "Sıhındar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sıhındar"
+          ]
+        },
+        {
+          "name": "Sırganlık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sırganlık"
+          ]
+        },
+        {
+          "name": "Sırhanlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sırhanlı"
+          ]
+        },
+        {
+          "name": "Sırmanoy Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sırmanoy"
+          ]
+        },
+        {
+          "name": "Sıçanyurdu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Sıçanyurdu"
+          ]
+        },
+        {
+          "name": "Tabrika Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tabrika"
+          ]
+        },
+        {
+          "name": "Tafteni Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tafteni"
+          ]
+        },
+        {
+          "name": "Tahpur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tahpur"
+          ]
+        },
+        {
+          "name": "Takacı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Takacı"
+          ]
+        },
+        {
+          "name": "Tapanoz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tapanoz"
+          ]
+        },
+        {
+          "name": "Taşbakan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Taşbakan"
+          ]
+        },
+        {
+          "name": "Taşköprü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Taşköprü"
+          ]
+        },
+        {
+          "name": "Taşlı Oba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Taşlı Oba"
+          ]
+        },
+        {
+          "name": "Taşlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Taşlı"
+          ]
+        },
+        {
+          "name": "Taşören Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Taşören"
+          ]
+        },
+        {
+          "name": "Tekgut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tekgut"
+          ]
+        },
+        {
+          "name": "Teldemiç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Teldemiç"
+          ]
+        },
+        {
+          "name": "Terekli Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Terekli"
+          ]
+        },
+        {
+          "name": "Tobamzga Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tobamzga"
+          ]
+        },
+        {
+          "name": "Topçam Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Topçam"
+          ]
+        },
+        {
+          "name": "Trovit Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Trovit"
+          ]
+        },
+        {
+          "name": "Tufa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tufa"
+          ]
+        },
+        {
+          "name": "Tufakaya Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tufakaya"
+          ]
+        },
+        {
+          "name": "Tuzla Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tuzla"
+          ]
+        },
+        {
+          "name": "Tuzlak Kıranı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Tuzlak Kıranı"
+          ]
+        },
+        {
+          "name": "Uspurlu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Uspurlu"
+          ]
+        },
+        {
+          "name": "Uzunçayır Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Uzunçayır"
+          ]
+        },
+        {
+          "name": "Vanski Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Vanski"
+          ]
+        },
+        {
+          "name": "Varda Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Varda"
+          ]
+        },
+        {
+          "name": "Vartan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Vartan"
+          ]
+        },
+        {
+          "name": "Varyemez Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Varyemez"
+          ]
+        },
+        {
+          "name": "Vaslagon Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Vaslagon"
+          ]
+        },
+        {
+          "name": "Vaşa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Vaşa"
+          ]
+        },
+        {
+          "name": "Veliler Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Veliler"
+          ]
+        },
+        {
+          "name": "Verçenik Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Verçenik"
+          ]
+        },
+        {
+          "name": "Vezirkonağı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Vezirkonağı"
+          ]
+        },
+        {
+          "name": "Virim Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Virim"
+          ]
+        },
+        {
+          "name": "Vizara Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Vizara"
+          ]
+        },
+        {
+          "name": "Yangın Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yangın"
+          ]
+        },
+        {
+          "name": "Yayan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yayan"
+          ]
+        },
+        {
+          "name": "Yedi Harman Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yedi Harman"
+          ]
+        },
+        {
+          "name": "Yelef Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yelef"
+          ]
+        },
+        {
+          "name": "Yeni Yayla Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yeni Yayla"
+          ]
+        },
+        {
+          "name": "Yente Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yente"
+          ]
+        },
+        {
+          "name": "Yirce Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yirce"
+          ]
+        },
+        {
+          "name": "Yolbaşı Haraka Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yolbaşı Haraka"
+          ]
+        },
+        {
+          "name": "Yosmadüzü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yosmadüzü"
+          ]
+        },
+        {
+          "name": "Yukarı Hocamezarı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yukarı Hocamezarı"
+          ]
+        },
+        {
+          "name": "Yukarı Mavreyas Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yukarı Mavreyas"
+          ]
+        },
+        {
+          "name": "Yurt Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yurt"
+          ]
+        },
+        {
+          "name": "Yılantaş Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yılantaş"
+          ]
+        },
+        {
+          "name": "Yıldırımevci Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Yıldırımevci"
+          ]
+        },
+        {
+          "name": "Zal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zal"
+          ]
+        },
+        {
+          "name": "Zargistal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zargistal"
+          ]
+        },
+        {
+          "name": "Zavilon Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zavilon"
+          ]
+        },
+        {
+          "name": "Zemberek Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zemberek"
+          ]
+        },
+        {
+          "name": "Zera Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zera"
+          ]
+        },
+        {
+          "name": "Zerbenoz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zerbenoz"
+          ]
+        },
+        {
+          "name": "Zeyreti Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zeyreti"
+          ]
+        },
+        {
+          "name": "Zirvanes Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zirvanes"
+          ]
+        },
+        {
+          "name": "Zivan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zivan"
+          ]
+        },
+        {
+          "name": "Ziyirmat Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ziyirmat"
+          ]
+        },
+        {
+          "name": "Zizeni Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zizeni"
+          ]
+        },
+        {
+          "name": "Zorkal Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zorkal"
+          ]
+        },
+        {
+          "name": "Zorkun Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zorkun"
+          ]
+        },
+        {
+          "name": "Zugi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Zugi"
+          ]
+        },
+        {
+          "name": "Çabuklu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çabuklu"
+          ]
+        },
+        {
+          "name": "Çahmut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çahmut"
+          ]
+        },
+        {
+          "name": "Çahut Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çahut"
+          ]
+        },
+        {
+          "name": "Çahçor Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çahçor"
+          ]
+        },
+        {
+          "name": "Çakıroğlu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çakıroğlu"
+          ]
+        },
+        {
+          "name": "Çamiçi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çamiçi"
+          ]
+        },
+        {
+          "name": "Çamlık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çamlık"
+          ]
+        },
+        {
+          "name": "Çamyatak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çamyatak"
+          ]
+        },
+        {
+          "name": "Çatak Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çatak"
+          ]
+        },
+        {
+          "name": "Çatalkıranı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çatalkıranı"
+          ]
+        },
+        {
+          "name": "Çatmalık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çatmalık"
+          ]
+        },
+        {
+          "name": "Çayırçık Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çayırçık"
+          ]
+        },
+        {
+          "name": "Çaçaki Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çaçaki"
+          ]
+        },
+        {
+          "name": "Çaçağona Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çaçağona"
+          ]
+        },
+        {
+          "name": "Çağmanlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çağmanlı"
+          ]
+        },
+        {
+          "name": "Çağıl Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çağıl"
+          ]
+        },
+        {
+          "name": "Çağıllı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çağıllı"
+          ]
+        },
+        {
+          "name": "Çebi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çebi"
+          ]
+        },
+        {
+          "name": "Çermeç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çermeç"
+          ]
+        },
+        {
+          "name": "Çetekalevi Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çetekalevi"
+          ]
+        },
+        {
+          "name": "Çeşmeler Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çeşmeler"
+          ]
+        },
+        {
+          "name": "Çifteköprü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çifteköprü"
+          ]
+        },
+        {
+          "name": "Çikomantra Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çikomantra"
+          ]
+        },
+        {
+          "name": "Çikunet Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çikunet"
+          ]
+        },
+        {
+          "name": "Çilinç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çilinç"
+          ]
+        },
+        {
+          "name": "Çirmaniman Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çirmaniman"
+          ]
+        },
+        {
+          "name": "Çiçekli Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çiçekli"
+          ]
+        },
+        {
+          "name": "Çofk Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çofk"
+          ]
+        },
+        {
+          "name": "Çorni Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çorni"
+          ]
+        },
+        {
+          "name": "Çukur Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çukur"
+          ]
+        },
+        {
+          "name": "Çulfazbaşı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çulfazbaşı"
+          ]
+        },
+        {
+          "name": "Çunis Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çunis"
+          ]
+        },
+        {
+          "name": "Çuruspil Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çuruspil"
+          ]
+        },
+        {
+          "name": "Çökenimeşe Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Çökenimeşe"
+          ]
+        },
+        {
+          "name": "Öküzlü Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Öküzlü"
+          ]
+        },
+        {
+          "name": "Üçpınar Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Üçpınar"
+          ]
+        },
+        {
+          "name": "Ğali Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Ğali"
+          ]
+        },
+        {
+          "name": "İftergaz Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İftergaz"
+          ]
+        },
+        {
+          "name": "İrişki Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İrişki"
+          ]
+        },
+        {
+          "name": "İsaoğlu Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İsaoğlu"
+          ]
+        },
+        {
+          "name": "İskopel Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İskopel"
+          ]
+        },
+        {
+          "name": "İskorden Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İskorden"
+          ]
+        },
+        {
+          "name": "İsmail Ağa Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İsmail Ağa"
+          ]
+        },
+        {
+          "name": "İspandan Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İspandan"
+          ]
+        },
+        {
+          "name": "İspandomaç Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İspandomaç"
+          ]
+        },
+        {
+          "name": "İsporit Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İsporit"
+          ]
+        },
+        {
+          "name": "İstavroma Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İstavroma"
+          ]
+        },
+        {
+          "name": "İstelye Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İstelye"
+          ]
+        },
+        {
+          "name": "İstenol Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "İstenol"
+          ]
+        },
+        {
+          "name": "Şahinli ve Erenköy Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Şahinli ve Erenköy"
+          ]
+        },
+        {
+          "name": "Şarlı Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Şarlı"
+          ]
+        },
+        {
+          "name": "Şemkehot Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Şemkehot"
+          ]
+        },
+        {
+          "name": "Şeramet Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Şeramet"
+          ]
+        },
+        {
+          "name": "Şimere Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Şimere"
+          ]
+        },
+        {
+          "name": "Şirinoba Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Şirinoba"
+          ]
+        },
+        {
+          "name": "Şorah Yaylası",
+          "tier": "dipavi",
+          "aliases": [
+            "Şorah"
+          ]
         }
       ]
     },
     {
       "id": "cografya-milli-park",
       "text": "Türkiye'de bir milli park söyle",
-      "hint": "Milli park statüsündeki alanlar",
+      "hint": "Milli park statüsünde olan ya da olmuş alanlar",
       "answers": [
         {
           "name": "Göreme Tarihi Milli Parkı",
@@ -2831,8 +10145,10 @@
           "tier": "suru"
         },
         {
-          "name": "Olimpos-Beydağları Milli Parkı",
+          "name": "Beydağları Sahil Milli Parkı",
           "aliases": [
+            "Olimpos-Beydağları Milli Parkı",
+            "Beydağları Sahil",
             "Olimpos Beydağları"
           ],
           "tier": "nadir"
@@ -2916,9 +10232,11 @@
           "tier": "nadir"
         },
         {
-          "name": "Termessos Milli Parkı",
+          "name": "Güllük Dağı-Termessos Milli Parkı",
           "aliases": [
-            "Güllük Dağı"
+            "Termessos Milli Parkı",
+            "Güllük Dağı",
+            "Termessos"
           ],
           "tier": "nadir"
         },
@@ -3038,6 +10356,90 @@
           ],
           "tier": "hamsilyon",
           "fact": "Başkomutan Tarihi Milli Parkı, 30 Ağustos 1922 Başkomutanlık Meydan Muharebesi'nin yaşandığı alanı korur."
+        },
+        {
+          "name": "Troya Tarihi Milli Parkı",
+          "aliases": [
+            "Troya Milli Parkı",
+            "Truva Milli Parkı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Fethiye-Kaş Deniz Milli Parkı",
+          "aliases": [
+            "Fethiye Kaş"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "İğneada Longoz Ormanları Milli Parkı",
+          "aliases": [
+            "İğneada Longozu",
+            "İğneada"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Gelibolu Yarımadası Tarihi Milli Parkı",
+          "aliases": [
+            "Gelibolu Milli Parkı",
+            "Gelibolu Yarımadası"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sultansazlığı Milli Parkı",
+          "aliases": [
+            "Sultan Sazlığı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuzey Ege Deniz Milli Parkı",
+          "aliases": [
+            "Kuzey Ege"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Van Gölü Deveboynu Yarımadası Milli Parkı",
+          "aliases": [
+            "Deveboynu Yarımadası"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akdağ Milli Parkı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Divriği Milli Parkı",
+          "aliases": [
+            "Divriği"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Geben Vadisi Milli Parkı",
+          "aliases": [
+            "Geben Vadisi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıçalı Dağı Milli Parkı",
+          "aliases": [
+            "Sarıçalı Dağı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tek Tek Dağları Milli Parkı",
+          "aliases": [
+            "Tek Tek Dağları"
+          ],
+          "tier": "dipavi"
         }
       ]
     }
