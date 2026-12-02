@@ -236,6 +236,19 @@ describe("düzeltme sınırları (canlı misses ve çapraz yanlış pozitif tara
     expect(pantry.match("Bulgurlu madımak")).toBeNull();
     expect(pantry.match("Türkiye Sınai Kalkınma Bankası")).toBeNull();
   });
+
+  it("sınıf kelimesi eklenmiş adı bulur: Sakarya Nehri → Sakarya", () => {
+    const rivers = new AnswerIndex([
+      { name: "Sakarya", tier: "plankton" },
+      { name: "Fırat", tier: "plankton" },
+      { name: "Seyhan", aliases: ["Seyhan Nehri"], tier: "suru" },
+      { name: "Ceyhan", aliases: ["Ceyhan Nehri"], tier: "suru" },
+      { name: "Gediz", aliases: ["Gediz Nehri"], tier: "suru" },
+    ]);
+    expect(rivers.match("Sakarya Nehri")?.answer.name).toBe("Sakarya");
+    expect(rivers.match("Fırat nehri")?.answer.name).toBe("Fırat");
+    expect(rivers.match("Dicle Nehri")).toBeNull();
+  });
 });
 
 describe("pickFreshDay (sonsuz program)", () => {

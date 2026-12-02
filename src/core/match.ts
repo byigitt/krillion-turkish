@@ -91,25 +91,20 @@ export class AnswerIndex {
    * Kelime düzeyinde eşleşme. Girdide en az bir ayırt edici (sınıf kelimesi olmayan) kelime gerekir.
    * - girdinin tüm kelimeleri tek bir cevabın kelimeleri arasında ("aksu" → Sezen Aksu, "Göreme Milli Parkı" → Göreme Tarihi Milli Parkı;
    *   "köz biber" → Köz patlıcan OLMAZ, çünkü "biber" o cevapta yok)
+   * - olmazsa sondaki tamlama ekli sınıf kelimesi atılarak aynısı ("Sakarya Nehri" → Sakarya, "Uludağ Dağı" → Uludağ;
+   *   eksiz "köz biber" → Köz patlıcan OLMAZ)
    * - yoksa tek bir cevabın tüm kelimeleri girdide geçiyor ("Malatya kayısısı" → Kayısı)
    */
   private matchWords(input: string): Answer | null {
-    const words = foldWords(input).map(looseKey);
+    const raw = foldWords(input);
+    const words = raw.map(looseKey);
     if (!words.some((w) => w.length >= 3 && !this.generic.has(w))) return null;
 
-    // Girdi birden çok cevaba uyuyorsa ("barış" → Barış Manço / Barış Akarsu, "hababam" → serinin filmleri):
-    // en az fazladan kelimesi olan, o da eşitse en yaygın (en düşük puanlı) cevap önerilir; oyuncu onay adımında düzeltebilir.
-    const best = new Map<Answer, number>();
-    for (const { answer, words: set } of this.labels) {
-      if (!words.every((w) => set.has(w))) continue;
-      best.set(answer, Math.min(best.get(answer) ?? Infinity, set.size));
-    }
-    if (best.size) {
-      const ranked = [...best].sort((a, b) => a[1] - b[1] || TIER_BY_ID[a[0].tier].points - TIER_BY_ID[b[0].tier].points);
-      const [first, second] = ranked;
-      const tied = second && second[1] === first![1] && TIER_BY_ID[second[0].tier].points === TIER_BY_ID[first![0].tier].points;
-      return tied ? null : first![0];
-    }
+    const last = raw.at(-1)!;
+    const suffixed = looseKey(last) !== last || /[iu]$/.test(last); // "nehri", "dağı" (kısa olduğu için looseKey soymaz)
+    const classSuffix = words.length >= 2 && this.generic.has(words.at(-1)!) && suffixed;
+    const subset = this.matchSubset(words) ?? (classSuffix ? this.matchSubset(words.slice(0, -1)) : undefined);
+    if (subset !== undefined) return subset;
 
     // Ters yön: tek kelimelik bir cevap, iki kelimelik girdinin son (baş) kelimesi:
     // "Malatya kayısısı" → Kayısı, "Horoz fasulyesi" → Fasulye. "Bulgurlu madımak" → Bulgur ya da
@@ -123,6 +118,24 @@ export class AnswerIndex {
       found = answer;
     }
     return found;
+  }
+
+  /**
+   * Girdinin tüm kelimelerini içeren cevaplar. Birden çok cevaba uyuyorsa ("barış" → Barış Manço / Barış Akarsu):
+   * en az fazladan kelimesi olan, o da eşitse en yaygın (en düşük puanlı) cevap; oyuncu onay adımında düzeltebilir.
+   * Hiç aday yoksa undefined, eşitlikte null (reddet).
+   */
+  private matchSubset(words: readonly string[]): Answer | null | undefined {
+    const best = new Map<Answer, number>();
+    for (const { answer, words: set } of this.labels) {
+      if (!words.every((w) => set.has(w))) continue;
+      best.set(answer, Math.min(best.get(answer) ?? Infinity, set.size));
+    }
+    if (!best.size) return undefined;
+    const ranked = [...best].sort((a, b) => a[1] - b[1] || TIER_BY_ID[a[0].tier].points - TIER_BY_ID[b[0].tier].points);
+    const [first, second] = ranked;
+    const tied = second && second[1] === first![1] && TIER_BY_ID[second[0].tier].points === TIER_BY_ID[first![0].tier].points;
+    return tied ? null : first![0];
   }
 
   match(input: string): Match | null {
