@@ -13031,6 +13031,9 @@
         },
         {
           "name": "Mitsubishi",
+          "aliases": [
+            "Trium"
+          ],
           "tier": "dipavi"
         },
         {
@@ -22123,7 +22126,8 @@
         {
           "name": "Beden eğitimi",
           "aliases": [
-            "Beden"
+            "Beden",
+            "Beden eğitimi ve oyun"
           ],
           "tier": "plankton"
         },
@@ -22224,7 +22228,8 @@
           "name": "Bilişim teknolojileri",
           "aliases": [
             "Bilgisayar",
-            "Bilişim"
+            "Bilişim",
+            "Bilişim teknolojileri ve yazılım"
           ],
           "tier": "suru"
         },
@@ -22241,12 +22246,16 @@
         },
         {
           "name": "Rehberlik",
+          "aliases": [
+            "Rehberlik ve yönlendirme"
+          ],
           "tier": "suru"
         },
         {
           "name": "Vatandaşlık",
           "aliases": [
-            "Vatandaşlık eğitimi"
+            "Vatandaşlık eğitimi",
+            "İnsan hakları, vatandaşlık ve demokrasi"
           ],
           "tier": "suru"
         },
@@ -22256,6 +22265,9 @@
         },
         {
           "name": "Sağlık bilgisi",
+          "aliases": [
+            "Sağlık bilgisi ve trafik kültürü"
+          ],
           "tier": "suru"
         },
         {
@@ -22568,6 +22580,94 @@
           "name": "Kozmografya",
           "tier": "hamsilyon",
           "fact": "Kozmografya, eski liselerde gök cisimlerini ve evreni inceleyen astronomi dersinin adıydı."
+        },
+        {
+          "name": "Yabancı dil",
+          "tier": "nadir"
+        },
+        {
+          "name": "Matematik ve bilim uygulamaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çevre eğitimi ve iklim değişikliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şehrimiz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yapay zeka uygulamaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Proje tasarımı ve uygulamaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Okul temelli sosyal sorumluluk çalışmaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Afet bilinci",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Temel yaşam becerileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türk sosyal hayatında aile",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kültür ve medeniyetimize yön verenler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahlak ve vatandaşlık eğitimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Görgü kuralları ve nezaket",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oyun ve oyun etkinlikleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dijital sanatlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Masal ve destanlarımız",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Geleneksel sanatlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halk oyunları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Serbest etkinlikler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bilgi kuramı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mesleki gelişim atölyesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Müzik tarihi",
+          "tier": "dipavi"
         }
       ]
     },
@@ -23233,6 +23333,9 @@
         },
         {
           "name": "Turist rehberliği",
+          "aliases": [
+            "Turizm rehberliği"
+          ],
           "tier": "nadir"
         },
         {
@@ -23725,6 +23828,646 @@
           "aliases": [
             "Peyzaj"
           ]
+        },
+        {
+          "name": "Abaza dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adli bilimler",
+          "tier": "nadir"
+        },
+        {
+          "name": "Adli bilişim mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ağaç işleri endüstri mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aktüerya bilimleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Almanca mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arapça mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arkeoloji ve sanat tarihi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arnavut dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayakkabı tasarımı ve üretimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Azerbaycan Türkçesi ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balıkçılık teknolojisi mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bankacılık ve sigortacılık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Basım teknolojileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Basın ve yayın",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bilgi güvenliği teknolojisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bilgisayar teknolojisi ve bilişim sistemleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bilim tarihi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bilişim sistemleri ve teknolojileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bitkisel üretim ve teknolojileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Biyosistem mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Biyoteknoloji ve genetik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boşnak dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bulgarca mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cevher hazırlama mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çağdaş Yunan dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çalışma ekonomisi ve endüstri ilişkileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çerkez dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çerkez dili ve kültürü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çeviribilimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çince mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çizgi film ve animasyon",
+          "tier": "nadir"
+        },
+        {
+          "name": "Denizcilik işletmeleri yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doğa koruma ve biyoçeşitlilik yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Egzersiz ve spor bilimleri",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ekonomi ve finans",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elektronik ticaret ve yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "El sanatları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Endüstriyel tasarım mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Enerji bilimi ve teknolojileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Enerji yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eski Yunan dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Farsça mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Film tasarımı ve yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Finans ve bankacılık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fotoğraf ve video",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fotonik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fransızca mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gayrimenkul geliştirme ve yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gemi makineleri işletme mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gemi ve deniz teknolojisi mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gemi ve yat tasarımı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Genetik ve biyomühendislik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gıda teknolojisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Görsel sanatlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Grafik sanatlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gürcü dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halkla ilişkiler ve reklamcılık",
+          "tier": "nadir"
+        },
+        {
+          "name": "Halkla ilişkiler ve tanıtım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hassas tarım ve tarımsal robotlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Havacılık elektrik ve elektroniği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hayvansal üretim ve teknolojileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hidrojeoloji mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hindoloji",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İbrani dili ve kültürü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İç mimarlık ve çevre tasarımı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İklim bilimi ve meteoroloji mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İletişim bilimleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İletişim tasarımı ve yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İletişim ve tasarımı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İngilizce, Fransızca mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İngilizce mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İngiliz dilbilimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İslam iktisadı ve finans",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İspanyolca mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İşletme mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İşletme ve yapay zeka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Japonca mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Japonca öğretmenliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kanatlı hayvan yetiştiriciliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kentsel tasarım ve peyzaj mimarlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kimya-Biyoloji mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kurgu, ses ve görüntü yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuyumculuk ve mücevher tasarımı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kültür ve iletişim bilimleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küresel siyaset ve uluslararası ilişkiler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kürt dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lojistik yönetimi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Malzeme bilimi ve mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malzeme bilimi ve nanoteknoloji mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malzeme bilimi ve teknolojileri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Medya ve görsel sanatlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Moleküler biyoteknoloji",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muhasebe ve finans yönetimi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Müzecilik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nanobilim ve nanoteknoloji",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nanoteknoloji mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Optik ve akustik mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Organik tarım işletmeciliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orman endüstrisi mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Otel yöneticiliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Paramedik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Polimer malzeme mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Politika ve ekonomi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Protohistorya ve ön Asya arkeolojisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Reklam tasarımı ve iletişimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Robotik ve otonom sistemler mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rusça mütercim ve tercümanlık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saç ve güzellik uygulamaları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sermaye piyasası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seyahat işletmeciliği ve turizm rehberliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sırp dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Siber güvenlik mühendisliği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sigortacılık ve aktüerya bilimleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sigortacılık ve risk yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sigortacılık ve sosyal güvenlik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sinema ve dijital medya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Siyaset bilimi ve uluslararası ilişkiler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Su bilimleri ve mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Su ürünleri endüstrisi mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Süryani dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Süt teknolojisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Takı tasarımı ve imalatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tapu kadastro",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarım makineleri ve teknolojileri mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarımsal biyoteknoloji",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarımsal genetik mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarımsal yapılar ve sulama",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarım ticareti ve işletmeciliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Teknoloji ve bilgi yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tekstil ve moda tasarımı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Televizyon haberciliği ve programcılığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tiyatro eleştirmenliği ve dramaturji",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tohum bilimi ve teknolojisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Toprak bilimi ve bitki besleme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Turizm ve otel işletmeciliği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Türk dili ve edebiyatı öğretmenliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türk İslam arkeolojisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tütün eksperliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uçak bakım ve onarım",
+          "tier": "nadir"
+        },
+        {
+          "name": "Uçak elektrik ve elektroniği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uçak gövde ve motor bakımı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ukrayna dili ve edebiyatı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluslararası finans",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluslararası finans ve bankacılık",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluslararası girişimcilik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluslararası işletme yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluslararası ticaret ve finansman",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluslararası ticaret ve işletmecilik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluslararası ticaret ve lojistik",
+          "tier": "nadir"
+        },
+        {
+          "name": "Uzay mühendisliği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Veri bilimi ve analitiği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yaban hayatı ekolojisi ve yönetimi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yapay zeka ve makine öğrenmesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yapay zeka ve veri mühendisliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yazılım geliştirme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yeni medya ve iletişim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yerel yönetimler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yiyecek ve içecek işletmeciliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zaza dili ve edebiyatı",
+          "tier": "dipavi"
         }
       ]
     },

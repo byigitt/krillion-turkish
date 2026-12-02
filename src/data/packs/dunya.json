@@ -2092,6 +2092,13 @@
           "aliases": [
             "Taiwan"
           ]
+        },
+        {
+          "name": "Mısır",
+          "aliases": [
+            "Egypt"
+          ],
+          "tier": "nadir"
         }
       ]
     },
@@ -3235,6 +3242,10 @@
           "aliases": [
             "Bahrain"
           ]
+        },
+        {
+          "name": "Brunei",
+          "tier": "nadir"
         }
       ]
     },
@@ -12528,6 +12539,54 @@
           ],
           "tier": "hamsilyon",
           "fact": "Sargasso, kıyısı hiçbir kara parçasına değmeyen tek denizdir; sınırlarını okyanus akıntıları çizer."
+        },
+        {
+          "name": "Savu Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Camotes Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Visayan Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koro Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Irminger Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lazarev Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kral Haakon VII Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İşbirliği Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Natuna Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mindoro Denizi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Celile Denizi",
+          "aliases": [
+            "Taberiye Gölü",
+            "Galile Denizi"
+          ],
+          "tier": "nadir"
         }
       ]
     },
@@ -16986,7 +17045,8 @@
           "name": "Som",
           "aliases": [
             "Kırgız Somu",
-            "Özbek Somu"
+            "Özbek Somu",
+            "Sum"
           ],
           "tier": "nadir"
         },
@@ -17654,6 +17714,231 @@
           "name": "Akçe",
           "tier": "hamsilyon",
           "fact": "Akçe, Osmanlı'nın yüzyıllarca kullandığı gümüş sikkeydi; adı 'beyazımsı' anlamındaki 'ak' sözcüğünden gelir."
+        },
+        {
+          "name": "Çek Korunası",
+          "aliases": [
+            "Koruna",
+            "Çek Kronu"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Hong Kong Doları",
+          "tier": "suru"
+        },
+        {
+          "name": "Singapur Doları",
+          "tier": "suru"
+        },
+        {
+          "name": "Yeni Zelanda Doları",
+          "tier": "suru"
+        },
+        {
+          "name": "Yeni Tayvan Doları",
+          "aliases": [
+            "Tayvan Doları"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Brunei Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bahama Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Barbados Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Belize Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bermuda Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cayman Adaları Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fiji Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Guyana Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Jamaika Doları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Liberya Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Namibya Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Solomon Adaları Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Surinam Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Trinidad ve Tobago Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doğu Karayip Doları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zimbabve Altını",
+          "aliases": [
+            "ZiG"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bahreyn Dinarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Cezayir Dinarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Irak Dinarı",
+          "tier": "suru"
+        },
+        {
+          "name": "Ürdün Dinarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Libya Dinarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sırp Dinarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Tunus Dinarı",
+          "tier": "nadir"
+        },
+        {
+          "name": "İran Riyali",
+          "tier": "suru"
+        },
+        {
+          "name": "Umman Riyali",
+          "tier": "nadir"
+        },
+        {
+          "name": "Katar Riyali",
+          "tier": "suru"
+        },
+        {
+          "name": "Yemen Riyali",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lübnan Lirası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Suriye Lirası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sudan Lirası",
+          "tier": "nadir"
+        },
+        {
+          "name": "Güney Sudan Lirası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Falkland Adaları Lirası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cebelitarık Lirası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saint Helena Lirası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Burundi Frangı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kongo Frangı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cibuti Frangı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gine Frangı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Komor Frangı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ruanda Frangı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "CFP Frangı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nepal Rupisi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Mauritius Rupisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seyşeller Rupisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aruba Florini",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karayip Guldeni",
+          "aliases": [
+            "Antil Guldeni"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pataka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dobra",
+          "tier": "dipavi"
         }
       ]
     },
@@ -17840,7 +18125,8 @@
           "name": "Karakalpaklar",
           "tier": "suru",
           "aliases": [
-            "Karakalpak"
+            "Karakalpak",
+            "Karakalpak Türkleri"
           ]
         },
         {
@@ -17857,7 +18143,8 @@
           "aliases": [
             "Malkarlar",
             "Balkar",
-            "Malkar"
+            "Malkar",
+            "Balkar Türkleri"
           ],
           "tier": "nadir"
         },
@@ -17865,14 +18152,16 @@
           "name": "Kumuklar",
           "tier": "nadir",
           "aliases": [
-            "Kumuk"
+            "Kumuk",
+            "Kumuk Türkleri"
           ]
         },
         {
           "name": "Nogaylar",
           "tier": "nadir",
           "aliases": [
-            "Nogay"
+            "Nogay",
+            "Nogay Türkleri"
           ]
         },
         {
@@ -17888,7 +18177,9 @@
           "name": "Hakaslar",
           "tier": "nadir",
           "aliases": [
-            "Hakas"
+            "Hakas",
+            "Hakas Türkleri",
+            "Abakan Tatarları"
           ]
         },
         {
@@ -17970,14 +18261,17 @@
           "name": "Halaçlar",
           "tier": "nadir",
           "aliases": [
-            "Halaç"
+            "Halaç",
+            "Kalaçlar"
           ]
         },
         {
           "name": "Sibirya Tatarları",
           "tier": "nadir",
           "aliases": [
-            "Sibirya Tatar"
+            "Sibirya Tatar",
+            "Baraba Tatarları",
+            "Tobol Tatarları"
           ]
         },
         {
@@ -18001,7 +18295,8 @@
           "aliases": [
             "Karaimler",
             "Karay",
-            "Karaim"
+            "Karaim",
+            "Kırım Karayları"
           ],
           "tier": "nadir"
         },
@@ -18409,6 +18704,20 @@
           "aliases": [
             "Beltir"
           ]
+        },
+        {
+          "name": "Kuramalar",
+          "aliases": [
+            "Kurama"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayrumlar",
+          "aliases": [
+            "Ayrum"
+          ],
+          "tier": "dipavi"
         }
       ]
     },

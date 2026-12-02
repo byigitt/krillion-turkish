@@ -274,6 +274,10 @@
         },
         {
           "name": "Şekerspor",
+          "aliases": [
+            "Şekerhilal",
+            "Turanspor"
+          ],
           "tier": "dipavi"
         },
         {
@@ -290,7 +294,8 @@
         {
           "name": "PTT",
           "aliases": [
-            "Ankara PTT"
+            "Ankara PTT",
+            "Türk Telekom"
           ],
           "tier": "dipavi"
         },
@@ -1349,6 +1354,25 @@
             "Sincan"
           ],
           "tier": "suru"
+        },
+        {
+          "name": "Bakırköyspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beyoğluspor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adalet",
+          "aliases": [
+            "Alibeyköyspor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yeşildirek",
+          "tier": "dipavi"
         }
       ]
     },
@@ -2886,6 +2910,136 @@
         },
         {
           "name": "Hakkı Başar",
+          "tier": "nadir"
+        },
+        {
+          "name": "Halit Balamir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adil Candemir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kenan Olcay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muhlis Tayfur",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halil Kaya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ruhi Sarıalp",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rıza Doğan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İbrahim Zengin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dursun Ali Eğribaş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vehbi Akdağ",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eyüp Can",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Turgut Aykaç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayhan Taşkın",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Necmi Gençalp",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kenan Şimşek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ali Kayalı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malik Beyleroğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adem Bereket",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Reyhan Arabacıoğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mehmet Özal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aydın Polatçı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yakup Kılıç",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nazmi Avluca",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ali Sofuoğlu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ulaş Berkim Tümer",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taner Sağır",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hülya Şenyurt",
+          "tier": "nadir"
+        },
+        {
+          "name": "Atagün Yalçınkaya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hakan Reçber",
+          "tier": "nadir"
+        },
+        {
+          "name": "Buse Tosun Çavuşoğlu",
+          "aliases": [
+            "Buse Tosun"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Yasmani Copello",
+          "aliases": [
+            "Yasmani Copello Escobar"
+          ],
           "tier": "nadir"
         }
       ]
@@ -5281,6 +5435,64 @@
           "aliases": [
             "Colendi"
           ]
+        },
+        {
+          "name": "Adil Katılım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aytemiz Yatırım Bankası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bank of America",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ziraat Dinamik Banka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "D Yatırım Bankası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Freedom Bank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "FUPS Bank",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hedef Yatırım Bankası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hepsibank",
+          "aliases": [
+            "Hepsi Bank"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Q Yatırım Bankası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Standard Chartered",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Takasbank",
+          "aliases": [
+            "İstanbul Takas ve Saklama Bankası"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tera Yatırım Bankası",
+          "tier": "dipavi"
         }
       ]
     },
@@ -11143,7 +11355,8 @@
           "aliases": [
             "Now",
             "Now TV",
-            "Fox"
+            "Fox",
+            "Fox Türk"
           ],
           "tier": "suru"
         },
@@ -11339,6 +11552,9 @@
         },
         {
           "name": "GS TV",
+          "aliases": [
+            "Galatasaray TV"
+          ],
           "tier": "nadir"
         },
         {
@@ -11403,6 +11619,9 @@
         },
         {
           "name": "Diyanet TV",
+          "aliases": [
+            "TRT Diyanet"
+          ],
           "tier": "dipavi"
         },
         {
@@ -11668,6 +11887,138 @@
         },
         {
           "name": "Lalegül TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "a2",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akit TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çocuk Smart",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Disney XD",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dizi TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fox Sports",
+          "tier": "dipavi"
+        },
+        {
+          "name": "HT Spor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kanal A",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mesaj TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pop TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "PowerTürk TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Prima TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Satel TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Supersport",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Teknoloji TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TGRT Belgesel",
+          "tier": "dipavi"
+        },
+        {
+          "name": "tivibu Spor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TNT",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT Avrasya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT Okul",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT 4K",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TRT Diyanet Çocuk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TV 2020",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TVem",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uçankuş TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vatan TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Viva TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yeşilçam TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Turkmax",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kidz TV",
+          "tier": "dipavi"
+        },
+        {
+          "name": "TV8,5",
+          "aliases": [
+            "TV 8,5",
+            "TV8.5"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Number One Türk",
           "tier": "dipavi"
         }
       ]

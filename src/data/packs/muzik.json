@@ -7311,6 +7311,32 @@
             "The Short Waves"
           ],
           "tier": "dipavi"
+        },
+        {
+          "name": "Maria Rita Epik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "21. Peron",
+          "aliases": [
+            "21 Peron"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Öztürk Baybora",
+          "aliases": [
+            "Baybora"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Serter",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Shaman",
+          "tier": "dipavi"
         }
       ]
     },
@@ -11652,6 +11678,18 @@
         {
           "name": "Katip Arzuhalim",
           "tier": "suru"
+        },
+        {
+          "name": "Baykoca Destanı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ekin Ektim Çöllere De",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Evlerinin Önü Mersin",
+          "tier": "dipavi"
         }
       ]
     },
@@ -12879,6 +12917,50 @@
         },
         {
           "name": "Aşkım Bahardı Ümitler Vardı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bir Nigah Et Ne Olur Halime Ey Gonca Dehen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gülşen-i Hüsnüne Kimler Varıyor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tel Tel Taradım Zülfünü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Benliyi Aldım Kaçaktan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kara Bulutları Kaldır Aradan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadifeden Kesesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayva Çiçek Açmış",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vardar Ovası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İndim Havuz Başına",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arabaya Taş Koydum Civanım",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Düriyemin Güğümleri Kalaylı",
           "tier": "dipavi"
         }
       ]
@@ -17045,6 +17127,306 @@
           "name": "Ferahfeza",
           "tier": "hamsilyon",
           "fact": "Ferahfeza makamının adı Farsçada 'ferahlık artıran' anlamına gelir."
+        },
+        {
+          "name": "Çargah",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hümayun",
+          "tier": "nadir"
+        },
+        {
+          "name": "Dilkeşide",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ruy-i Irak",
+          "aliases": [
+            "Ruyiırak"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aşkefza",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rengidil",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Heftgah",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zirgüleli Suzinak",
+          "aliases": [
+            "Zengüleli Suzinak"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kürdili Çargah",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kürdili Hümayun",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Acembuselik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arazbarbuselik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayatibuselik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Buselikaşiran",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büzürk",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hicazhümayun",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Müstear",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muhalif",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gerdaniyekürdi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Segaharaban",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sultaniırak",
+          "aliases": [
+            "Sultan-ı Irak"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarz-ı Nevin",
+          "aliases": [
+            "Tarzınevin"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarz-ı Cedid",
+          "aliases": [
+            "Tarzıcedid"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neveda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nevakürdi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muhayyersünbüle",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zemzeme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nevruz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şevkaver",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şevk-i Dil",
+          "aliases": [
+            "Şevkidil"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nigar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pesendide",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bahr-i Nazik",
+          "aliases": [
+            "Bahrinazik"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rahatfeza",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ruhefza",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hisarek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sipihr",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mahurek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nikriz-i Kebir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uşşakaşiran",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kürdiaşiran",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayatiaşiran",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hicazaşiran",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Segah-Maye",
+          "aliases": [
+            "Segahmaye"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Geveşt",
+          "aliases": [
+            "Geveyşt"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Selmek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuçek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseynikürdi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rastkürdi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Acemırak",
+          "aliases": [
+            "Acem-Irak"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Evcbuselik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Müşküye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüzzam-ı Kadim",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sünbüle-Nihavend",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Urfa Mahuru",
+          "aliases": [
+            "Urfamahur"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gülistan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hayalimurad",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şiraz",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Horasan",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hicazkarkürdi",
+          "aliases": [
+            "Hicazkarıkürdi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karcığar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gülruh",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseynisaba",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nevaziş",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şehnazhicaz",
+          "tier": "dipavi"
         }
       ]
     },
@@ -18593,6 +18975,17 @@
         {
           "name": "A Pretty Girl Is Like a Melody",
           "tier": "nadir"
+        },
+        {
+          "name": "Can You Take Me Back?",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Step Inside Love",
+          "aliases": [
+            "Los Paranoias"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -21823,6 +22216,18 @@
         {
           "name": "A Winter's Tale",
           "tier": "nadir"
+        },
+        {
+          "name": "Son and Daughter",
+          "tier": "nadir"
+        },
+        {
+          "name": "Self Made Man",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rock in Rio Blues",
+          "tier": "dipavi"
         }
       ]
     }

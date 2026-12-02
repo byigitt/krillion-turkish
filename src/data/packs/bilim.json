@@ -1661,6 +1661,13 @@
             "Ayak falanksı"
           ],
           "tier": "dipavi"
+        },
+        {
+          "name": "Sütür kemikleri",
+          "aliases": [
+            "Wormian kemikleri"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -6652,6 +6659,286 @@
           ],
           "tier": "hamsilyon",
           "fact": "Jüpiter'in uydusu Ganymede, çapı bakımından Merkür gezegeninden bile büyüktür."
+        },
+        {
+          "name": "Kalyke",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Iocaste",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erinome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Isonoe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Praxidike",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taygete",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chaldene",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Harpalyke",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Megaclite",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Autonoe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Thyone",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hermippe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aitne",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eurydome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euanthe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euporie",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orthosie",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sponde",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kale",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pasithee",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hegemone",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mneme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aoede",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Thelxinoe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arche",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kallichore",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Helike",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Carpo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eukelade",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cyllene",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kore",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Herse",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ersa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pandia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Philophrosyne",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eupheme",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Valetudo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eirene",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aegaeon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anthe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Albiorix",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erriapus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Skathi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mundilfari",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Suttungr",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Thrymr",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Narvi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bebhionn",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bergelmir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bestla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Farbauti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fenrir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Fornjot",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Greip",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hati",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hyrrokkin",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Jarnsaxa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kari",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Loge",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Skoll",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Surtur",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarqeq",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aegir",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Francisco",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Margaret",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ferdinand",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Stephano",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Trinculo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Xiangliu",
+          "tier": "dipavi"
         }
       ]
     },

@@ -749,7 +749,8 @@
           "name": "Manyas Gölü",
           "aliases": [
             "Kuş Gölü",
-            "Manyas"
+            "Manyas",
+            "Manyas Kuş Gölü"
           ],
           "tier": "nadir"
         },
@@ -788,7 +789,8 @@
         {
           "name": "Terkos Gölü",
           "aliases": [
-            "Terkos"
+            "Terkos",
+            "Terkos Barajı"
           ],
           "tier": "nadir"
         },
@@ -798,6 +800,9 @@
         },
         {
           "name": "Büyükçekmece Gölü",
+          "aliases": [
+            "Büyükçekmece Barajı"
+          ],
           "tier": "nadir"
         },
         {
@@ -860,7 +865,8 @@
         {
           "name": "Işıklı Gölü",
           "aliases": [
-            "Işıklı"
+            "Işıklı",
+            "Işıklı Gölü Barajı"
           ],
           "tier": "dipavi"
         },
@@ -1141,7 +1147,8 @@
         {
           "name": "Çubuk Barajı",
           "aliases": [
-            "Çubuk Baraj Gölü"
+            "Çubuk Baraj Gölü",
+            "Çubuk-1 Barajı"
           ],
           "tier": "dipavi"
         },
@@ -1351,6 +1358,2007 @@
           "aliases": [
             "Yamula Baraj Gölü"
           ]
+        },
+        {
+          "name": "Acarlar Longozu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Acıgöl Maarı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beymelek Lagünü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Buca Göleti",
+          "aliases": [
+            "Buca Gölet"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karakız Göleti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Paradeniz",
+          "aliases": [
+            "Paradeniz Lagünü"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Süphan Gölü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "19 Mayıs Baraj Gölü",
+          "aliases": [
+            "19 Mayıs Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "4 Eylül Baraj Gölü",
+          "aliases": [
+            "4 Eylül Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adatepe Baraj Gölü",
+          "aliases": [
+            "Adatepe Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adıgüzel Baraj Gölü",
+          "aliases": [
+            "Adıgüzel Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adnan Menderes Baraj Gölü",
+          "aliases": [
+            "Adnan Menderes Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Afşar Baraj Gölü",
+          "aliases": [
+            "Afşar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ağcaşar Baraj Gölü",
+          "aliases": [
+            "Ağcaşar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akgedik Baraj Gölü",
+          "aliases": [
+            "Akgedik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akhasan Baraj Gölü",
+          "aliases": [
+            "Akhasan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akkaya Baraj Gölü",
+          "aliases": [
+            "Akkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akköprü Baraj Gölü",
+          "aliases": [
+            "Akköprü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akköy Baraj Gölü",
+          "aliases": [
+            "Akköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akyar Baraj Gölü",
+          "aliases": [
+            "Akyar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alaca Baraj Gölü",
+          "aliases": [
+            "Alaca Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alaçatı Baraj Gölü",
+          "aliases": [
+            "Alaçatı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aladereçam Baraj Gölü",
+          "aliases": [
+            "Aladereçam Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alakır Baraj Gölü",
+          "aliases": [
+            "Alakır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alpaslan-1 Baraj Gölü",
+          "aliases": [
+            "Alpaslan-1 Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Alpu Baraj Gölü",
+          "aliases": [
+            "Alpu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Altınapa Baraj Gölü",
+          "aliases": [
+            "Altınapa Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Altınhisar Baraj Gölü",
+          "aliases": [
+            "Altınhisar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Altınyazı Baraj Gölü",
+          "aliases": [
+            "Altınyazı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apa Baraj Gölü",
+          "aliases": [
+            "Apa Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Armağan Baraj Gölü",
+          "aliases": [
+            "Armağan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Asartepe Baraj Gölü",
+          "aliases": [
+            "Asartepe Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aslantaş Baraj Gölü",
+          "aliases": [
+            "Aslantaş Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Ataköy Baraj Gölü",
+          "aliases": [
+            "Ataköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Atasu Baraj Gölü",
+          "aliases": [
+            "Atasu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Atikhisar Baraj Gölü",
+          "aliases": [
+            "Atikhisar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayhanlar Baraj Gölü",
+          "aliases": [
+            "Ayhanlar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayrancı Baraj Gölü",
+          "aliases": [
+            "Ayrancı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayvacık Baraj Gölü",
+          "aliases": [
+            "Ayvacık Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayvalı Baraj Gölü",
+          "aliases": [
+            "Ayvalı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Babasultan Baraj Gölü",
+          "aliases": [
+            "Babasultan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bademli Baraj Gölü",
+          "aliases": [
+            "Bademli Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bahçelik Baraj Gölü",
+          "aliases": [
+            "Bahçelik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bakacak Baraj Gölü",
+          "aliases": [
+            "Bakacak Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balçova Baraj Gölü",
+          "aliases": [
+            "Balçova Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Başköy Baraj Gölü",
+          "aliases": [
+            "Başköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Batman Baraj Gölü",
+          "aliases": [
+            "Batman Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bayburt Baraj Gölü",
+          "aliases": [
+            "Bayburt Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayındır Baraj Gölü",
+          "aliases": [
+            "Bayındır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayır Baraj Gölü",
+          "aliases": [
+            "Bayır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayramdere Baraj Gölü",
+          "aliases": [
+            "Bayramdere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bayramiç Baraj Gölü",
+          "aliases": [
+            "Bayramiç Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Belkaya Baraj Gölü",
+          "aliases": [
+            "Belkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Belpınar Baraj Gölü",
+          "aliases": [
+            "Belpınar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Berdan Baraj Gölü",
+          "aliases": [
+            "Berdan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Berke Baraj Gölü",
+          "aliases": [
+            "Berke Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beşkarış Baraj Gölü",
+          "aliases": [
+            "Beşkarış Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beydağ Baraj Gölü",
+          "aliases": [
+            "Beydağ Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beyler Baraj Gölü",
+          "aliases": [
+            "Beyler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beylikova Baraj Gölü",
+          "aliases": [
+            "Beylikova Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bezirgan Baraj Gölü",
+          "aliases": [
+            "Bezirgan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boğazköy Baraj Gölü",
+          "aliases": [
+            "Boğazköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Borçka Baraj Gölü",
+          "aliases": [
+            "Borçka Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Boyabat Baraj Gölü",
+          "aliases": [
+            "Boyabat Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Bozkır Baraj Gölü",
+          "aliases": [
+            "Bozkır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boztepe Baraj Gölü",
+          "aliases": [
+            "Boztepe Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Buldan Baraj Gölü",
+          "aliases": [
+            "Buldan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büyükorhan Baraj Gölü",
+          "aliases": [
+            "Büyükorhan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cindere Baraj Gölü",
+          "aliases": [
+            "Cindere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cip Baraj Gölü",
+          "aliases": [
+            "Cip Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çakmak Baraj Gölü",
+          "aliases": [
+            "Çakmak Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çaltıkoru Baraj Gölü",
+          "aliases": [
+            "Çaltıkoru Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çamgazi Baraj Gölü",
+          "aliases": [
+            "Çamgazi Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çamköy Baraj Gölü",
+          "aliases": [
+            "Çamköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çamlıgöze Baraj Gölü",
+          "aliases": [
+            "Çamlıgöze Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çat Baraj Gölü",
+          "aliases": [
+            "Çat Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çatak Baraj Gölü",
+          "aliases": [
+            "Çatak Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çatalan Baraj Gölü",
+          "aliases": [
+            "Çatalan Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Çatören Baraj Gölü",
+          "aliases": [
+            "Çatören Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çavdarhisar Baraj Gölü",
+          "aliases": [
+            "Çavdarhisar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çavdır Baraj Gölü",
+          "aliases": [
+            "Çavdır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çayboğazı Baraj Gölü",
+          "aliases": [
+            "Çayboğazı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çaygören Baraj Gölü",
+          "aliases": [
+            "Çaygören Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çıldır Baraj Gölü",
+          "aliases": [
+            "Çıldır Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Çınarcık Baraj Gölü",
+          "aliases": [
+            "Çınarcık Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çoğun Baraj Gölü",
+          "aliases": [
+            "Çoğun Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çokal Baraj Gölü",
+          "aliases": [
+            "Çokal Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çorum Baraj Gölü",
+          "aliases": [
+            "Çorum Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çubuk-2 Baraj Gölü",
+          "aliases": [
+            "Çubuk-2 Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Damsa Baraj Gölü",
+          "aliases": [
+            "Damsa Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deliçay Baraj Gölü",
+          "aliases": [
+            "Deliçay Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demirdöven Baraj Gölü",
+          "aliases": [
+            "Demirdöven Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demirköprü Baraj Gölü",
+          "aliases": [
+            "Demirköprü Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Demirözü Baraj Gölü",
+          "aliases": [
+            "Demirözü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demirtaş Baraj Gölü",
+          "aliases": [
+            "Demirtaş Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Derbent Baraj Gölü",
+          "aliases": [
+            "Derbent Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Derebucak Baraj Gölü",
+          "aliases": [
+            "Derebucak Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Derinöz Baraj Gölü",
+          "aliases": [
+            "Derinöz Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Devegeçidi Baraj Gölü",
+          "aliases": [
+            "Devegeçidi Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dicle Baraj Gölü",
+          "aliases": [
+            "Dicle Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dilimli Baraj Gölü",
+          "aliases": [
+            "Dilimli Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dim Baraj Gölü",
+          "aliases": [
+            "Dim Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dodurga Baraj Gölü",
+          "aliases": [
+            "Dodurga Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doğancı-1 Baraj Gölü",
+          "aliases": [
+            "Doğancı-1 Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doyduk Baraj Gölü",
+          "aliases": [
+            "Doyduk Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dumluca Baraj Gölü",
+          "aliases": [
+            "Dumluca Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Düzağaç Akdeğirmen Baraj Gölü",
+          "aliases": [
+            "Düzağaç Akdeğirmen Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eğrekkaya Baraj Gölü",
+          "aliases": [
+            "Eğrekkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elmalı-2 Baraj Gölü",
+          "aliases": [
+            "Elmalı-2 Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Enne Baraj Gölü",
+          "aliases": [
+            "Enne Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erfelek Baraj Gölü",
+          "aliases": [
+            "Erfelek Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ermenek Baraj Gölü",
+          "aliases": [
+            "Ermenek Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Erzincan Baraj Gölü",
+          "aliases": [
+            "Erzincan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eşmekaya Baraj Gölü",
+          "aliases": [
+            "Eşmekaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gayt Baraj Gölü",
+          "aliases": [
+            "Gayt Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gazibey Baraj Gölü",
+          "aliases": [
+            "Gazibey Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gebere Baraj Gölü",
+          "aliases": [
+            "Gebere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gelingüllü Baraj Gölü",
+          "aliases": [
+            "Gelingüllü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Germeçtepe Baraj Gölü",
+          "aliases": [
+            "Germeçtepe Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Geyik Baraj Gölü",
+          "aliases": [
+            "Geyik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gezende Baraj Gölü",
+          "aliases": [
+            "Gezende Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gödet Baraj Gölü",
+          "aliases": [
+            "Gödet Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gökçe Baraj Gölü",
+          "aliases": [
+            "Gökçe Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gökçeada Baraj Gölü",
+          "aliases": [
+            "Gökçeada Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gökçebel Baraj Gölü",
+          "aliases": [
+            "Gökçebel Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gökpınar Baraj Gölü",
+          "aliases": [
+            "Gökpınar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göksu Baraj Gölü",
+          "aliases": [
+            "Göksu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gölbaşı Baraj Gölü",
+          "aliases": [
+            "Gölbaşı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gölköy Baraj Gölü",
+          "aliases": [
+            "Gölköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gölova Baraj Gölü",
+          "aliases": [
+            "Gölova Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gönen Baraj Gölü",
+          "aliases": [
+            "Gönen Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gördes Baraj Gölü",
+          "aliases": [
+            "Gördes Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gülbahar Baraj Gölü",
+          "aliases": [
+            "Gülbahar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güldürcek Baraj Gölü",
+          "aliases": [
+            "Güldürcek Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gülüç Baraj Gölü",
+          "aliases": [
+            "Gülüç Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gümüşler Baraj Gölü",
+          "aliases": [
+            "Gümüşler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Günyurdu Baraj Gölü",
+          "aliases": [
+            "Günyurdu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gürsöğüt Baraj Gölü",
+          "aliases": [
+            "Gürsöğüt Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güvendik Baraj Gölü",
+          "aliases": [
+            "Güvendik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güzelce Baraj Gölü",
+          "aliases": [
+            "Güzelce Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Güzelhisar Baraj Gölü",
+          "aliases": [
+            "Güzelhisar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacıhıdır Baraj Gölü",
+          "aliases": [
+            "Hacıhıdır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hamzadere Baraj Gölü",
+          "aliases": [
+            "Hamzadere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hancağız Baraj Gölü",
+          "aliases": [
+            "Hancağız Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hasanağa Baraj Gölü",
+          "aliases": [
+            "Hasanağa Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hasanlar Baraj Gölü",
+          "aliases": [
+            "Hasanlar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hatap Baraj Gölü",
+          "aliases": [
+            "Hatap Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Havran Baraj Gölü",
+          "aliases": [
+            "Havran Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İbrala Baraj Gölü",
+          "aliases": [
+            "İbrala Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İkizcetepeler Baraj Gölü",
+          "aliases": [
+            "İkizcetepeler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İkizdere Baraj Gölü",
+          "aliases": [
+            "İkizdere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İmranlı Baraj Gölü",
+          "aliases": [
+            "İmranlı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İvriz Baraj Gölü",
+          "aliases": [
+            "İvriz Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadıköy Baraj Gölü",
+          "aliases": [
+            "Kadıköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadıncık I Baraj Gölü",
+          "aliases": [
+            "Kadıncık I Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalecik Baraj Gölü",
+          "aliases": [
+            "Kalecik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kapıkaya Baraj Gölü",
+          "aliases": [
+            "Kapıkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kapulukaya Baraj Gölü",
+          "aliases": [
+            "Kapulukaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaçal Baraj Gölü",
+          "aliases": [
+            "Karaçal Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karacalar Baraj Gölü",
+          "aliases": [
+            "Karacalar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karacaören-1 Baraj Gölü",
+          "aliases": [
+            "Karacaören-1 Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Karacaören-2 Baraj Gölü",
+          "aliases": [
+            "Karacaören-2 Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karacasu Baraj Gölü",
+          "aliases": [
+            "Karacasu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaçomak Baraj Gölü",
+          "aliases": [
+            "Karaçomak Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karadere Baraj Gölü",
+          "aliases": [
+            "Karadere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaidemir Baraj Gölü",
+          "aliases": [
+            "Karaidemir Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karamanlı Baraj Gölü",
+          "aliases": [
+            "Karamanlı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaova Baraj Gölü",
+          "aliases": [
+            "Karaova Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kargı Baraj Gölü",
+          "aliases": [
+            "Kargı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karkamış Baraj Gölü",
+          "aliases": [
+            "Karkamış Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kavakdere Baraj Gölü",
+          "aliases": [
+            "Kavakdere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kavşakkaya Baraj Gölü",
+          "aliases": [
+            "Kavşakkaya Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayabeyi Baraj Gölü",
+          "aliases": [
+            "Kayabeyi Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayacık Baraj Gölü",
+          "aliases": [
+            "Kayacık Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kayalıköy Baraj Gölü",
+          "aliases": [
+            "Kayalıköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaymaz Baraj Gölü",
+          "aliases": [
+            "Kaymaz Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kestel Baraj Gölü",
+          "aliases": [
+            "Kestel Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kığı Baraj Gölü",
+          "aliases": [
+            "Kığı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kılavuzlu Baraj Gölü",
+          "aliases": [
+            "Kılavuzlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kırklareli Baraj Gölü",
+          "aliases": [
+            "Kırklareli Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızılcapınar Baraj Gölü",
+          "aliases": [
+            "Kızılcapınar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızıldamlar Baraj Gölü",
+          "aliases": [
+            "Kızıldamlar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızılsu Baraj Gölü",
+          "aliases": [
+            "Kızılsu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kirazdere Baraj Gölü",
+          "aliases": [
+            "Kirazdere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kirazlıköprü Baraj Gölü",
+          "aliases": [
+            "Kirazlıköprü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koçhisar Baraj Gölü",
+          "aliases": [
+            "Koçhisar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koçköprü Baraj Gölü",
+          "aliases": [
+            "Koçköprü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Korkuteli Baraj Gölü",
+          "aliases": [
+            "Korkuteli Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koruluk Baraj Gölü",
+          "aliases": [
+            "Koruluk Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kovalı Baraj Gölü",
+          "aliases": [
+            "Kovalı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koyuntepe Baraj Gölü",
+          "aliases": [
+            "Koyuntepe Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kozağacı Baraj Gölü",
+          "aliases": [
+            "Kozağacı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kozan Baraj Gölü",
+          "aliases": [
+            "Kozan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kozlu Baraj Gölü",
+          "aliases": [
+            "Kozlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Köprübaşı Baraj Gölü",
+          "aliases": [
+            "Köprübaşı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Köse Baraj Gölü",
+          "aliases": [
+            "Köse Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kralkızı Baraj Gölü",
+          "aliases": [
+            "Kralkızı Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kulaksızlar Baraj Gölü",
+          "aliases": [
+            "Kulaksızlar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kunduzlar Baraj Gölü",
+          "aliases": [
+            "Kunduzlar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kureyşler Baraj Gölü",
+          "aliases": [
+            "Kureyşler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuzfındık Baraj Gölü",
+          "aliases": [
+            "Kuzfındık Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuzgun Baraj Gölü",
+          "aliases": [
+            "Kuzgun Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçükler Baraj Gölü",
+          "aliases": [
+            "Küçükler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kültepe Baraj Gölü",
+          "aliases": [
+            "Kültepe Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kürtün Baraj Gölü",
+          "aliases": [
+            "Kürtün Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kütahya Hasanlar Baraj Gölü",
+          "aliases": [
+            "Kütahya Hasanlar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madra Baraj Gölü",
+          "aliases": [
+            "Madra Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maksutlu Baraj Gölü",
+          "aliases": [
+            "Maksutlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mamasın Baraj Gölü",
+          "aliases": [
+            "Mamasın Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Manavgat Baraj Gölü",
+          "aliases": [
+            "Manavgat Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Manyas Baraj Gölü",
+          "aliases": [
+            "Manyas Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Marmaris Baraj Gölü",
+          "aliases": [
+            "Marmaris Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "May Baraj Gölü",
+          "aliases": [
+            "May Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Medik Baraj Gölü",
+          "aliases": [
+            "Medik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mehmetli Baraj Gölü",
+          "aliases": [
+            "Mehmetli Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Morgedik Baraj Gölü",
+          "aliases": [
+            "Morgedik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mumcular Baraj Gölü",
+          "aliases": [
+            "Mumcular Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Muratlı Baraj Gölü",
+          "aliases": [
+            "Muratlı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mursal Baraj Gölü",
+          "aliases": [
+            "Mursal Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Murtaza Baraj Gölü",
+          "aliases": [
+            "Murtaza Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Musaözü Baraj Gölü",
+          "aliases": [
+            "Musaözü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nergizlik Baraj Gölü",
+          "aliases": [
+            "Nergizlik Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nilüfer Baraj Gölü",
+          "aliases": [
+            "Nilüfer Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Obruk Baraj Gölü",
+          "aliases": [
+            "Obruk Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Onaç-1 Baraj Gölü",
+          "aliases": [
+            "Onaç-1 Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Onaç-2 Baraj Gölü",
+          "aliases": [
+            "Onaç-2 Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Örenler Baraj Gölü",
+          "aliases": [
+            "Örenler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Özlüce Baraj Gölü",
+          "aliases": [
+            "Özlüce Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Palandöken Baraj Gölü",
+          "aliases": [
+            "Palandöken Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Patnos Baraj Gölü",
+          "aliases": [
+            "Patnos Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pazaryolu Baraj Gölü",
+          "aliases": [
+            "Pazaryolu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polat Baraj Gölü",
+          "aliases": [
+            "Polat Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pusat-Özen Baraj Gölü",
+          "aliases": [
+            "Pusat-Özen Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saraydüzü Baraj Gölü",
+          "aliases": [
+            "Saraydüzü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarayözü Baraj Gölü",
+          "aliases": [
+            "Sarayözü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıbeyler Baraj Gölü",
+          "aliases": [
+            "Sarıbeyler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarımehmet Baraj Gölü",
+          "aliases": [
+            "Sarımehmet Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarımsaklı Baraj Gölü",
+          "aliases": [
+            "Sarımsaklı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıoğlan Baraj Gölü",
+          "aliases": [
+            "Sarıoğlan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seferihisar Baraj Gölü",
+          "aliases": [
+            "Seferihisar Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Selevir Baraj Gölü",
+          "aliases": [
+            "Selevir Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seve Baraj Gölü",
+          "aliases": [
+            "Seve Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sevişler Baraj Gölü",
+          "aliases": [
+            "Sevişler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seyitler Baraj Gölü",
+          "aliases": [
+            "Seyitler Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sıddıklı Baraj Gölü",
+          "aliases": [
+            "Sıddıklı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sır Baraj Gölü",
+          "aliases": [
+            "Sır Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sille Baraj Gölü",
+          "aliases": [
+            "Sille Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sorgun Baraj Gölü",
+          "aliases": [
+            "Sorgun Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Söğüt Baraj Gölü",
+          "aliases": [
+            "Söğüt Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Suat Uğurlu Baraj Gölü",
+          "aliases": [
+            "Suat Uğurlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sultanköy Baraj Gölü",
+          "aliases": [
+            "Sultanköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sultansuyu Baraj Gölü",
+          "aliases": [
+            "Sultansuyu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sücüllü Baraj Gölü",
+          "aliases": [
+            "Sücüllü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Süloğlu Baraj Gölü",
+          "aliases": [
+            "Süloğlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Süreyyabey Baraj Gölü",
+          "aliases": [
+            "Süreyyabey Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Sürgü Baraj Gölü",
+          "aliases": [
+            "Sürgü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tahtaköprü Baraj Gölü",
+          "aliases": [
+            "Tahtaköprü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taşoluk Baraj Gölü",
+          "aliases": [
+            "Taşoluk Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tatlarin Baraj Gölü",
+          "aliases": [
+            "Tatlarin Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tayfur Baraj Gölü",
+          "aliases": [
+            "Tayfur Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tercan Baraj Gölü",
+          "aliases": [
+            "Tercan Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Topçam Baraj Gölü",
+          "aliases": [
+            "Topçam Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tortum Baraj Gölü",
+          "aliases": [
+            "Tortum Barajı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Torul Baraj Gölü",
+          "aliases": [
+            "Torul Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluborlu Baraj Gölü",
+          "aliases": [
+            "Uluborlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uluköy Baraj Gölü",
+          "aliases": [
+            "Uluköy Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Umurbey Baraj Gölü",
+          "aliases": [
+            "Umurbey Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uzunçayır Baraj Gölü",
+          "aliases": [
+            "Uzunçayır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uzunlu Baraj Gölü",
+          "aliases": [
+            "Uzunlu Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ürkmez Baraj Gölü",
+          "aliases": [
+            "Ürkmez Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Vezirköprü Baraj Gölü",
+          "aliases": [
+            "Vezirköprü Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yahyasaray Baraj Gölü",
+          "aliases": [
+            "Yahyasaray Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yapıaltın Baraj Gölü",
+          "aliases": [
+            "Yapıaltın Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yapraklı Baraj Gölü",
+          "aliases": [
+            "Yapraklı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yarseli Baraj Gölü",
+          "aliases": [
+            "Yarseli Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yaşmaklı Baraj Gölü",
+          "aliases": [
+            "Yaşmaklı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yayladağı Baraj Gölü",
+          "aliases": [
+            "Yayladağı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yaylakavak Baraj Gölü",
+          "aliases": [
+            "Yaylakavak Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yazıcı Baraj Gölü",
+          "aliases": [
+            "Yazıcı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yedikapı Baraj Gölü",
+          "aliases": [
+            "Yedikapı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yedikır Baraj Gölü",
+          "aliases": [
+            "Yedikır Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yenice Baraj Gölü",
+          "aliases": [
+            "Yenice Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yenidere Baraj Gölü",
+          "aliases": [
+            "Yenidere Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yenihayat Baraj Gölü",
+          "aliases": [
+            "Yenihayat Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yeşilburç Baraj Gölü",
+          "aliases": [
+            "Yeşilburç Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yoncalı Baraj Gölü",
+          "aliases": [
+            "Yoncalı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yortanlı Baraj Gölü",
+          "aliases": [
+            "Yortanlı Barajı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zernek Baraj Gölü",
+          "aliases": [
+            "Zernek Barajı"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -1373,6 +3381,9 @@
         },
         {
           "name": "Sakarya",
+          "aliases": [
+            "Sakarya Nehri"
+          ],
           "tier": "plankton"
         },
         {
@@ -1392,10 +3403,16 @@
         },
         {
           "name": "Seyhan",
+          "aliases": [
+            "Seyhan Nehri"
+          ],
           "tier": "suru"
         },
         {
           "name": "Ceyhan",
+          "aliases": [
+            "Ceyhan Nehri"
+          ],
           "tier": "suru"
         },
         {
@@ -1404,6 +3421,9 @@
         },
         {
           "name": "Gediz",
+          "aliases": [
+            "Gediz Nehri"
+          ],
           "tier": "suru"
         },
         {
@@ -1421,7 +3441,8 @@
         {
           "name": "Manavgat Çayı",
           "aliases": [
-            "Manavgat"
+            "Manavgat",
+            "Manavgat Nehri"
           ],
           "tier": "suru"
         },
@@ -1431,6 +3452,9 @@
         },
         {
           "name": "Aksu",
+          "aliases": [
+            "Aksu Çayı"
+          ],
           "tier": "nadir"
         },
         {
@@ -1517,6 +3541,9 @@
         },
         {
           "name": "Kura",
+          "aliases": [
+            "Kura Nehri"
+          ],
           "tier": "nadir"
         },
         {
@@ -1579,6 +3606,9 @@
         },
         {
           "name": "Karamenderes",
+          "aliases": [
+            "Karamenderes Nehri"
+          ],
           "tier": "dipavi"
         },
         {
@@ -1622,10 +3652,16 @@
         },
         {
           "name": "Akarçay",
+          "aliases": [
+            "Akarçay Nehri"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Akçay",
+          "aliases": [
+            "Akçay Nehri"
+          ],
           "tier": "dipavi"
         },
         {
@@ -1729,6 +3765,9 @@
         },
         {
           "name": "İyidere",
+          "aliases": [
+            "İyidere Deresi"
+          ],
           "tier": "dipavi"
         },
         {
@@ -1745,6 +3784,9 @@
         },
         {
           "name": "Kocasu",
+          "aliases": [
+            "Kocasu Çayı"
+          ],
           "tier": "dipavi"
         },
         {
@@ -1890,6 +3932,9 @@
         },
         {
           "name": "Yanarsu",
+          "aliases": [
+            "Yanarsu Çayı"
+          ],
           "tier": "dipavi"
         },
         {
@@ -1967,6 +4012,59 @@
         {
           "name": "Sarısu",
           "tier": "dipavi"
+        },
+        {
+          "name": "Aksu Nehri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arpaçay",
+          "tier": "nadir"
+        },
+        {
+          "name": "Boğaçayı",
+          "aliases": [
+            "Boğa Çayı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bozçay",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çürüksu",
+          "aliases": [
+            "Çürüksu Çayı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Devrek Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Devrez Çayı",
+          "aliases": [
+            "Devrez"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göksu Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karasu Çayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kocadere",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarıçay",
+          "tier": "dipavi"
         }
       ]
     },
@@ -2008,6 +4106,9 @@
         },
         {
           "name": "Palandöken",
+          "aliases": [
+            "Palandöken Dağı"
+          ],
           "tier": "suru"
         },
         {
@@ -2089,7 +4190,11 @@
         {
           "name": "Cilo Dağı",
           "aliases": [
-            "Cilo"
+            "Cilo",
+            "Cilo Dağları",
+            "Gelyaşin",
+            "Suppa Durek",
+            "Erinçtepe"
           ],
           "tier": "nadir"
         },
@@ -2583,6 +4688,60 @@
         },
         {
           "name": "Zap Dağları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ketintepe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Krenek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sönmez",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mor Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kardovit",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Geztepe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Emler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kızlar Sivrisi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beydağı",
+          "aliases": [
+            "Bey Dağı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Soğanlı Dağı",
+          "aliases": [
+            "Soğanlı Dağ"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göztepe Dağı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keltepe",
           "tier": "dipavi"
         }
       ]
@@ -4077,6 +6236,9 @@
         },
         {
           "name": "Laodikeia",
+          "aliases": [
+            "Laodikya"
+          ],
           "tier": "nadir"
         },
         {
@@ -4089,6 +6251,9 @@
         },
         {
           "name": "Myra",
+          "aliases": [
+            "Mira"
+          ],
           "tier": "nadir"
         },
         {
@@ -4113,6 +6278,9 @@
         },
         {
           "name": "Anazarbos",
+          "aliases": [
+            "Anavarza"
+          ],
           "tier": "nadir"
         },
         {
@@ -4211,6 +6379,9 @@
         },
         {
           "name": "Magnesia",
+          "aliases": [
+            "Magnesia ad Meandrum"
+          ],
           "tier": "dipavi"
         },
         {
@@ -4262,6 +6433,9 @@
         },
         {
           "name": "Bargylia",
+          "aliases": [
+            "Bargilya"
+          ],
           "tier": "dipavi"
         },
         {
@@ -4289,7 +6463,8 @@
         {
           "name": "Phokaia",
           "aliases": [
-            "Foça"
+            "Foça",
+            "Fokaia"
           ],
           "tier": "nadir"
         },
@@ -4302,6 +6477,9 @@
         },
         {
           "name": "Kolophon",
+          "aliases": [
+            "Kolofon"
+          ],
           "tier": "dipavi"
         },
         {
@@ -4429,13 +6607,17 @@
         },
         {
           "name": "Amorion",
+          "aliases": [
+            "Amorium"
+          ],
           "tier": "dipavi"
         },
         {
           "name": "Pisidia Antiocheia",
           "aliases": [
             "Antiocheia",
-            "Yalvaç Antik Kenti"
+            "Yalvaç Antik Kenti",
+            "Antiochia Caesaria"
           ],
           "tier": "nadir"
         },
@@ -4503,7 +6685,8 @@
         {
           "name": "Antiokheia",
           "aliases": [
-            "Antakya"
+            "Antakya",
+            "Antiochia ad Orontem"
           ],
           "tier": "nadir"
         },
@@ -4521,6 +6704,9 @@
         },
         {
           "name": "Arsameia",
+          "aliases": [
+            "Arsemia"
+          ],
           "tier": "dipavi"
         },
         {
@@ -4579,6 +6765,10 @@
         },
         {
           "name": "Komana",
+          "aliases": [
+            "Comona",
+            "Komana Pontiki"
+          ],
           "tier": "dipavi"
         },
         {
@@ -4616,7 +6806,9 @@
           "name": "Kaya Köyü",
           "aliases": [
             "Karmylassos",
-            "Kayaköy"
+            "Kayaköy",
+            "Lebessos",
+            "Leivissi"
           ],
           "tier": "nadir"
         },
@@ -4719,6 +6911,9 @@
         },
         {
           "name": "Tripolis",
+          "aliases": [
+            "Tripolis ad Meaendrum"
+          ],
           "tier": "dipavi"
         },
         {
@@ -4758,6 +6953,9 @@
         },
         {
           "name": "Thyateira",
+          "aliases": [
+            "Thiatira"
+          ],
           "tier": "dipavi"
         },
         {
@@ -4766,6 +6964,4851 @@
         },
         {
           "name": "Hierokaisareia",
+          "aliases": [
+            "Hierocaesarea"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Agora",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erythras",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hieropolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karyanda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kibira",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Komama",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Konana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lageina",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Myrika",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Olimos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Panion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pedaia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pidasa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abarnis",
+          "aliases": [
+            "Abarnias"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abbassos",
+          "aliases": [
+            "Ambason"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abidos",
+          "aliases": [
+            "Abydos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abonuteikhos",
+          "aliases": [
+            "Abonuteihos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abouadeineita",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abrostola",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Achaiion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Acharaka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Achaion Limen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Achilleion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ad Statuas",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adrasteia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Adrasus",
+          "aliases": [
+            "Balabolu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aegae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aegialus",
+          "aliases": [
+            "Aigialus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aeginetes",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aegospotami",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Agatheira",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Agrae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alalah",
+          "aliases": [
+            "Aççana Höyük"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Aianteion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aiginetes",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ainos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Airai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akalissus",
+          "aliases": [
+            "Acalissus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akarassus",
+          "aliases": [
+            "Acarassus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akhyraous",
+          "aliases": [
+            "Esseron",
+            "Sycheron",
+            "Vallis Ascaratana"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Akmonya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aktopraklık Höyüğü",
+          "aliases": [
+            "Aktopraklık Mevkii",
+            "Akçaları Sırtı Höyüğü"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alakilise",
+          "aliases": [
+            "Cebrail Kilisesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alazia",
+          "aliases": [
+            "Alazonia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alişar Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alkaran",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Allianoi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Almura",
+          "aliases": [
+            "Almoura"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aloanda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alopeconnesus",
+          "aliases": [
+            "Alopekonnesos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Altın Tepe Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amblada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amelas",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ammoi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amnista",
+          "aliases": [
+            "Amnistos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amycus",
+          "aliases": [
+            "Amykos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Amynanda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anabura",
+          "aliases": [
+            "Anaboura"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anadynata",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anaplous",
+          "aliases": [
+            "Promotou"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anaua",
+          "aliases": [
+            "Sanaos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anchiale",
+          "aliases": [
+            "Karaduvar"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ancon",
+          "aliases": [
+            "Ankon"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ancyra",
+          "aliases": [
+            "Ancyra Abasitis",
+            "Ancyranus",
+            "Angora",
+            "Ankara",
+            "Ankyra",
+            "Engürü"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Andabalis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Andeda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anineta",
+          "aliases": [
+            "Anineton",
+            "Aninetum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anisa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Annaea",
+          "aliases": [
+            "Kadıkalesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anniaca",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ano Kotradis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anticinolis",
+          "aliases": [
+            "Anticimolis",
+            "Antikimolis",
+            "Antikinolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antigonia",
+          "aliases": [
+            "Antigonea",
+            "Antigoneia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antiochia ad Cragum",
+          "aliases": [
+            "Antioheia tu Kragu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antiochia ad Maeandrum",
+          "aliases": [
+            "Menderes üzerindeki Antiokheia",
+            "Pythopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antiochia ad Pyramum",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antiochia ad Taurum",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antiochia Lamotis",
+          "aliases": [
+            "Antioheia Lamotis",
+            "veya"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Antoniopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anzoulada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apamea",
+          "aliases": [
+            "Apameia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apamea Myrlea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apameia Kibotos",
+          "aliases": [
+            "Kibotos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apollonia Ad Rhyndacum",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apollonia Salbaces",
+          "aliases": [
+            "Apollonia Salbakes",
+            "Medet Höyüğü"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apollonos Hieron",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Appia",
+          "aliases": [
+            "Abya"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Appolena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apros",
+          "aliases": [
+            "Apri",
+            "Aprus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apsoda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aquae saravenae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arabissus",
+          "aliases": [
+            "Arabissos",
+            "Tripotamos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aragokome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aralla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Araplus",
+          "aliases": [
+            "Araplos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Araptepe Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arasaxa",
+          "aliases": [
+            "Arassaxa",
+            "Arathia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Araukome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Araxa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arbeila",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arcadiopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Archalla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ardistama",
+          "aliases": [
+            "Arisama",
+            "Arissama"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Argiza",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Argyria",
+          "aliases": [
+            "Argyra"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Argyronion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ariaramneia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ariarathia",
+          "aliases": [
+            "Ariaratheia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arilla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arima",
+          "aliases": [
+            "Krine"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arisba",
+          "aliases": [
+            "Arisbe"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Armaxa",
+          "aliases": [
+            "Armaza"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Armene",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arnabanda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arneai",
+          "aliases": [
+            "Arneae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aroma",
+          "aliases": [
+            "Aromeus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arsada",
+          "aliases": [
+            "Arsadus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arsamosata",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arsinoe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Artace",
+          "aliases": [
+            "Artake"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Artanada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Artanes",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Artaiouteichos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Artiknos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arvalya Höyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Arymaxa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aspaneus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aspenzinsos",
+          "aliases": [
+            "Asbuzu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Assesos",
+          "aliases": [
+            "Assesus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Astakos",
+          "aliases": [
+            "Astacus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Asteria",
+          "aliases": [
+            "Nesoulion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Astra",
+          "aliases": [
+            "Adrasos",
+            "Astaros",
+            "Astros"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Astragon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Astyra",
+          "aliases": [
+            "Andeira",
+            "Astyron",
+            "Astyrum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Athyras",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Astyria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aşıklı Höyük",
+          "tier": "nadir"
+        },
+        {
+          "name": "Atarneus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Atarneus sub Pitanem",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Atenia",
+          "aliases": [
+            "Atenoa",
+            "Atmenia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Athena",
+          "aliases": [
+            "Athenae",
+            "Athenai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Attea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Augai",
+          "aliases": [
+            "Augae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Augusta",
+          "aliases": [
+            "Thebae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Augustopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aulae",
+          "aliases": [
+            "Aulai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aunesis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aurelia Neapolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aureliane",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aureliopolis",
+          "aliases": [
+            "Tmolus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aurokra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aya Tekla",
+          "aliases": [
+            "Aya Tekla Yeraltı Kilisesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ayasuluk Tepesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bagis",
+          "aliases": [
+            "Bage",
+            "Bageis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bakla Tepe Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balbissa",
+          "aliases": [
+            "Balîsa",
+            "Valisa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Balgatia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ballı Dağ Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Baradendromia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Barate",
+          "aliases": [
+            "Barata",
+            "Baratta"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bargasa",
+          "aliases": [
+            "Pargasa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Baris",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Basilica Therma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Basilinopolis",
+          "aliases": [
+            "Basilinoupolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bathonea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bathys Limen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bathys Rhyax",
+          "aliases": [
+            "Krya Pege"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Belbaşı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Belevi Anıt Mezarı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beodizo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Besbikos",
+          "aliases": [
+            "Kalolimnos",
+            "İmralı",
+            "İmralı adası"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bergule",
+          "aliases": [
+            "Arcadiupolis",
+            "Arkadioupolis",
+            "Bergoule",
+            "Bergoulion",
+            "Bergula",
+            "Bergulae",
+            "Bergulium",
+            "Virgulae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Berissa",
+          "aliases": [
+            "Baulus",
+            "Berisa",
+            "Bolus",
+            "Verisa",
+            "Verissa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beudos",
+          "aliases": [
+            "Beudos Vetus",
+            "Palaion Beudos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Beycesultan",
+          "tier": "nadir"
+        },
+        {
+          "name": "Binbirkilise",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bindaios",
+          "aliases": [
+            "Binda"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bintepeler",
+          "aliases": [
+            "Bin Tepeler",
+            "Bintepe tümülüs mezarları"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Birgena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Birytis",
+          "aliases": [
+            "Berythis",
+            "Berytis",
+            "Biritis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bisanthe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bitenas",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bithias",
+          "aliases": [
+            "Amopolos",
+            "Bytharia",
+            "Bythias"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bithynium",
+          "aliases": [
+            "Bithynion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Blakernai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Blucium",
+          "aliases": [
+            "Bloukion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bolos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bonita",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bonitai",
+          "aliases": [
+            "Boneita"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boradion",
+          "aliases": [
+            "Boraidion",
+            "Borradion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Borissos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boukolion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Boutheia",
+          "aliases": [
+            "Bouthia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Briula",
+          "aliases": [
+            "Brioula"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Brunca",
+          "aliases": [
+            "Brunga",
+            "Brunka"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bruzus",
+          "aliases": [
+            "Brouzos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Burtudizon",
+          "aliases": [
+            "Burdidizo",
+            "Burtizo"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büklükale",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bybassios",
+          "aliases": [
+            "Bubassos",
+            "Bubassus",
+            "Bybassos",
+            "Bybassus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Byzapena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cabassus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Caenophrurium",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Caesarea",
+          "aliases": [
+            "Kayseri"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cafer Höyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cales",
+          "aliases": [
+            "Kales"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Callistratia",
+          "aliases": [
+            "Kallistratia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Callum",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Calpe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Campae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Carambis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Carissa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Carus Vicus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Castabus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cedrae",
+          "aliases": [
+            "Kedrai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cenon Gallicanon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ceramus",
+          "aliases": [
+            "Keramos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cerasus",
+          "aliases": [
+            "Kerasous"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cestrus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chadisia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chalcaea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Charadros",
+          "aliases": [
+            "Charadrus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Charax",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Charmidea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chelae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Choma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Choria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Choiragria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chrysaoris",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Chytrium",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cindye",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cinolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Citharizon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Clannuda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Claudiopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Coba Höyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Colla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Colonae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Colonia",
+          "aliases": [
+            "Koloneia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Colybrassus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Comitanassus",
+          "aliases": [
+            "Comitanasso"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Congustus",
+          "aliases": [
+            "Kongoustos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Conium",
+          "aliases": [
+            "Cone",
+            "Conna",
+            "Conni",
+            "Demetrioupolis",
+            "Kone",
+            "Konna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Coracesium",
+          "aliases": [
+            "Alanya",
+            "Kalonoros",
+            "Korakesion",
+            "Kydai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Coralla",
+          "aliases": [
+            "Koralla"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cordyle",
+          "aliases": [
+            "Kordyle"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Corna",
+          "aliases": [
+            "Elfetirli",
+            "Korna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Corniaspa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Corycium Antrum",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Corydella",
+          "aliases": [
+            "Corydala",
+            "Korydalla"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cotenna",
+          "aliases": [
+            "Kotaina",
+            "Kotenna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cremaste",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Crenides",
+          "aliases": [
+            "Cranides",
+            "Kranides",
+            "Krenides"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Crithote",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cromen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cromna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cybistra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cyinda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cypasis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cyptasia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cytorus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çatıören",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çayönü",
+          "tier": "nadir"
+        },
+        {
+          "name": "Çimpe Kalesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çukuriçi Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dabanas",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dadastana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dadima",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dadokome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Daedala",
+          "aliases": [
+            "Daidala"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dakibyza",
+          "aliases": [
+            "Dacibyza",
+            "Dacibyze",
+            "Dakibyze"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Daldis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dalisandos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dalisandus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Damalis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Damasei",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Daphne Mainomene",
+          "aliases": [
+            "Nymphaeum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Daphnus",
+          "aliases": [
+            "Dafnus",
+            "Daphnous"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dardanos",
+          "aliases": [
+            "Dardanum",
+            "Dardanus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dareioukome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dasmenda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dedecik-Heybelitepe Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Değle",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dekaton",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Delkos",
+          "aliases": [
+            "Delcus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Delphin",
+          "aliases": [
+            "Karandas"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Demirciören",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Deris",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Desa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Diacopa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dias",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dideiphyta",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Digda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dimetoka",
+          "aliases": [
+            "Didymateiche",
+            "Didymon Teichos",
+            "Didymoteikhos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Diocaesarea",
+          "aliases": [
+            "Anazarba"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dioclea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Diolkides",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dionysiopolis",
+          "aliases": [
+            "Dionysopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dioshieron",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dioskome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dokimeion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dometiopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Domuztepe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Domuztepe Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doroukome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Drabos",
+          "aliases": [
+            "Drabus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Drizipara",
+          "aliases": [
+            "Drixiparos",
+            "Drizeparos",
+            "Mesene",
+            "Misili"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ecdaumava",
+          "aliases": [
+            "Egdava",
+            "Ekdaumaua",
+            "Ekdavmava",
+            "Gdanmaa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ecobriga",
+          "aliases": [
+            "Eccopriga",
+            "Ecobrogis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eibeos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eiokome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eirakla",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elaeus",
+          "aliases": [
+            "Elaios",
+            "Elaious"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elaea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elaia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elbessos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Elekosmioi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eluza",
+          "aliases": [
+            "Iluza"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Embaton",
+          "aliases": [
+            "Embata",
+            "Embatum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Embolos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Emirzeli",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Emoddi",
+          "aliases": [
+            "Pereudos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Endeira",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erae",
+          "aliases": [
+            "Erai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ergasteria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ergobrotis",
+          "aliases": [
+            "Ergobroteos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eribolum",
+          "aliases": [
+            "Eriboia",
+            "Eribolon",
+            "Eribolos",
+            "Eribolus",
+            "Eribulo",
+            "Hyribolum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erine",
+          "aliases": [
+            "Erines"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erythini",
+          "aliases": [
+            "Erythinoi",
+            "Erythrini",
+            "Erythrinoi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ersele Höyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ersele Yeraltı Şehri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erymna",
+          "aliases": [
+            "Orymna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Etenna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Etsyena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euaissa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euaza",
+          "aliases": [
+            "Augaza",
+            "Eugaza"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euchaita",
+          "aliases": [
+            "Avhat",
+            "Avkat"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eudocia",
+          "aliases": [
+            "Anydros",
+            "Eudocias",
+            "Eudokias",
+            "Eudoxias"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eudoksias",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euhippe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eukarpia",
+          "aliases": [
+            "Eucarpia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eulepa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eumania",
+          "aliases": [
+            "Eumeneia",
+            "Eumenia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euthenna",
+          "aliases": [
+            "Euthena",
+            "Euthenae",
+            "Euthenai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eusene",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Euxine",
+          "aliases": [
+            "Öksin"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Evpatorya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Faustinopolis",
+          "aliases": [
+            "Colonia Faustinopolis",
+            "Halala"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Filadelfiya",
+          "aliases": [
+            "Philadelphia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Flaviopolis",
+          "aliases": [
+            "Flavias",
+            "Phlaouiopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gadilon",
+          "aliases": [
+            "Gazelon",
+            "Helega"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gagae",
+          "aliases": [
+            "Gagai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gambrion",
+          "aliases": [
+            "Cambre",
+            "Gambreion",
+            "Gambreium",
+            "Gambrium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gargara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Garius",
+          "aliases": [
+            "Garios"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gaziura",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Garzoubanthon",
+          "aliases": [
+            "Orgibate"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gentinos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gergis",
+          "aliases": [
+            "Gergithes",
+            "Kerge"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gergitha",
+          "aliases": [
+            "Gergetha",
+            "Gergina",
+            "Gergithion",
+            "Gergithium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Germa",
+          "aliases": [
+            "Germokoloneia",
+            "Hiera Germa",
+            "Hiera Germe",
+            "Myriangeli"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Germanicia",
+          "aliases": [
+            "Caesarea Germanicia",
+            "Germanikeia",
+            "Kahramanmaraş",
+            "Maraş",
+            "Markasi",
+            "Marqas"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Germanicopolis",
+          "aliases": [
+            "Booscoete",
+            "Caesarea ad Bithynia",
+            "Germanikopolis",
+            "Helgas",
+            "Helge"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gerriadai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Glauke",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gorbeus",
+          "aliases": [
+            "Korbeous"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gordos",
+          "aliases": [
+            "Gordus",
+            "Iulia Gordos",
+            "Julia Gordos",
+            "Porotta"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gozalena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göktepe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gözlükule Höyüğü",
+          "aliases": [
+            "Gözlükule"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacılar Höyük",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hadriani ad Olympum",
+          "aliases": [
+            "Hadriani",
+            "Hadrianoi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hadriania",
+          "aliases": [
+            "Hadrianeia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hadrianotherae",
+          "aliases": [
+            "Hadrianoutherai",
+            "Hadrianutherae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halae",
+          "aliases": [
+            "Alae",
+            "Alai",
+            "Halai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halisarna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hallan Çemi Höyüğü",
+          "aliases": [
+            "Hallan Çemi Tepesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halone",
+          "aliases": [
+            "Aloni",
+            "Alonisos",
+            "Alonya",
+            "Aulonia",
+            "Haloni",
+            "Paşalimanı",
+            "Paşalimanı Adası"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hamaxia",
+          "aliases": [
+            "Hemaksia",
+            "Amaxian",
+            "Anaxion",
+            "Anaxium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hamaxitos",
+          "aliases": [
+            "Hamaxitus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Harpagion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Harpasa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Harput",
+          "tier": "nadir"
+        },
+        {
+          "name": "Hebdomon",
+          "aliases": [
+            "Bakırköy",
+            "Makriköy",
+            "Makrohori"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Helenopolis",
+          "aliases": [
+            "Drepana",
+            "Drepanon"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Helos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Herakleia Kibistra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Herakleia Pontiki",
+          "aliases": [
+            "Pontoheraclea"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Heracleium",
+          "aliases": [
+            "Herakleios akra",
+            "Herakleous Akron",
+            "Lamyron"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Heraion-Teikhos",
+          "aliases": [
+            "Ereon",
+            "Heraion Teikhos",
+            "Hiereum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hermaion",
+          "aliases": [
+            "Hermaeum",
+            "Hermoton"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hermonassa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hermocapelia",
+          "aliases": [
+            "Hermokapeleia",
+            "Thyessos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Herpha",
+          "aliases": [
+            "Erpa",
+            "Erpha",
+            "Herpa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hıdırlı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hieria",
+          "aliases": [
+            "Heraeum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hierion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hieron Oros",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hieropotamon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hippoukome",
+          "aliases": [
+            "Hippokome",
+            "Hippucome"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Holmi",
+          "aliases": [
+            "Hermia",
+            "Holmia",
+            "Holmoi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Homadena",
+          "aliases": [
+            "Homa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Homana",
+          "aliases": [
+            "Homona",
+            "Homonanda"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hrisopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hüseyindede Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hyia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hydai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hydas",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hyde",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hydissus",
+          "aliases": [
+            "Hydisos",
+            "Hydissa",
+            "Hydissos",
+            "Hydisus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hygassos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hyllarima",
+          "aliases": [
+            "Hiyllarima"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hypaipa",
+          "aliases": [
+            "Hypaepa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hypokremnos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hyrkanis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hyssus",
+          "aliases": [
+            "Hyssi portus",
+            "Hyssos",
+            "Psoron Limen",
+            "Susarmia",
+            "Susurmaina"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Iasonion",
+          "aliases": [
+            "Daphne"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Idrias",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Idryos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ilıcapınar Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ilıpınar Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ilistra",
+          "aliases": [
+            "İlistra"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Imbriogion",
+          "aliases": [
+            "Imbrioga"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ioniapolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Iotape",
+          "aliases": [
+            "Aytap",
+            "Jotape",
+            "İotapa",
+            "İotape"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ioudda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Isauria Nova",
+          "aliases": [
+            "Leontopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Isaura Palaia",
+          "aliases": [
+            "İsauropolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Isba",
+          "aliases": [
+            "İsba"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ischopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Istlada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İaza",
+          "aliases": [
+            "Iaza"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İbora",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İde",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İdebissos",
+          "aliases": [
+            "Edebessos",
+            "Edebessus",
+            "İdebessiois",
+            "İdebessos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İdyma",
+          "aliases": [
+            "İdymos",
+            "İdymus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İdyros",
+          "aliases": [
+            "Idyros"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İlieon Kome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İkizari",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İsinda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İskila",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İskome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İpsos",
+          "aliases": [
+            "İpsous"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İrenopolis",
+          "aliases": [
+            "Eirenopolis",
+            "Eirenoupolis",
+            "Neronias"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İvriz",
+          "tier": "nadir"
+        },
+        {
+          "name": "Juliopolis Nekropolü",
+          "aliases": [
+            "Basilium-Basileion",
+            "Gordiou kome",
+            "Juliopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Juliosebaste",
+          "aliases": [
+            "Heliosebaste",
+            "Iuliosebaste"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Justinianopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaberia",
+          "aliases": [
+            "Cabira",
+            "Diospolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kabia",
+          "aliases": [
+            "Kabaia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadoi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadrema",
+          "aliases": [
+            "Cadrema"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kadyie",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kahintepe",
+          "aliases": [
+            "Kahin Tepe"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaira",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalabantia",
+          "aliases": [
+            "Kalabatia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalamos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalanthia",
+          "aliases": [
+            "Kalanda"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalasyrta",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kale Peuke",
+          "aliases": [
+            "Kale Pauke"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalelibelen",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kallimache",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kallipolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaloe",
+          "aliases": [
+            "Caloe",
+            "Kalloe",
+            "Kalose",
+            "Keloue",
+            "Kolone"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalos Agros",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kalynda",
+          "aliases": [
+            "Calynda"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kamacha",
+          "aliases": [
+            "Camacha",
+            "Kamaşa",
+            "Kamaşe",
+            "Kamaşum",
+            "Kamaşus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaman Kalehöyük",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kampos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kamulianai",
+          "aliases": [
+            "Camulia",
+            "Camuliana",
+            "Iustinianoupolis Nova",
+            "Kamouliai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kandara",
+          "aliases": [
+            "Candara"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kandyba",
+          "aliases": [
+            "Candyba"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kane",
+          "aliases": [
+            "Canae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kanopos",
+          "aliases": [
+            "Canopus",
+            "Kanopus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kanotala",
+          "aliases": [
+            "Genedala"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karallia",
+          "aliases": [
+            "Carallia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karakabaklı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karbala",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kardiya",
+          "aliases": [
+            "Cardia",
+            "Kardia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karene",
+          "aliases": [
+            "Carene",
+            "Carine",
+            "Karine"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karkabo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karkamış",
+          "aliases": [
+            "Kargamiş",
+            "Kargamış",
+            "Karkemiş"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Karkathiokerta",
+          "aliases": [
+            "Artagigarta",
+            "Baras",
+            "Basileon Phrourion",
+            "İngila"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karura",
+          "aliases": [
+            "Carura",
+            "Karoura"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karussa",
+          "aliases": [
+            "Carusa",
+            "Carussa",
+            "Karusa",
+            "Polichnion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karza",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kasara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kassa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kastellon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kasystes",
+          "aliases": [
+            "Casystes",
+            "Cissous",
+            "Corycus",
+            "Cyssus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Katapaspanas",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaualena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kaymakçı Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kebrene",
+          "aliases": [
+            "Kebren",
+            "Kebrini",
+            "Kibrini"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keissia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kelainai",
+          "aliases": [
+            "Celaenae"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kelbessos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kelesa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kenchreai",
+          "aliases": [
+            "Cenchreae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kendema",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kepos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keraia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keraitae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kerasai",
+          "aliases": [
+            "Careseae",
+            "Carseae",
+            "Kareseai",
+            "Karseai",
+            "Karseis",
+            "Kerateis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Keretapa",
+          "aliases": [
+            "Ceretapa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kestros",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Khalketor",
+          "aliases": [
+            "Chalcetor"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Khrysa",
+          "aliases": [
+            "Chrysa",
+            "Chryse",
+            "Göztepe Höyüğü"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kidrama",
+          "aliases": [
+            "Cidramus",
+            "Kidramos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kilaraza",
+          "aliases": [
+            "Kilarazos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kildara",
+          "aliases": [
+            "Killara"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kilistra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kimiatane",
+          "aliases": [
+            "Cimiata",
+            "Kimiata"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kimista",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kindyria",
+          "aliases": [
+            "Kindiras",
+            "Kindiria"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kinna",
+          "aliases": [
+            "Cinna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kios",
+          "aliases": [
+            "Cius",
+            "Prusias ad Mare"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kiphisos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kirkota",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kiskissos",
+          "aliases": [
+            "Ciscissus",
+            "Kisge",
+            "Kiska",
+            "Kiske",
+            "Kiskin",
+            "Kiskisos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kissa",
+          "aliases": [
+            "Cissa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kisthene",
+          "aliases": [
+            "Cisthene"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kitanaura",
+          "aliases": [
+            "Kithanaura"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kizoura",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Klaneos",
+          "aliases": [
+            "Claneus",
+            "Klaneous"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kleimaka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kleitai",
+          "aliases": [
+            "Clitae"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kleros Politike",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kobara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kobrys",
+          "aliases": [
+            "Cobrys"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koddinou Petra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kodroula",
+          "aliases": [
+            "Kodrula"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kodylessos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koila",
+          "aliases": [
+            "Kilye"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kokylion",
+          "aliases": [
+            "Cocylium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kolbasa",
+          "aliases": [
+            "Colbasa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kolonai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koloussa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Komba",
+          "aliases": [
+            "Comba"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Konstantina",
+          "aliases": [
+            "Constantia",
+            "Constantina",
+            "Konstantia",
+            "Maximianopolis",
+            "Nikephorion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koraia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Korakoe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Korama",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Korasion",
+          "aliases": [
+            "Kalon Korakesion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koresa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Korma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koron",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koropassos",
+          "aliases": [
+            "Adopissus",
+            "Coropassus",
+            "Coropissus",
+            "Koropissos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koryphantis",
+          "aliases": [
+            "Coryphantis",
+            "Coryphas",
+            "Koryphas"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kosilaos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koskinia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kouara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Koubaita",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Krateia",
+          "aliases": [
+            "Crateia",
+            "Cratia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kressa",
+          "aliases": [
+            "Cressa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kretopolis",
+          "aliases": [
+            "Cretopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Krya",
+          "aliases": [
+            "Carya",
+            "Crya",
+            "Crya fugitivorum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuşşara",
+          "aliases": [
+            "Kussara"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kybeleia",
+          "aliases": [
+            "Cybeleia",
+            "Cybellia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kyllandos",
+          "aliases": [
+            "Cyllandus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kyllene",
+          "aliases": [
+            "Ascanius Portus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kymnissa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kynosarion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kyparodes",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kypra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kypsela",
+          "aliases": [
+            "Cypsela",
+            "Kipsela",
+            "İpsala"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kys",
+          "aliases": [
+            "Kanebion",
+            "Palaiapolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kyzistra",
+          "aliases": [
+            "Cyzistra",
+            "Kizistra"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Laertes",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lagbe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lalandos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lamatorma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lamponeia",
+          "aliases": [
+            "Lamponia",
+            "Lamponion",
+            "Lamponium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lampsakos",
+          "tier": "nadir"
+        },
+        {
+          "name": "Lamus",
+          "aliases": [
+            "Lamos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lamyana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lankena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Laodicea Combusta",
+          "aliases": [
+            "Claudiolaodicea",
+            "Laodicea"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Laodikeia Pontika",
+          "aliases": [
+            "Ladik"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Laroumada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Larymna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lasnedda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lasthenes",
+          "aliases": [
+            "Leosthenion",
+            "Sosthenion",
+            "Stenia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lauzados",
+          "aliases": [
+            "Lauzadeai",
+            "Lauzadus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Legeita",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Leimon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Leptoia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Leukai",
+          "aliases": [
+            "Leuce"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Leukophrys",
+          "aliases": [
+            "Leucophrys"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Liada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Libiopolis",
+          "aliases": [
+            "Liviopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Libum",
+          "aliases": [
+            "Libon"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Libyssa",
+          "aliases": [
+            "Libysa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lillium",
+          "aliases": [
+            "Lilaeus",
+            "Lilaios",
+            "Lileon",
+            "Lileum",
+            "Lilion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Limantepe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Limenia",
+          "aliases": [
+            "Limnopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Limnae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Limnai",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Linus",
+          "aliases": [
+            "Linon",
+            "Linos",
+            "Linum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lissai",
+          "aliases": [
+            "Lissa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lobolda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lopadion",
+          "aliases": [
+            "Lupadium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Loryma",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lunda",
+          "aliases": [
+            "Lounda"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lycae",
+          "aliases": [
+            "Likyae",
+            "Lykai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lydae",
+          "aliases": [
+            "Clydae",
+            "Klydai",
+            "Lydai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lyrnai",
+          "aliases": [
+            "Lyrna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lysimachea",
+          "aliases": [
+            "Lysimacheia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lysimachia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lysinia",
+          "aliases": [
+            "Lysenara",
+            "Lysinoe"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mabolla",
+          "aliases": [
+            "Mobolla"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madnasa",
+          "aliases": [
+            "Medmasa",
+            "Medmasos",
+            "Medmasus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Madytus",
+          "aliases": [
+            "Madytos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Magarsa",
+          "aliases": [
+            "Magarsos",
+            "Megarsos",
+            "Megarsus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Magastara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Magydos",
+          "aliases": [
+            "Magydus",
+            "Mygdale"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malandasa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maiandropolis",
+          "aliases": [
+            "Maeandropolis",
+            "Maeandrus",
+            "Maiandros",
+            "Maiandroupolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maiboza",
+          "aliases": [
+            "Iulia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maionia",
+          "aliases": [
+            "Maeonia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malene",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mallus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Malus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mamure Kalesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Manava",
+          "aliases": [
+            "Manaua"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mandane",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mantineion",
+          "aliases": [
+            "Mantineon"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maratesium",
+          "aliases": [
+            "Marathesion",
+            "Marathesium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Marpessos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mastaura",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maşat Höyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Matiate",
+          "aliases": [
+            "Midyat Yeraltı Şehri"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meiros",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meiros Megale",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melampagos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melanippe",
+          "aliases": [
+            "Melanippion",
+            "Melanippium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meloe",
+          "aliases": [
+            "Meloi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Melukome",
+          "aliases": [
+            "Meloukome"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Meriana",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Metroon",
+          "aliases": [
+            "Aulia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mezgitkale",
+          "aliases": [
+            "Korkusuz Kral Mezarı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Midaeium",
+          "aliases": [
+            "Midaeion",
+            "Midaion",
+            "Midaium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Miletopolis",
+          "aliases": [
+            "Miletoupolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Misis",
+          "aliases": [
+            "Mopsuestia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mistea",
+          "aliases": [
+            "Claudiocaesarea",
+            "Misthia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mnara",
+          "aliases": [
+            "Marmara"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mnizos",
+          "aliases": [
+            "Minizos",
+            "Minizus",
+            "Mizagus",
+            "Mnizus",
+            "Rhegemnezos",
+            "Rhegemnezus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Moatra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mocasura",
+          "aliases": [
+            "Mokasura"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mochadion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Modrene",
+          "aliases": [
+            "Modra"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mokata",
+          "aliases": [
+            "Mugada"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mokolda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mopsu Krene",
+          "aliases": [
+            "Mansverine",
+            "Mapsoukrenai",
+            "Mopsoukrene",
+            "Mopsucrene",
+            "Namsucrone"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Morka",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Moron Hydor",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Morzapena",
+          "aliases": [
+            "Morzapenon"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mossyna",
+          "aliases": [
+            "Mosyna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mossynea",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mostene",
+          "aliases": [
+            "Mosteni",
+            "Mostenoi",
+            "Mostina",
+            "Moustene",
+            "Mustene"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Motella",
+          "aliases": [
+            "Pulcherianopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Moukaporis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Moumoustra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mourisa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Moutalaske",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Musbanda",
+          "aliases": [
+            "Mousbada",
+            "Mousbanda",
+            "Muzvadı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mylae",
+          "aliases": [
+            "Mylai",
+            "Mylas",
+            "Myle"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mylios",
+          "aliases": [
+            "Milias",
+            "Milyos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Myloukome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Myriandos",
+          "aliases": [
+            "Myriandrus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Myrileion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Myus",
+          "aliases": [
+            "Myes",
+            "Myos",
+            "Myous"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nagidos",
+          "aliases": [
+            "Paşabeleni"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nais",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nakoleia",
+          "aliases": [
+            "Nakolaion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nakrasa",
+          "aliases": [
+            "Akrasa",
+            "Akrasos",
+            "İlyaslar Akrasos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Naksia",
+          "aliases": [
+            "Naxia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Narco",
+          "aliases": [
+            "Narcum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nasos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nassete",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nausimahion",
+          "aliases": [
+            "Nausimachion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Naulochon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nauloi",
+          "aliases": [
+            "Mylome",
+            "Naula"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Naulokhos",
+          "aliases": [
+            "Naulochos",
+            "Naulochum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nausikleia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Naustathmus",
+          "aliases": [
+            "Naustathmos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neandreia",
+          "aliases": [
+            "Neandrion",
+            "Neandrium",
+            "Neandros",
+            "Neandrus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neapolis",
+          "aliases": [
+            "Heraclea",
+            "Karyanda Neapolis",
+            "Komarodes"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neapolis, Pisidya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neokaisareia",
+          "aliases": [
+            "Caberia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neoklaudiopolis",
+          "aliases": [
+            "Andrapa",
+            "Phazimon",
+            "Teokliopolis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Neonteichos",
+          "aliases": [
+            "Neon Teichos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nephelis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nerik",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nerola",
+          "aliases": [
+            "Nerolenos",
+            "Norela"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nevali Çori",
+          "tier": "nadir"
+        },
+        {
+          "name": "Nikopolis",
+          "aliases": [
+            "Armenya Nikopolisi",
+            "Nicopolis",
+            "Nicopolis ad Issum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nisa",
+          "aliases": [
+            "Neisa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nisyra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nitazi",
+          "aliases": [
+            "Nitalis",
+            "Nitazo"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nora",
+          "aliases": [
+            "Neroassos",
+            "Neroassus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nymphaion",
+          "aliases": [
+            "Nif"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nyssa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ochras",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Odogra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Odon",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oksinas",
+          "aliases": [
+            "Oxinas"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oktapolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Olaeis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Olbasa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Olbia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Olosada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Onobara",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ontoraita",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ophis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ophryneion",
+          "aliases": [
+            "Ophrynium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orestias",
+          "aliases": [
+            "Odrysa",
+            "Uscudama"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orkistos",
+          "aliases": [
+            "Orcistus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orni",
+          "aliases": [
+            "Bornos",
+            "Ornoi",
+            "Ornos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Oroanna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orokenda",
+          "aliases": [
+            "Orekanda"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Orthosia",
+          "aliases": [
+            "Orthasia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ortygia",
+          "aliases": [
+            "Ortigia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ostreodes",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Otanada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Otrus",
+          "aliases": [
+            "Otrous"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ouerbe",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ozizala",
+          "aliases": [
+            "Ozzala"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Öküzlü",
+          "aliases": [
+            "Öküzlüklü"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Palaegambrion",
+          "aliases": [
+            "Palaegambium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Palaemyndos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Palaeopolis",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Panasion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Panionion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Panormos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Panormus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Papirion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Parnassos",
+          "aliases": [
+            "Parnassus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Parsada",
+          "aliases": [
+            "Parsa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Partenium",
+          "aliases": [
+            "Parthenion",
+            "Parthenium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Passala",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Passanda",
+          "aliases": [
+            "Pasada",
+            "Pasanda"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pedachtoë",
+          "aliases": [
+            "Heracleopolis",
+            "Herakleioupolis",
+            "Pedachthoe"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peion",
+          "aliases": [
+            "Adaören Kalesi",
+            "Gavur Kalesi",
+            "Peium",
+            "Peon",
+            "Sedkaşı Kalesi",
+            "Tabanlıoğlu Kalesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peltae",
+          "aliases": [
+            "Peltai"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pepuza",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Perinthos",
+          "tier": "nadir"
+        },
+        {
+          "name": "Perperene",
+          "aliases": [
+            "Parparia",
+            "Parparon",
+            "Perperena"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Perta",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Petinessus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pharax",
+          "aliases": [
+            "Faraks"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Phazemon",
+          "aliases": [
+            "Thermai Phazemoniton"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Philaea",
+          "aliases": [
+            "Palaea",
+            "Palaeae",
+            "Palaia",
+            "Palaiai",
+            "Philaia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Philocaleia",
+          "aliases": [
+            "Philocalia",
+            "Philokaleia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Phoenix",
+          "aliases": [
+            "Phoinix"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Physkos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Phyteia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pida",
+          "aliases": [
+            "Fidi",
+            "Pidae",
+            "Pidis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Piginda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pillitokome",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pimolisa",
+          "aliases": [
+            "Pimolison"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pirno",
+          "aliases": [
+            "Pyrnos",
+            "Pyrnus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pirra",
+          "aliases": [
+            "Pyrra",
+            "Pyrrha"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pisilis",
+          "aliases": [
+            "Panormus veya Panormos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pissia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pisye",
+          "aliases": [
+            "Pitye"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pithoi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pityussa",
+          "aliases": [
+            "Pityoussa",
+            "Pityusa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pladasa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Plarasa",
+          "aliases": [
+            "Plarassa"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Podalia",
+          "aliases": [
+            "Podalaea",
+            "Podalaia",
+            "Podaleia",
+            "Podallia"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polemonium",
+          "aliases": [
+            "Fatsa",
+            "Polemonion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polichna",
+          "aliases": [
+            "Polikna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polikhne",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polibotus",
+          "aliases": [
+            "Polybotos",
+            "Polybotus"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Polymedion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pontanena",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pordoselene",
+          "aliases": [
+            "Poroselene"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Posala",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Potami",
+          "aliases": [
+            "Potamoi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Prusias Ad Hypium",
+          "aliases": [
+            "Cierus",
+            "Kieros",
+            "Prusias ad Hypium"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Prymnessus",
+          "aliases": [
+            "Prymnessos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pteleon",
+          "aliases": [
+            "Pteleum"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pteria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pydnai",
+          "aliases": [
+            "Cydna",
+            "Kydna",
+            "Kydnai",
+            "Pydna"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pygela",
+          "aliases": [
+            "Phygela",
+            "Pigela"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Pyrgoi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rhosus",
+          "aliases": [
+            "Arsuz"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Salmydessus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Samuha",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saranda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sarissa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sayburç",
+          "aliases": [
+            "Sayburç Ören Yeri"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sebasteia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seleukia Lybre",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seleukia Sidera",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Selinus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Selymbria",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Serrion Teichos",
+          "aliases": [
+            "Ganos",
+            "Ganus",
+            "Serreion Teichos"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sestos",
+          "tier": "nadir"
+        },
+        {
+          "name": "Sidas",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sirkeli Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Strobilos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Syangela",
+          "aliases": [
+            "Souagela"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Syedra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Synnada",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şarhöyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tapureli",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tarpodizo",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tavium",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tell Tayinat Höyüğü",
+          "aliases": [
+            "Tell Tayinat"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Telmissus",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Termera",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Theangela",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Themiskira",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Thymbra",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Thynias",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Thyssanos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tieion",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tille Höyük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tirodiza",
+          "aliases": [
+            "Tiristasis"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tipaso",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Toygar Höyük",
+          "aliases": [
+            "Toygar höyüğü"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Trebenna",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tzamandos",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Uranios",
+          "aliases": [
+            "Ouranion",
+            "Uranion"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Utsurgae",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yeşilova Höyüğü",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yumuktepe",
+          "tier": "nadir"
+        },
+        {
+          "name": "Zeleia",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zincirli Höyük",
+          "tier": "nadir"
+        },
+        {
+          "name": "Ziyaret Tepe Höyüğü",
           "tier": "dipavi"
         }
       ]
@@ -5679,6 +12722,9 @@
         },
         {
           "name": "Juba",
+          "aliases": [
+            "Cuba"
+          ],
           "tier": "nadir"
         },
         {
@@ -5871,6 +12917,9 @@
         },
         {
           "name": "Nuku'alofa",
+          "aliases": [
+            "Nukualofa"
+          ],
           "tier": "dipavi"
         },
         {
@@ -5907,6 +12956,65 @@
         },
         {
           "name": "Funafuti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ciudad de la Paz",
+          "aliases": [
+            "Oyala"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cotonou",
+          "aliases": [
+            "Kotonu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bujumbura",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Abidjan",
+          "aliases": [
+            "Abican"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Lahey",
+          "aliases": [
+            "Den Haag",
+            "The Hague"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Putrajaya",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Darüsselam",
+          "aliases": [
+            "Dar es Salaam"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Valparaíso",
+          "aliases": [
+            "Valparaiso"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cetinje",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aden",
           "tier": "dipavi"
         }
       ]
@@ -10252,7 +17360,8 @@
           "aliases": [
             "Termessos Milli Parkı",
             "Güllük Dağı",
-            "Termessos"
+            "Termessos",
+            "Güllük Dağı Milli Parkı"
           ],
           "tier": "nadir"
         },
@@ -10326,7 +17435,8 @@
         {
           "name": "Cilo ve Sat Dağları Milli Parkı",
           "aliases": [
-            "Cilo Sat"
+            "Cilo Sat",
+            "Hakkari Cilo ve Sat Dağları Milli Parkı"
           ],
           "tier": "dipavi"
         },
@@ -10454,6 +17564,20 @@
           "name": "Tek Tek Dağları Milli Parkı",
           "aliases": [
             "Tek Tek Dağları"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nemrut Kalderası Milli Parkı",
+          "aliases": [
+            "Nemrut Kalderası"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yumurtalık Lagünü Milli Parkı",
+          "aliases": [
+            "Yumurtalık Lagünü"
           ],
           "tier": "dipavi"
         }

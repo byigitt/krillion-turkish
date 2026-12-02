@@ -2785,10 +2785,22 @@
       "id": "turkiye-selale",
       "text": "Türkiye'de bir şelale söyle",
       "answers": [
-        { "name": "Karapınar Şelalesi", "tier": "dipavi" },
-        { "name": "Aktaş Şelalesi", "tier": "dipavi" },
-        { "name": "Köroğlu Şelalesi", "tier": "dipavi" },
-        { "name": "Suçatı Şelalesi", "tier": "dipavi" },
+        {
+          "name": "Karapınar Şelalesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Aktaş Şelalesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Köroğlu Şelalesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Suçatı Şelalesi",
+          "tier": "dipavi"
+        },
         {
           "name": "Düden Şelalesi",
           "aliases": [
@@ -3352,9 +3364,18 @@
       "id": "turkiye-magara",
       "text": "Türkiye'de bir mağara söyle",
       "answers": [
-        { "name": "Evren Günay Düdeni", "tier": "dipavi" },
-        { "name": "Peynirlikönü Düdeni", "tier": "dipavi" },
-        { "name": "Çukurpınar Düdeni", "tier": "dipavi" },
+        {
+          "name": "Evren Günay Düdeni",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Peynirlikönü Düdeni",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Çukurpınar Düdeni",
+          "tier": "dipavi"
+        },
         {
           "name": "Karain Mağarası",
           "tier": "plankton"
@@ -3858,19 +3879,57 @@
       "id": "turkiye-kanyon",
       "text": "Türkiye'de bir kanyon söyle",
       "answers": [
-        { "name": "Tokatlı Kanyonu", "aliases": ["Tokatlı"], "tier": "suru" },
-        { "name": "Çatak Kanyonu", "tier": "nadir" },
-        { "name": "Kızılin Kanyonu", "tier": "dipavi" },
-        { "name": "Günpınar Kanyonu", "aliases": ["Günpınar Şelalesi Kanyonu"], "tier": "dipavi" },
-        { "name": "Göksu Kanyonu", "tier": "dipavi" },
-        { "name": "Değirmendere Kanyonu", "tier": "dipavi" },
-        { "name": "Saklıkapı Kanyonu", "tier": "dipavi" },
-        { "name": "Karaleylek Kanyonu", "tier": "dipavi" },
-        { "name": "Harmankaya Kanyonu", "tier": "dipavi" },
-        { "name": "Kısık Kanyonu", "tier": "dipavi" },
+        {
+          "name": "Tokatlı Kanyonu",
+          "aliases": [
+            "Tokatlı"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Çatak Kanyonu",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kızılin Kanyonu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Günpınar Kanyonu",
+          "aliases": [
+            "Günpınar Şelalesi Kanyonu"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göksu Kanyonu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Değirmendere Kanyonu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Saklıkapı Kanyonu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karaleylek Kanyonu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Harmankaya Kanyonu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kısık Kanyonu",
+          "tier": "dipavi"
+        },
         {
           "name": "Saklıkent Kanyonu",
-          "aliases": ["Saklıkent"],
+          "aliases": [
+            "Saklıkent"
+          ],
           "tier": "plankton"
         },
         {
@@ -5306,11 +5365,26 @@
       "id": "turkiye-kaplica",
       "text": "Türkiye'de bir kaplıca ya da termal bölge söyle",
       "answers": [
-        { "name": "Ayder Kaplıcaları", "aliases": ["Ayder"], "tier": "nadir" },
-        { "name": "Karaada", "aliases": ["Bodrum Karaada"], "tier": "dipavi" },
+        {
+          "name": "Ayder Kaplıcaları",
+          "aliases": [
+            "Ayder"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Karaada",
+          "aliases": [
+            "Bodrum Karaada"
+          ],
+          "tier": "dipavi"
+        },
         {
           "name": "Pamukkale",
-          "aliases": ["Hierapolis", "Pamukkale Termal"],
+          "aliases": [
+            "Hierapolis",
+            "Pamukkale Termal"
+          ],
           "tier": "plankton"
         },
         {
@@ -5329,7 +5403,9 @@
         },
         {
           "name": "Kızılcahamam",
-          "aliases": ["Kızılcahamam Termal"],
+          "aliases": [
+            "Kızılcahamam Termal"
+          ],
           "tier": "plankton"
         },
         {
@@ -6345,6 +6421,10 @@
         },
         {
           "name": "Gebze Teknik Üniversitesi",
+          "aliases": [
+            "Gebze Yüksek Teknoloji Enstitüsü",
+            "GYTE"
+          ],
           "tier": "suru"
         },
         {
@@ -6685,6 +6765,98 @@
         },
         {
           "name": "Bursa Mudanya Üniversitesi",
+          "aliases": [
+            "Mudanya Üniversitesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alanya Üniversitesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ankara Bilim Üniversitesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ankara Medipol Üniversitesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fatih Sultan Mehmet Vakıf Üniversitesi",
+          "aliases": [
+            "Fatih Sultan Mehmet Üniversitesi",
+            "FSMVÜ"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Kahramanmaraş İstiklal Üniversitesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kütahya Sağlık Bilimleri Üniversitesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sivas Bilim ve Teknoloji Üniversitesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Trabzon Üniversitesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Türk Hava Kurumu Üniversitesi",
+          "aliases": [
+            "THK Üniversitesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Türk-Japon Bilim ve Teknoloji Üniversitesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İstanbul Gedik Üniversitesi",
+          "aliases": [
+            "Gedik Üniversitesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İstanbul Kent Üniversitesi",
+          "aliases": [
+            "Kent Üniversitesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İstanbul Sağlık ve Teknoloji Üniversitesi",
+          "aliases": [
+            "İSTÜN"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İstanbul Topkapı Üniversitesi",
+          "aliases": [
+            "Topkapı Üniversitesi"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İstanbul Yeni Yüzyıl Üniversitesi",
+          "aliases": [
+            "Yeni Yüzyıl Üniversitesi"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "İzmir Tınaztepe Üniversitesi",
+          "aliases": [
+            "Tınaztepe Üniversitesi"
+          ],
           "tier": "dipavi"
         }
       ]
@@ -7008,6 +7180,20 @@
             "Isparta Havalimanı"
           ],
           "tier": "nadir"
+        },
+        {
+          "name": "Aydın Çıldır Havalimanı",
+          "aliases": [
+            "Çıldır Havalimanı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bursa Yunuseli Havalimanı",
+          "aliases": [
+            "Yunuseli Havalimanı"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -7015,8 +7201,17 @@
       "id": "turkiye-kopru-tunel",
       "text": "Türkiye'de bir köprü ya da tünel söyle",
       "answers": [
-        { "name": "Vespasianus Titus Tüneli", "aliases": ["Titus Tüneli"], "tier": "nadir" },
-        { "name": "Eğribel Tüneli", "tier": "dipavi" },
+        {
+          "name": "Vespasianus Titus Tüneli",
+          "aliases": [
+            "Titus Tüneli"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Eğribel Tüneli",
+          "tier": "dipavi"
+        },
         {
           "name": "Boğaziçi Köprüsü",
           "aliases": [
@@ -7717,26 +7912,119 @@
       "id": "turkiye-masal",
       "text": "Bir masal ya da halk hikâyesi kahramanı söyle",
       "answers": [
-        { "name": "Sinbad", "aliases": ["Denizci Sinbad", "Sindbad"], "tier": "suru" },
-        { "name": "Şehrazat", "aliases": ["Şehrazad", "Scheherazade"], "tier": "suru" },
-        { "name": "Şehriyar", "tier": "dipavi" },
-        { "name": "Parmak Çocuk", "aliases": ["Tom Thumb"], "tier": "nadir" },
-        { "name": "Parmak Kız", "aliases": ["Thumbelina"], "tier": "dipavi" },
-        { "name": "Rumpelstiltskin", "aliases": ["Rumplestiltskin"], "tier": "dipavi" },
-        { "name": "Baba Yaga", "tier": "dipavi" },
-        { "name": "Küçük Deniz Kızı", "aliases": ["Deniz Kızı", "Ariel"], "tier": "suru" },
-        { "name": "Kurbağa Prens", "tier": "nadir" },
-        { "name": "Bremen Mızıkacıları", "tier": "nadir" },
-        { "name": "Kar Kraliçesi", "tier": "nadir" },
-        { "name": "Fareli Köyün Kavalcısı", "aliases": ["Hamelin'in Kavalcısı"], "tier": "nadir" },
-        { "name": "Güzel ve Çirkin", "tier": "suru" },
-        { "name": "Mavi Sakal", "tier": "dipavi" },
-        { "name": "Bezelye Prensesi", "aliases": ["Prenses ve Bezelye"], "tier": "dipavi" },
-        { "name": "Kurşun Asker", "aliases": ["Kararlı Kurşun Asker"], "tier": "dipavi" },
-        { "name": "Manas", "tier": "nadir" },
-        { "name": "Er Töştük", "tier": "dipavi" },
-        { "name": "Alpamış", "tier": "dipavi" },
-        { "name": "Alp Er Tunga", "aliases": ["Afrasiyab"], "tier": "nadir" },
+        {
+          "name": "Sinbad",
+          "aliases": [
+            "Denizci Sinbad",
+            "Sindbad"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Şehrazat",
+          "aliases": [
+            "Şehrazad",
+            "Scheherazade"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Şehriyar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Parmak Çocuk",
+          "aliases": [
+            "Tom Thumb"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Parmak Kız",
+          "aliases": [
+            "Thumbelina"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Rumpelstiltskin",
+          "aliases": [
+            "Rumplestiltskin"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Baba Yaga",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Küçük Deniz Kızı",
+          "aliases": [
+            "Deniz Kızı",
+            "Ariel"
+          ],
+          "tier": "suru"
+        },
+        {
+          "name": "Kurbağa Prens",
+          "tier": "nadir"
+        },
+        {
+          "name": "Bremen Mızıkacıları",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kar Kraliçesi",
+          "tier": "nadir"
+        },
+        {
+          "name": "Fareli Köyün Kavalcısı",
+          "aliases": [
+            "Hamelin'in Kavalcısı"
+          ],
+          "tier": "nadir"
+        },
+        {
+          "name": "Güzel ve Çirkin",
+          "tier": "suru"
+        },
+        {
+          "name": "Mavi Sakal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bezelye Prensesi",
+          "aliases": [
+            "Prenses ve Bezelye"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kurşun Asker",
+          "aliases": [
+            "Kararlı Kurşun Asker"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Manas",
+          "tier": "nadir"
+        },
+        {
+          "name": "Er Töştük",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alpamış",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alp Er Tunga",
+          "aliases": [
+            "Afrasiyab"
+          ],
+          "tier": "nadir"
+        },
         {
           "name": "Nasreddin Hoca",
           "tier": "plankton"
@@ -10396,6 +10684,65 @@
         },
         {
           "name": "Kaktüs",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nefes",
+          "tier": "nadir"
+        },
+        {
+          "name": "Yeni Asya",
+          "tier": "nadir"
+        },
+        {
+          "name": "Agos",
+          "tier": "nadir"
+        },
+        {
+          "name": "Milat",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Anayurt",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İstiklal",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Doğruhaber",
+          "tier": "dipavi"
+        },
+        {
+          "name": "soL",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Açık Mert Korkusuz",
+          "aliases": [
+            "AMK"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ortadoğu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yeni Yaşam",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şalom",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Jamanak",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Apoyevmatini",
           "tier": "dipavi"
         }
       ]

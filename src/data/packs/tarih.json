@@ -421,7 +421,8 @@
           "name": "Büyük Selçuklu Devleti",
           "aliases": [
             "Büyük Selçuklu",
-            "Selçuklu"
+            "Selçuklu",
+            "Büyük Selçuklu İmparatorluğu"
           ],
           "tier": "plankton"
         },
@@ -601,7 +602,8 @@
         {
           "name": "Oğuz Yabgu Devleti",
           "aliases": [
-            "Oğuzlar"
+            "Oğuzlar",
+            "Oğuz Yabguluğu"
           ],
           "tier": "nadir"
         },
@@ -636,7 +638,8 @@
           "name": "Tuna Bulgarları",
           "aliases": [
             "Tuna Bulgar Devleti",
-            "Tuna Bulgar Hanlığı"
+            "Tuna Bulgar Hanlığı",
+            "Birinci Bulgar İmparatorluğu"
           ],
           "tier": "hamsilyon",
           "fact": "Bizans 681'de Tuna Bulgarları'nın devletini tanımak zorunda kaldı; Bulgaristan'ın adı bu Türk boyundan gelir."
@@ -651,11 +654,17 @@
         },
         {
           "name": "Türgişler",
-          "tier": "dipavi"
+          "tier": "dipavi",
+          "aliases": [
+            "Türkeş Devleti"
+          ]
         },
         {
           "name": "Karluklar",
-          "tier": "dipavi"
+          "tier": "dipavi",
+          "aliases": [
+            "Karluk Kağanlığı"
+          ]
         },
         {
           "name": "Sabarlar",
@@ -725,14 +734,16 @@
         {
           "name": "Afşarlar",
           "aliases": [
-            "Afşar Hanedanı"
+            "Afşar Hanedanı",
+            "Afşar İmparatorluğu"
           ],
           "tier": "dipavi"
         },
         {
           "name": "Kaçarlar",
           "aliases": [
-            "Kaçar Hanedanı"
+            "Kaçar Hanedanı",
+            "Kaçar Devleti"
           ],
           "tier": "dipavi"
         },
@@ -834,7 +845,8 @@
           "tier": "nadir",
           "aliases": [
             "Garbi Trakya Hükümeti",
-            "Batı Trakya Hükümeti"
+            "Batı Trakya Hükümeti",
+            "Batı Trakya Bağımsız Hükûmeti"
           ]
         },
         {
@@ -853,7 +865,8 @@
           "tier": "dipavi",
           "aliases": [
             "Kars İslam Şurası",
-            "Güneybatı Kafkas Cumhuriyeti"
+            "Güneybatı Kafkas Cumhuriyeti",
+            "Güneybatı Kafkas Geçici Hükûmeti"
           ]
         },
         {
@@ -865,7 +878,8 @@
           "tier": "dipavi",
           "aliases": [
             "Kubrat'ın devleti",
-            "Büyük Bulgarya"
+            "Büyük Bulgarya",
+            "Büyük Bulgar Hanlığı"
           ]
         },
         {
@@ -873,7 +887,8 @@
           "tier": "dipavi",
           "aliases": [
             "Kimekler",
-            "Kimek Devleti"
+            "Kimek Devleti",
+            "Kimek-Kıpçak Konfederasyonu"
           ]
         },
         {
@@ -896,7 +911,8 @@
           "tier": "dipavi",
           "aliases": [
             "Turfan Uygur Devleti",
-            "Koçu Uygurları"
+            "Koçu Uygurları",
+            "Karahoca Uygur Krallığı"
           ]
         },
         {
@@ -904,7 +920,8 @@
           "tier": "dipavi",
           "aliases": [
             "Kansu Uygurları",
-            "Sarı Uygurlar"
+            "Sarı Uygurlar",
+            "Kansu Uygur Krallığı"
           ]
         },
         {
@@ -1171,7 +1188,8 @@
           "name": "Beytekinliler",
           "tier": "dipavi",
           "aliases": [
-            "Erbil Atabeyleri"
+            "Erbil Atabeyleri",
+            "Erbil Beyliği"
           ]
         },
         {
@@ -1211,6 +1229,243 @@
           "aliases": [
             "Sonraki Tang Hanedanı"
           ]
+        },
+        {
+          "name": "Buhara Emirliği",
+          "tier": "nadir"
+        },
+        {
+          "name": "Karabağ Hanlığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Revan Hanlığı",
+          "tier": "nadir"
+        },
+        {
+          "name": "Kırım Halk Cumhuriyeti",
+          "tier": "nadir"
+        },
+        {
+          "name": "Alaş Orda",
+          "tier": "nadir"
+        },
+        {
+          "name": "Aksungurlular",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bafra Beyliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Basmil Kağanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bökey Orda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Büyük Orda",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bucak Ordası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Canik Beylikleri",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Dobruca Beyliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erzincan Beyliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Haydarabad Nizamlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karamanlı Hanedanı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kidarit Krallığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kumul Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kutbşahlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kutrigurlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Utrigurlar",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nezak Hunları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Alkon Hunları",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Seyanto Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tanrıbermiş Beyliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taşanoğulları Beyliği",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türk Şahiler",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Toharistan Yabguluğu",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şeki Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gence Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kuba Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şirvan Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Nahçıvan Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Derbent Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Bakü Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tebriz Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Urmiye Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Erdebil Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Halhal Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Karadağ Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Maku Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Marağa Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Merend Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Cavad Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zencan Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Taşkent Hanlığı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kıbrıs Türk Federe Devleti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tuva Halk Cumhuriyeti",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Tunus Beyliği",
+          "aliases": [
+            "Hüseyni Hanedanı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yarkent Hanlığı",
+          "aliases": [
+            "Yarkand Hanlığı"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Yedişehir Uygur Hanlığı",
+          "aliases": [
+            "Yedişehir Devleti",
+            "Kaşgarya"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "İdil-Ural Devleti",
+          "aliases": [
+            "İdil Ural Devleti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Türkistan Muhtariyeti",
+          "aliases": [
+            "Türkistan Millî Özerk Hükûmeti",
+            "Hokand Muhtariyeti"
+          ],
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gagavuz Cumhuriyeti",
+          "aliases": [
+            "Gagavuzya Cumhuriyeti",
+            "Komrat Cumhuriyeti"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -1476,6 +1731,13 @@
             "Tutuş",
             "Tacüddevle Tutuş"
           ]
+        },
+        {
+          "name": "III. Mesud",
+          "aliases": [
+            "III. Gıyaseddin Mesud"
+          ],
+          "tier": "dipavi"
         }
       ]
     },
@@ -4208,7 +4470,8 @@
           "aliases": [
             "Mihrimah Camii",
             "Mihrimah",
-            "Edirnekapı Mihrimah Sultan Camii"
+            "Edirnekapı Mihrimah Sultan Camii",
+            "Mihrimah Sultan Külliyesi"
           ],
           "tier": "cokbilmis"
         },
@@ -4286,7 +4549,8 @@
           "aliases": [
             "Atik Valide Külliyesi",
             "Nurbanu Sultan Külliyesi",
-            "Atik Valide Nurbanu Sultan Camii"
+            "Atik Valide Nurbanu Sultan Camii",
+            "Atik Valide Nurbanu Sultan Külliyesi"
           ]
         },
         {
@@ -4370,7 +4634,10 @@
         },
         {
           "name": "Şehzade Mehmed Türbesi",
-          "tier": "nadir"
+          "tier": "nadir",
+          "aliases": [
+            "Şehzade Türbesi"
+          ]
         },
         {
           "name": "Azapkapı Sokullu Camii",
@@ -4489,7 +4756,8 @@
           "aliases": [
             "Üsküdar Mihrimah Sultan Camii",
             "İskele Camii",
-            "Üsküdar İskele Camii"
+            "Üsküdar İskele Camii",
+            "Üsküdar Mihrimah Sultan Külliyesi"
           ]
         },
         {
@@ -5820,7 +6088,10 @@
         },
         {
           "name": "Atmeydanı Sarayı",
-          "tier": "dipavi"
+          "tier": "dipavi",
+          "aliases": [
+            "İbrahim Paşa Sarayı"
+          ]
         },
         {
           "name": "Yenikapı Sarayı",
@@ -5935,6 +6206,30 @@
         },
         {
           "name": "Sofu Mehmed Paşa Medresesi",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sapanca Rüstem Paşa Hamamı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ahmed Paşa Sarayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Sinan Paşa Sarayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mahmud Ağa Sarayı",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Eyüp Sokullu Mehmed Paşa Darülkurrası",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hafsa Sokullu İmareti",
           "tier": "dipavi"
         }
       ]
@@ -6062,7 +6357,8 @@
           "name": "Atik Valide Camii",
           "tier": "nadir",
           "aliases": [
-            "Atik Valide Sultan Camii"
+            "Atik Valide Sultan Camii",
+            "Eski Valide Camii"
           ]
         },
         {
@@ -6936,6 +7232,45 @@
         },
         {
           "name": "Tophane Molla Çelebi Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "İçerenköy Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Şamlar Köyü Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Gençosman Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Göztepe Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kozyatağı Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Kâğıthane Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Ali Pertek Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacı Kemalettin Camii",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacı Beşir Ağa Camii",
+          "aliases": [
+            "Beşir Ağa Camii"
+          ],
           "tier": "dipavi"
         }
       ]
@@ -15476,7 +15811,10 @@
         },
         {
           "name": "Silahdar Bıyıklı Ali Paşa",
-          "tier": "dipavi"
+          "tier": "dipavi",
+          "aliases": [
+            "Silahdar Ali Paşa"
+          ]
         },
         {
           "name": "Yirmisekizzade Mehmed Said Paşa",
@@ -15690,6 +16028,14 @@
         },
         {
           "name": "Halil Rıfat Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Hacı Paşa",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Zurnazen Mustafa Paşa",
           "tier": "dipavi"
         }
       ]
