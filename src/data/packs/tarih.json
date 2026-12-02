@@ -704,10 +704,6 @@
           "tier": "dipavi"
         },
         {
-          "name": "Eyyubiler",
-          "tier": "dipavi"
-        },
-        {
           "name": "Kadı Burhaneddin Devleti",
           "tier": "dipavi"
         },
@@ -998,13 +994,6 @@
           "tier": "dipavi",
           "aliases": [
             "Bahriye Memlükleri"
-          ]
-        },
-        {
-          "name": "Burci Memlükleri",
-          "tier": "dipavi",
-          "aliases": [
-            "Çerkes Memlükleri"
           ]
         },
         {
@@ -1472,7 +1461,7 @@
     {
       "id": "tarih-selcuklu",
       "text": "Bir Selçuklu sultanı söyle",
-      "hint": "Büyük Selçuklu veya Anadolu Selçuklu",
+      "hint": "Büyük, Anadolu ya da Irak Selçuklu",
       "answers": [
         {
           "name": "Alparslan",
@@ -1707,30 +1696,6 @@
         {
           "name": "III. Melikşah",
           "tier": "dipavi"
-        },
-        {
-          "name": "Kavurt Bey",
-          "tier": "dipavi",
-          "aliases": [
-            "Kavurd",
-            "Kara Arslan Kavurt"
-          ]
-        },
-        {
-          "name": "Çağrı Bey",
-          "tier": "suru",
-          "aliases": [
-            "Çağrı Beg",
-            "Davud Çağrı Bey"
-          ]
-        },
-        {
-          "name": "I. Tutuş",
-          "tier": "dipavi",
-          "aliases": [
-            "Tutuş",
-            "Tacüddevle Tutuş"
-          ]
         },
         {
           "name": "III. Mesud",

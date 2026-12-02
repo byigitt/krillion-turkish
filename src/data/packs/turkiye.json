@@ -6903,10 +6903,6 @@
           "tier": "plankton"
         },
         {
-          "name": "Hezarfen Havalimanı",
-          "tier": "cokbilmis"
-        },
-        {
           "name": "Dalaman Havalimanı",
           "tier": "suru"
         },
@@ -7058,7 +7054,10 @@
         },
         {
           "name": "Eskişehir Hasan Polatkan Havalimanı",
-          "tier": "suru"
+          "tier": "suru",
+          "aliases": [
+            "Anadolu Üniversitesi Havalimanı"
+          ]
         },
         {
           "name": "Çanakkale Havalimanı",
@@ -7161,10 +7160,6 @@
         },
         {
           "name": "Selçuk-Efes Havalimanı",
-          "tier": "dipavi"
-        },
-        {
-          "name": "Anadolu Üniversitesi Havalimanı",
           "tier": "dipavi"
         },
         {

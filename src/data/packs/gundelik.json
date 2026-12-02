@@ -5,7 +5,7 @@
     {
       "id": "gundelik-futbol-kulubu",
       "text": "Bir Türk futbol kulübü söyle",
-      "hint": "(Süper Lig'de en az bir sezon oynamış)",
+      "hint": "(profesyonel liglerde oynamış)",
       "answers": [
         {
           "name": "Galatasaray",
@@ -1372,6 +1372,10 @@
         },
         {
           "name": "Yeşildirek",
+          "tier": "dipavi"
+        },
+        {
+          "name": "Mecidiyeköyspor",
           "tier": "dipavi"
         }
       ]

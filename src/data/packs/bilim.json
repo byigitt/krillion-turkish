@@ -1249,8 +1249,7 @@
         {
           "name": "Göğüs kemiği",
           "aliases": [
-            "Sternum",
-            "Göğüs kafesi"
+            "Sternum"
           ],
           "tier": "suru"
         },
@@ -2486,10 +2485,6 @@
           "tier": "suru"
         },
         {
-          "name": "Omega 3",
-          "tier": "suru"
-        },
-        {
           "name": "B1 vitamini",
           "aliases": [
             "B1",
@@ -2650,10 +2645,6 @@
         {
           "name": "Vanadyum",
           "tier": "dipavi"
-        },
-        {
-          "name": "Omega 6",
-          "tier": "nadir"
         }
       ]
     },
