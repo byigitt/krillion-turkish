@@ -1,7 +1,9 @@
-import { SQL } from "bun";
+import { SQL, type Server } from "bun";
 import { type DiveStats, validateSubmission } from "../src/core/crowd.ts";
+import { foldKey } from "../src/core/normalize.ts";
 import { diveNumber, promptsForDive } from "../src/core/schedule.ts";
 import { loadPool, loadSchedule } from "../src/data/load-fs.ts";
+import { RateLimiter, clientIp } from "./rate-limit.ts";
 
 const POOL = loadPool();
 const SCHEDULE = loadSchedule();
@@ -25,6 +27,15 @@ await db`
     PRIMARY KEY (dive, player_id, prompt_id)
   )`;
 await db`CREATE INDEX IF NOT EXISTS picks_dive_prompt_answer ON picks (dive, prompt_id, answer)`;
+await db`
+  CREATE TABLE IF NOT EXISTS misses (
+    id bigserial PRIMARY KEY,
+    prompt_id text NOT NULL,
+    input_key text NOT NULL,
+    input text NOT NULL,
+    created_at timestamptz NOT NULL DEFAULT now()
+  )`;
+await db`CREATE INDEX IF NOT EXISTS misses_prompt_key ON misses (prompt_id, input_key)`;
 
 async function stats(dive: number): Promise<DiveStats> {
   const [scoreRows, countRows] = await Promise.all([
@@ -54,21 +65,40 @@ function parseDive(raw: string): number | null {
   return Number.isInteger(dive) && dive >= 1 && dive <= diveNumber(new Date()) ? dive : null;
 }
 
+const LIMITS = {
+  read: new RateLimiter(120, 60_000),
+  // Aynı ağdaki aile/arkadaş grubu sığsın, toplu sahte gönderim sığmasın.
+  submit: new RateLimiter(10, 60 * 60_000),
+  miss: new RateLimiter(60, 10 * 60_000),
+};
+setInterval(() => Object.values(LIMITS).forEach((l) => l.sweep()), 5 * 60_000);
+
+function limited(rule: keyof typeof LIMITS, req: Request, srv: Server<undefined>): Response | null {
+  const wait = LIMITS[rule].take(`${rule}:${clientIp(req, srv.requestIP(req)?.address)}`);
+  return wait ? Response.json({ error: "çok fazla istek" }, { status: 429, headers: { "Retry-After": String(wait) } }) : null;
+}
+
+const PROMPT_IDS = new Set(POOL.map((p) => p.id));
+
 const server = Bun.serve({
   port: Number(process.env.PORT ?? 3000),
   maxRequestBodySize: 16 * 1024,
   routes: {
     "/api/health": () => json({ ok: true }),
     "/api/dives/:dive": {
-      GET: async (req) => {
+      GET: async (req, srv) => {
+        const blocked = limited("read", req, srv);
+        if (blocked) return blocked;
         const dive = parseDive(req.params.dive);
         return dive ? json(await stats(dive)) : json({ error: "dalış geçersiz" }, 404);
       },
-      POST: async (req) => {
+      POST: async (req, srv) => {
         const dive = parseDive(req.params.dive);
         if (!dive) return json({ error: "dalış geçersiz" }, 404);
         // Sadece günlük dalış sayılır: arşivden geçmiş güne gönderim yok.
         if (dive !== diveNumber(new Date())) return json({ error: "sadece bugünün dalışı gönderilebilir" }, 409);
+        const blocked = limited("submit", req, srv);
+        if (blocked) return blocked;
         const body = await req.json().catch(() => null);
         const sub = validateSubmission(body, promptsForDive(dive, POOL, SCHEDULE));
         if (typeof sub === "string") return json({ error: sub }, 400);
@@ -85,6 +115,20 @@ const server = Bun.serve({
           }
         });
         return json(await stats(dive));
+      },
+    },
+    // Listede bulunamayan girdiler: cevap listelerini büyütmek için toplanır (anonim, sadece metin).
+    "/api/misses": {
+      POST: async (req, srv) => {
+        const blocked = limited("miss", req, srv);
+        if (blocked) return blocked;
+        const body = (await req.json().catch(() => null)) as { promptId?: unknown; input?: unknown } | null;
+        const promptId = typeof body?.promptId === "string" ? body.promptId : "";
+        const input = typeof body?.input === "string" ? body.input.trim().slice(0, 100) : "";
+        const key = foldKey(input);
+        if (!PROMPT_IDS.has(promptId) || !key) return json({ error: "geçersiz" }, 400);
+        await db`INSERT INTO misses (prompt_id, input_key, input) VALUES (${promptId}, ${key}, ${input})`;
+        return new Response(null, { status: 204 });
       },
     },
   },

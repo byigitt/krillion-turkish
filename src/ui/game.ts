@@ -4,6 +4,7 @@ import { ANSWER_MS, MAX_ANSWER_LENGTH, PREVIEW_MS, TIER_BY_ID, depthMeters, form
 import type { RoundResult } from "../core/storage.ts";
 import type { Answer, PromptWithPack } from "../data/types.ts";
 import { h } from "./dom.ts";
+import { reportMiss } from "./api.ts";
 import { reportUrl } from "./report.ts";
 import type { Scene } from "./scene.ts";
 import { sound } from "./sound.ts";
@@ -203,6 +204,7 @@ export class Game {
         return;
       }
       lastMiss = raw;
+      reportMiss(prompt.id, raw);
       sound.miss();
       feedback.className = "feedback feedback-miss";
       feedback.textContent = `“${raw.trim()}”: yankı yok. tekrar dene`;

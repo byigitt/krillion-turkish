@@ -35,3 +35,13 @@ export async function submitDive(dive: number, picks: Pick[]): Promise<DiveStats
     return null;
   }
 }
+
+/** "Yankı yok" girdisini kaydeder: eksik cevap listelerini büyütmek için. Sonuç beklenmez. */
+export function reportMiss(promptId: string, input: string): void {
+  void fetch("/api/misses", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ promptId, input }),
+    keepalive: true,
+  }).catch(() => {});
+}
