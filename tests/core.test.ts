@@ -198,3 +198,11 @@ describe("normalize ek durumlar", () => {
     expect(foldKey("İstanbul'da")).toBe("istanbul");
   });
 });
+
+describe("çoğul adlı cevaplar", () => {
+  it("tekil yazımı da kabul eder", () => {
+    const peoples = new AnswerIndex([{ name: "Nogaylar", tier: "nadir" }, { name: "Çuvaşlar", tier: "hamsilyon" }]);
+    expect(peoples.match("nogay")?.answer.name).toBe("Nogaylar");
+    expect(peoples.match("Çuvaş")?.answer.name).toBe("Çuvaşlar");
+  });
+});

@@ -69,6 +69,9 @@ export class AnswerIndex {
         const key = foldKey(label);
         if (key) this.byKey.set(key, answer);
         addUnique(this.byLoose, looseKey(label), answer);
+        // "Nogaylar" / "Çuvaşlar" gibi çoğul adlar tekil yazılınca da bulunsun.
+        const singular = key ? stripPlural(key) : null;
+        if (singular) addUnique(this.byLoose, singular, answer);
         const words = foldWords(label).map(looseKey);
         raw.push({ answer, words });
         for (const w of words) seen.add(w);
