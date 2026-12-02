@@ -47,7 +47,8 @@ Gün sonu hükümleri: 0–150 Plankton · 151–250 Hamsi sürüsü · 251–35
 | # | İyileştirme | Neden |
 | --- | --- | --- |
 | 1 | Türkçe karakter katlama: `sanliurfa` = `Şanlıurfa`, `I/ı/İ/i` doğru | Türkçe klavyesi olmayan/acele eden oyuncu cezalandırılmasın |
-| 2 | Kesme işaretli ekleri at (`Ankara'da` → `Ankara`), boşluk-bağımsız eşleşme (`çiğköfte` = `çiğ köfte`) | Türkçe eklemeli dil |
+| 2 | Türkçe ek toleransı: kesmeli ek (`Ankara'da`), boşluk (`çiğköfte` = `çiğ köfte`), çoğul (`köpekler`, çoğul adlara tekil `nogay`), tamlama eki ve ünsüz yumuşaması (`Adana kebabı` = `Adana kebap`, `Kayseri mantısı` = `Kayseri mantı`), Roma rakamı (`4. Murat` = `IV. Murad`) | Türkçe eklemeli dil |
+| 2b | Kelime düzeyinde eşleşme: soruda çok geçen sınıf kelimeleri (`milli park`, `çorbası`) ayırt edici sayılmaz; tek kelime/soyadı (`aksu` → Sezen Aksu) ya da eksik/fazla kelime (`Göreme Milli Parkı`, `Malatya kayısısı` → Kayısı) onay adımıyla kabul edilir; girdideki her kelime adayda bulunmalı | Oyuncular resmi adı değil, akıllarındaki adı yazar |
 | 3 | Güvenli bulanık eşleşme: ≤4 harfte kapalı, 5–7 harfte 1, 8+ harfte 2 hata; eşit uzaklıkta iki aday varsa **reddet** | Orijinalin "sea monkey" sorunu |
 | 4 | Eşleşen resmi ad her zaman gösterilir ("*sanlıurfa* → Şanlıurfa") | Şeffaflık |
 | 5 | Ücretsiz arşiv (geçmiş dalışlar) ve sınırsız pratik modu | Orijinalde 5 $ |

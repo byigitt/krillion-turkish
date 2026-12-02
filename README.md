@@ -31,4 +31,20 @@ Dokploy `hamsilyon` projesi: `hamsilyon-web` (`Dockerfile`, nginx ile statik sit
 2. `pnpm validate` — her soruda tam bir 🌟 hamsilyon, çakışan alias yok.
 3. `pnpm schedule` — yeni soruları programın sonuna ekler; var olan günler değişmez.
 
-Eksik cevap bildirimleri oyundaki linkten hazır doldurulmuş GitHub issue olarak gelir.
+Eksik cevaplar iki yoldan gelir:
+
+- Oyundaki "bu cevap kabul edilmeliydi" linki → hazır doldurulmuş GitHub issue (`eksik-cevap` etiketi).
+- Listede bulunamayan her girdi anonim olarak `misses` tablosuna yazılır. En sık reddedilenleri görmek için:
+
+```sh
+ssh dokploy-ssh 'docker exec -i $(docker ps -q -f name=hamsilyon-db | head -1) psql -U hamsilyon -d hamsilyon' <<'SQL'
+SELECT prompt_id, input_key, count(*) FROM misses
+WHERE created_at > now() - interval '7 days'
+GROUP BY 1, 2 ORDER BY 3 DESC LIMIT 50;
+SQL
+```
+
+## Notlar
+
+- `pnpm prompts` her soruyu `public/prompts/<id>.json` dosyasına, hafif bir `src/data/manifest.json` dizinine yazar (ikisi de üretilir, commit'lenmez; `dev`, `check`, `build` bunu kendisi çalıştırır). Oyun sadece o günün 7 sorusunu indirir.
+- API hız sınırları (IP başına): okuma 120/dk, dalış gönderimi 10/saat, eksik cevap kaydı 60/10 dk.
