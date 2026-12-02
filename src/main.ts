@@ -6,7 +6,7 @@ import { shareText } from "./core/share.ts";
 import { Store, diveScore, type DiveRecord, type RoundResult } from "./core/storage.ts";
 import { MANIFEST, SCHEDULE, loadPrompts } from "./data/index.ts";
 import type { PromptWithPack } from "./data/types.ts";
-import { getStats, submitDive } from "./ui/api.ts";
+import { getDayIds, getStats, submitDive } from "./ui/api.ts";
 import { renderCrowd } from "./ui/crowd.ts";
 import { h } from "./ui/dom.ts";
 import { Game, Hud } from "./ui/game.ts";
@@ -203,7 +203,11 @@ async function play(mode: Mode): Promise<void> {
     return;
   }
   const existing = store.dive(mode.dive);
-  const ids = existing?.promptIds ?? promptsForDive(mode.dive, MANIFEST, SCHEDULE).map((p) => p.id);
+  // Sunucu günün setini sabitler (program bitince de sonsuz); ulaşılamazsa yerel program/yedek seçim.
+  app.replaceChildren(h("p", { class: "px-pill loading" }, "dalış hazırlanıyor…"));
+  const token = navToken;
+  const ids = existing?.promptIds ?? (await getDayIds(mode.dive)) ?? promptsForDive(mode.dive, MANIFEST, SCHEDULE).map((p) => p.id);
+  if (token !== navToken) return;
   const prompts = await fetchPrompts(ids, () => void play(mode));
   if (!prompts) return;
   const rec = store.startDive(mode.dive, ids, mode.kind === "archive");

@@ -64,6 +64,23 @@ export function promptsForDive<T extends PromptRef>(dive: number, pool: readonly
   return picked.slice(0, ROUNDS);
 }
 
+/**
+ * Program dosyasının bittiği günler için (Wordle gibi sonsuz): hiç sorulmamış, sonra en uzun süredir sorulmamış
+ * sorular önce; aynı gün aynı paketten ikinci soru yalnızca başka seçenek kalmazsa. `lastUsed`: soru → son sorulduğu dalış.
+ * Aynı girdiyle her zaman aynı sonucu verir; sunucu sonucu kaydeder, böylece geçmiş günler içerik eklense de değişmez.
+ */
+export function pickFreshDay<T extends PromptRef>(dive: number, pool: readonly T[], lastUsed: ReadonlyMap<string, number>): T[] {
+  // Sıralama kararlı: aynı tazelikteki sorular arasında tohumlu karışık sıra korunur.
+  const order = shuffled(pool, mulberry32(dive * 2_654_435_761)).sort(
+    (a, b) => (lastUsed.get(a.id) ?? 0) - (lastUsed.get(b.id) ?? 0),
+  );
+  const day: T[] = [];
+  // Paket çeşitliliği sadece en taze 3 günlük aday içinde aranır; küçük paketler tazelikten ödün verdirmesin.
+  for (const p of order.slice(0, ROUNDS * 3)) if (day.length < ROUNDS && !day.some((d) => d.pack === p.pack)) day.push(p);
+  for (const p of order) if (day.length < ROUNDS && !day.includes(p)) day.push(p);
+  return day;
+}
+
 /** Pratik modu: programdan bağımsız rastgele 7 soru. */
 export function randomPrompts<T extends PromptRef>(pool: readonly T[], rand: () => number = Math.random): T[] {
   return shuffled(pool, rand).slice(0, ROUNDS);

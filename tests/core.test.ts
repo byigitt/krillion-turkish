@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { AnswerIndex } from "../src/core/match.ts";
 import { foldKey } from "../src/core/normalize.ts";
-import { diveNumber, extendSchedule, msUntilNextDive, promptsForDive } from "../src/core/schedule.ts";
+import { diveNumber, extendSchedule, msUntilNextDive, pickFreshDay, promptsForDive } from "../src/core/schedule.ts";
 import { Store } from "../src/core/storage.ts";
 import { loadPool, loadSchedule } from "../src/data/load-fs.ts";
 
@@ -207,5 +207,30 @@ describe("çoğul adlı cevaplar", () => {
     const peoples = new AnswerIndex([{ name: "Nogaylar", tier: "nadir" }, { name: "Çuvaşlar", tier: "hamsilyon" }]);
     expect(peoples.match("nogay")?.answer.name).toBe("Nogaylar");
     expect(peoples.match("Çuvaş")?.answer.name).toBe("Çuvaşlar");
+  });
+});
+
+describe("pickFreshDay (sonsuz program)", () => {
+  it("program bitince her gün 7 farklı soru verir ve bir soruyu havuz dönmeden tekrar sormaz", () => {
+    const lastUsed = new Map<string, number>();
+    SCHEDULE.forEach((day, i) => day.forEach((id) => lastUsed.set(id, i + 1)));
+    const cycle = Math.floor(POOL.length / 7);
+    let minGap = Infinity;
+    for (let d = SCHEDULE.length + 1; d <= SCHEDULE.length + 400; d++) {
+      const day = pickFreshDay(d, POOL, lastUsed);
+      expect(new Set(day.map((p) => p.id)).size).toBe(7);
+      expect(new Set(day.map((p) => p.pack)).size).toBeGreaterThanOrEqual(5);
+      for (const p of day) {
+        const prev = lastUsed.get(p.id);
+        if (prev !== undefined) minGap = Math.min(minGap, d - prev);
+        lastUsed.set(p.id, d);
+      }
+    }
+    expect(minGap).toBeGreaterThanOrEqual(cycle - 2);
+  });
+
+  it("aynı girdiyle aynı günü üretir", () => {
+    const used = new Map<string, number>([["cografya-il", 3]]);
+    expect(pickFreshDay(50, POOL, used).map((p) => p.id)).toEqual(pickFreshDay(50, POOL, used).map((p) => p.id));
   });
 });

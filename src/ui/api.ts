@@ -45,3 +45,13 @@ export function reportMiss(promptId: string, input: string): void {
     keepalive: true,
   }).catch(() => {});
 }
+
+/** Günün soru kimlikleri sunucudan: program dosyası bittikten sonra da (Wordle gibi) her gün yeni set; sunucu sabitler. */
+export async function getDayIds(dive: number): Promise<string[] | null> {
+  try {
+    const res = await fetch(`/api/days/${dive}`);
+    return res.ok ? ((await res.json()) as { promptIds: string[] }).promptIds : null;
+  } catch {
+    return null;
+  }
+}
