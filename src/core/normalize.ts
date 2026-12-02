@@ -36,13 +36,16 @@ const DEVOICE: Record<string, string> = { b: "p", d: "t", g: "k" };
 /**
  * Gevşek anahtar: son kelimedeki tamlama/iyelik eki ve ünsüz yumuşaması atılır.
  * "Adana kebabı" = "adana kebap", "Kayseri mantısı" = "kayseri mantı", "mercimek çorbası" = "mercimek çorba".
- * İki taraf da aynı dönüşümden geçtiği için kelimenin kendisi i/u ile bitse bile tutarlıdır.
+ * Kök de "-sı/-ı" ile bitebildiği için ("kayısı" / "kayısısı") sabit noktaya kadar soyulur; iki taraf aynı dönüşümden geçer.
  */
 export function looseKey(input: string): string {
   const words = foldWords(input);
   let last = words.pop() ?? "";
-  if (last.length >= 5 && /s[iu]$/.test(last)) last = last.slice(0, -2);
-  if (last.length >= 5 && /[^aeiou][iu]$/.test(last)) last = last.slice(0, -1);
+  for (;;) {
+    if (last.length >= 5 && /s[iu]$/.test(last)) last = last.slice(0, -2);
+    else if (last.length >= 5 && /[^aeiou][iu]$/.test(last)) last = last.slice(0, -1);
+    else break;
+  }
   last = last.slice(0, -1) + (DEVOICE[last.at(-1) ?? ""] ?? last.at(-1) ?? "");
   return [...words, last].join("");
 }

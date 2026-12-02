@@ -47,23 +47,61 @@ function addUnique(map: Map<string, Answer | null>, key: string, answer: Answer)
   map.set(key, prev === undefined || prev === answer ? answer : null);
 }
 
+/** Bir cevap etiketinin anlamlı kelimeleri (gevşek biçimde). */
+type WordSet = ReadonlySet<string>;
+
 export class AnswerIndex {
   private readonly byKey = new Map<string, Answer>();
   /** Tamlama eki/ünsüz yumuşaması atılmış anahtarlar ("adana kebabı" → "adanakebap"). */
   private readonly byLoose = new Map<string, Answer | null>();
-  /** Çok kelimeli adların tek kelimeleri: soyadı ("aksu" → Sezen Aksu), "mercimek" → Mercimek çorbası. */
-  private readonly byToken = new Map<string, Answer | null>();
+  /** Her etiketin tüm kelimeleri (gevşek biçimde); en az bir ayırt edici kelimesi olan etiketler. */
+  private readonly labels: { answer: Answer; words: WordSet }[] = [];
+  /** Bu soruda pek çok cevapta geçen sınıf kelimeleri ("milli", "park", "gol", "corba"): ayırt edici değil. */
+  private readonly generic = new Set<string>();
 
   constructor(answers: readonly Answer[]) {
+    const freq = new Map<string, number>();
+    const raw: { answer: Answer; words: string[] }[] = [];
     for (const answer of answers) {
+      const seen = new Set<string>();
       for (const label of [answer.name, ...(answer.aliases ?? [])]) {
         const key = foldKey(label);
         if (key) this.byKey.set(key, answer);
         addUnique(this.byLoose, looseKey(label), answer);
-        const words = foldWords(label);
-        if (words.length > 1) for (const w of words) if (w.length >= 4) addUnique(this.byToken, w, answer);
+        const words = foldWords(label).map(looseKey);
+        raw.push({ answer, words });
+        for (const w of words) seen.add(w);
       }
+      for (const w of seen) freq.set(w, (freq.get(w) ?? 0) + 1);
     }
+    for (const [w, n] of freq) if (n >= 3) this.generic.add(w);
+    for (const { answer, words } of raw) {
+      if (words.some((w) => w.length >= 3 && !this.generic.has(w))) this.labels.push({ answer, words: new Set(words) });
+    }
+  }
+
+  /**
+   * Kelime düzeyinde eşleşme. Girdide en az bir ayırt edici (sınıf kelimesi olmayan) kelime gerekir.
+   * - girdinin tüm kelimeleri tek bir cevabın kelimeleri arasında ("aksu" → Sezen Aksu, "Göreme Milli Parkı" → Göreme Tarihi Milli Parkı;
+   *   "köz biber" → Köz patlıcan OLMAZ, çünkü "biber" o cevapta yok)
+   * - yoksa tek bir cevabın tüm kelimeleri girdide geçiyor ("Malatya kayısısı" → Kayısı)
+   */
+  private matchWords(input: string): Answer | null {
+    const words = foldWords(input).map(looseKey);
+    if (!words.some((w) => w.length >= 3 && !this.generic.has(w))) return null;
+    const unique = (pred: (s: WordSet) => boolean): Answer | null => {
+      let found: Answer | null = null;
+      for (const { answer, words: set } of this.labels) {
+        if (!pred(set)) continue;
+        if (found && found !== answer) return null;
+        found = answer;
+      }
+      return found;
+    };
+    return (
+      unique((set) => words.every((w) => set.has(w))) ??
+      unique((set) => [...set].some((w) => w.length >= 4 && !this.generic.has(w)) && [...set].every((w) => words.includes(w)))
+    );
   }
 
   match(input: string): Match | null {
@@ -80,12 +118,8 @@ export class AnswerIndex {
     const loose = this.byLoose.get(looseKey(input));
     if (loose) return { answer: loose, exact: false };
 
-    // Tek kelimelik girdi, tek bir cevabın adındaki bir kelimeyse (ör. sadece soyadı). Başka bir cevabın tam adı olamaz:
-    // o durumda yukarıdaki tam eşleşme zaten kazanırdı.
-    if (foldWords(input).length === 1) {
-      const token = this.byToken.get(key) ?? (singular ? this.byToken.get(singular) : undefined);
-      if (token) return { answer: token, exact: false };
-    }
+    const byWords = this.matchWords(input);
+    if (byWords) return { answer: byWords, exact: false };
 
     // Bulanık eşleşme: en yakın tek bir cevap varsa kabul; eşit uzaklıkta iki farklı cevap varsa reddet.
     const limit = maxTypos(key.length);

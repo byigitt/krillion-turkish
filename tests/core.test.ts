@@ -86,6 +86,32 @@ describe("AnswerIndex", () => {
     expect(people.match("barış")).toBeNull();
     expect(people.match("çorbası")).toBeNull();
   });
+
+  it("sınıf kelimelerini ayırt edici saymaz, kelime alt kümesiyle eşleştirir", () => {
+    const parks = new AnswerIndex([
+      { name: "Göreme Tarihi Milli Parkı", tier: "plankton" },
+      { name: "Kaçkar Dağları Milli Parkı", tier: "plankton" },
+      { name: "Yozgat Çamlığı Milli Parkı", tier: "suru" },
+    ]);
+    expect(parks.match("Göreme Milli Parkı")?.answer.name).toBe("Göreme Tarihi Milli Parkı");
+    expect(parks.match("kaçkar")?.answer.name).toBe("Kaçkar Dağları Milli Parkı");
+    expect(parks.match("milli park")).toBeNull();
+
+    const products = new AnswerIndex([
+      { name: "Kayısı", tier: "plankton" },
+      { name: "Fındık", tier: "plankton" },
+      { name: "Çay", tier: "plankton" },
+    ]);
+    expect(products.match("Malatya kayısısı")?.answer.name).toBe("Kayısı");
+
+    const meze = new AnswerIndex([
+      { name: "Köz patlıcan", tier: "plankton" },
+      { name: "Biber dolması", tier: "plankton" },
+      { name: "Biber kavurma", tier: "suru" },
+      { name: "Közlenmiş biber", aliases: ["Kırmızı biber közü"], tier: "suru" },
+    ]);
+    expect(meze.match("köz biber")?.answer.name).not.toBe("Köz patlıcan");
+  });
 });
 
 describe("schedule", () => {
