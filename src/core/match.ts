@@ -8,10 +8,13 @@ export interface Match {
   exact: boolean;
 }
 
-/** Harf sayısına göre izin verilen yazım hatası: kısa kelimede bulanık eşleşme yok. */
+/**
+ * Harf sayısına göre izin verilen yazım hatası. Kısa kelimede yok: "dinar"/"çınar", "sabun"/"sabin" gibi
+ * gerçek ama farklı kelimeler birbirine düzeltilmesin.
+ */
 export function maxTypos(keyLength: number): number {
-  if (keyLength <= 4) return 0;
-  if (keyLength <= 7) return 1;
+  if (keyLength <= 5) return 0;
+  if (keyLength <= 9) return 1;
   return 2;
 }
 
@@ -108,10 +111,14 @@ export class AnswerIndex {
       return tied ? null : first![0];
     }
 
+    // Ters yön: tek kelimelik bir cevap, iki kelimelik girdinin son (baş) kelimesi:
+    // "Malatya kayısısı" → Kayısı, "Horoz fasulyesi" → Fasulye. "Bulgurlu madımak" → Bulgur ya da
+    // "Türkiye Sınai Kalkınma Bankası" → Türkiye OLMAZ (baş kelime başka).
+    if (words.length !== 2) return null;
+    const head = words[1]!;
     let found: Answer | null = null;
     for (const { answer, words: set } of this.labels) {
-      const fits = [...set].some((w) => w.length >= 4 && !this.generic.has(w)) && [...set].every((w) => words.includes(w));
-      if (!fits) continue;
+      if (set.size !== 1 || !set.has(head) || head.length < 4 || this.generic.has(head)) continue;
       if (found && found !== answer) return null;
       found = answer;
     }
@@ -132,16 +139,24 @@ export class AnswerIndex {
     const loose = this.byLoose.get(looseKey(input));
     if (loose) return { answer: loose, exact: false };
 
-    const byWords = this.matchWords(input);
-    if (byWords) return { answer: byWords, exact: false };
+    // Önce tüm girdinin yazım hatası düzeltmesi ("Kuezy Kore" → Kuzey Kore), sonra kelime düzeyi;
+    // aksi halde tek bir kelime ("Kore", "Sudan") yanlış cevaba çekebilir.
+    const fuzzy = this.matchTypo(key);
+    if (fuzzy) return { answer: fuzzy, exact: false };
 
-    // Bulanık eşleşme: en yakın tek bir cevap varsa kabul; eşit uzaklıkta iki farklı cevap varsa reddet.
+    const byWords = this.matchWords(input);
+    return byWords ? { answer: byWords, exact: false } : null;
+  }
+
+  /** Bulanık eşleşme: en yakın tek bir cevap varsa o; eşit uzaklıkta iki farklı cevap varsa yok. */
+  private matchTypo(key: string): Answer | null {
     const limit = maxTypos(key.length);
     if (limit === 0) return null;
     let best = limit + 1;
     let winners = new Set<Answer>();
     for (const [candidate, answer] of this.byKey) {
-      if (maxTypos(candidate.length) === 0) continue;
+      // İnsanlar ilk harfi nadiren yanlış yazar; "kanada" → "canada", "dinar" → "çınar" gibi atlamaları keser.
+      if (maxTypos(candidate.length) === 0 || candidate[0] !== key[0]) continue;
       const d = osaDistance(key, candidate, Math.min(best, limit));
       if (d < best) {
         best = d;
@@ -151,7 +166,6 @@ export class AnswerIndex {
       }
     }
     if (best > limit || winners.size !== 1) return null;
-    const [answer] = winners;
-    return { answer: answer!, exact: false };
+    return [...winners][0]!;
   }
 }

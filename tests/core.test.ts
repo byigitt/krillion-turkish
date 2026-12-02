@@ -210,6 +210,34 @@ describe("çoğul adlı cevaplar", () => {
   });
 });
 
+describe("düzeltme sınırları (canlı misses ve çapraz yanlış pozitif taramasından)", () => {
+  it("Yunan / Yunanlı, Yunanlılar diye listelenen halkı bulur", () => {
+    const civs = new AnswerIndex([{ name: "Antik Yunanlar", aliases: ["Yunanlılar"], tier: "suru" }, { name: "Hititler", tier: "plankton" }]);
+    expect(civs.match("yunan")?.answer.name).toBe("Antik Yunanlar");
+    expect(civs.match("Yunanlı")?.answer.name).toBe("Antik Yunanlar");
+  });
+
+  it("tek kelime yanlış cevaba çekmeden önce tüm girdiyi yazım hatası olarak düzeltir", () => {
+    const asia = new AnswerIndex([{ name: "Güney Kore", aliases: ["Kore"], tier: "plankton" }, { name: "Kuzey Kore", tier: "suru" }]);
+    expect(asia.match("Kuezy Kore")?.answer.name).toBe("Kuzey Kore");
+  });
+
+  it("kısa ya da ilk harfi farklı gerçek kelimeleri birbirine düzeltmez", () => {
+    const names = new AnswerIndex([{ name: "Çınar", tier: "suru" }, { name: "Portekiz", tier: "suru" }, { name: "Canada", tier: "suru" }]);
+    expect(names.match("Dinar")).toBeNull();
+    expect(names.match("Portakal")).toBeNull();
+    expect(names.match("Kanada")).toBeNull();
+    expect(names.match("Portekzi")?.answer.name).toBe("Portekiz");
+  });
+
+  it("ters kelime eşleşmesi sadece iki kelimelik girdinin baş kelimesinde", () => {
+    const pantry = new AnswerIndex([{ name: "Bulgur", tier: "suru" }, { name: "Türkiye", tier: "suru" }, { name: "Fasulye", tier: "suru" }]);
+    expect(pantry.match("Horoz fasulyesi")?.answer.name).toBe("Fasulye");
+    expect(pantry.match("Bulgurlu madımak")).toBeNull();
+    expect(pantry.match("Türkiye Sınai Kalkınma Bankası")).toBeNull();
+  });
+});
+
 describe("pickFreshDay (sonsuz program)", () => {
   it("program bitince her gün 7 farklı soru verir ve bir soruyu havuz dönmeden tekrar sormaz", () => {
     const lastUsed = new Map<string, number>();

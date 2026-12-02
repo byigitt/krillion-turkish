@@ -51,13 +51,16 @@ export function stripPlural(key: string): string | null {
 const DEVOICE: Record<string, string> = { b: "p", d: "t", g: "k" };
 
 /**
- * Gevşek anahtar: son kelimedeki tamlama/iyelik eki ve ünsüz yumuşaması atılır.
- * "Adana kebabı" = "adana kebap", "Kayseri mantısı" = "kayseri mantı", "mercimek çorbası" = "mercimek çorba".
+ * Gevşek anahtar: son kelimedeki çoğul, -lı/-lu (Yunanlı), tamlama/iyelik eki ve ünsüz yumuşaması atılır.
+ * "Adana kebabı" = "adana kebap", "Kayseri mantısı" = "kayseri mantı", "mercimek çorbası" = "mercimek çorba",
+ * "Yunanlılar" = "Yunanlı" = "Yunan".
  * Kök de "-sı/-ı" ile bitebildiği için ("kayısı" / "kayısısı") sabit noktaya kadar soyulur; iki taraf aynı dönüşümden geçer.
  */
 export function looseKey(input: string): string {
   const words = foldWords(input);
   let last = words.pop() ?? "";
+  if (last.length > 5 && /l[ae]r$/.test(last)) last = last.slice(0, -3);
+  if (last.length > 5 && /l[iu]$/.test(last)) last = last.slice(0, -2);
   for (;;) {
     if (last.length >= 5 && /s[iu]$/.test(last)) last = last.slice(0, -2);
     else if (last.length >= 5 && /[^aeiou][iu]$/.test(last)) last = last.slice(0, -1);
