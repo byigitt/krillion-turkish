@@ -26,3 +26,20 @@ export interface Pack {
   title: string;
   prompts: Prompt[];
 }
+
+/** Tarayıcıya giden soru: cevaplar sunucuda kalır. */
+export interface PublicPrompt {
+  id: string;
+  pack: string;
+  text: string;
+  hint?: string;
+}
+
+/** Oyun bitince açılan soru: cevaplarıyla. */
+export type RevealedPrompt = PublicPrompt & { answers: Answer[] };
+
+/** POST /api/check yanıtı. */
+export type CheckResult =
+  | { result: "match"; name: string; tier: TierId; points: number }
+  | { result: "suggest"; name: string }
+  | { result: "miss" };

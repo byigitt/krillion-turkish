@@ -22,7 +22,7 @@ export interface DiveStats {
   counts: Record<string, Record<string, number>>;
 }
 
-const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 /**
  * Sunucu tarafı doğrulama: soru seti o günün programıyla, cevaplar listeyle, puanlar basamakla tutarlı olmalı.
@@ -31,7 +31,7 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 export function validateSubmission(body: unknown, prompts: readonly PromptWithPack[]): string | Submission {
   if (typeof body !== "object" || body === null) return "gövde nesne olmalı";
   const { playerId, picks } = body as Partial<Submission>;
-  if (typeof playerId !== "string" || !UUID.test(playerId)) return "playerId geçersiz";
+  if (typeof playerId !== "string" || !isPlayerId(playerId)) return "playerId geçersiz";
   if (!Array.isArray(picks) || picks.length !== ROUNDS || prompts.length !== ROUNDS) return `tam ${ROUNDS} cevap gerekli`;
   const byId = new Map(prompts.map((p) => [p.id, p]));
   const seen = new Set<string>();
@@ -79,4 +79,8 @@ export function crowdView(stats: DiveStats, picks: readonly Pick[], included: bo
     sameAnswer[p.promptId] = Math.max(0, (stats.counts[p.promptId]?.[p.answerName] ?? 0) - self);
   }
   return { others, betterThan: others ? lower / others : null, sameAnswer };
+}
+
+export function isPlayerId(value: string): boolean {
+  return UUID_RE.test(value);
 }

@@ -1419,3 +1419,13 @@ input {
 .round-crowd:empty {
   display: none;
 }
+
+.btn-busy {
+  opacity: 0.6;
+  cursor: progress;
+}
+
+.loading {
+  margin-top: 40vh;
+  animation: blink 1s steps(2) infinite;
+}

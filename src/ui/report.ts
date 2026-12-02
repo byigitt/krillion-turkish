@@ -1,9 +1,9 @@
-import type { PromptWithPack } from "../data/types.ts";
+import type { PublicPrompt } from "../data/types.ts";
 
 export const REPO_URL = "https://github.com/byigitt/krillion-turkish";
 
 /** Hazır doldurulmuş "eksik cevap" issue'su. */
-export function reportUrl(prompt: PromptWithPack, input: string): string {
+export function reportUrl(prompt: PublicPrompt, input: string): string {
   const params = new URLSearchParams({
     title: `Eksik cevap: “${input}” · ${prompt.text}`,
     labels: "eksik-cevap",

@@ -46,5 +46,5 @@ SQL
 
 ## Notlar
 
-- `pnpm prompts` her soruyu `public/prompts/<id>.json` dosyasına, hafif bir `src/data/manifest.json` dizinine yazar (ikisi de üretilir, commit'lenmez; `dev`, `check`, `build` bunu kendisi çalıştırır). Oyun sadece o günün 7 sorusunu indirir.
-- API hız sınırları (IP başına): okuma 120/dk, dalış gönderimi 10/saat, eksik cevap kaydı 60/10 dk.
+- Cevap listeleri tarayıcıya gitmez (Krillion gibi): oyun soruları `GET /api/days/:dive` ile cevapsız alır, her cevabı `POST /api/check` ile sunucuda kontrol ettirir, cevap listeleri ancak dalış bitince `GET /api/answers` ile açılır (bugünün soruları sadece bugünü gönderen oyuncuya). Yerelde oynamak için API ve veritabanı gerekir: `DATABASE_URL=... pnpm server` + `pnpm dev` (Vite `/api`'yi 3000'e yönlendirir).
+- API hız sınırları (IP başına): okuma 120/dk, dalış gönderimi 10/saat, cevap kontrolü 150/10 dk.

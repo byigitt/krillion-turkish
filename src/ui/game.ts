@@ -1,10 +1,9 @@
-import { AnswerIndex } from "../core/match.ts";
 import { foldKey } from "../core/normalize.ts";
 import { ANSWER_MS, MAX_ANSWER_LENGTH, PREVIEW_MS, TIER_BY_ID, depthMeters, formatMeters } from "../core/scoring.ts";
 import type { RoundResult } from "../core/storage.ts";
-import type { Answer, PromptWithPack } from "../data/types.ts";
+import type { CheckResult, PublicPrompt } from "../data/types.ts";
 import { h } from "./dom.ts";
-import { reportMiss } from "./api.ts";
+import { checkAnswer } from "./api.ts";
 import { reportUrl } from "./report.ts";
 import type { Scene } from "./scene.ts";
 import { sound } from "./sound.ts";
@@ -79,7 +78,7 @@ export class Game {
   constructor(
     private readonly root: HTMLElement,
     private readonly scene: Scene,
-    private readonly prompts: readonly PromptWithPack[],
+    private readonly prompts: readonly PublicPrompt[],
     previous: readonly RoundResult[],
     private readonly hooks: GameHooks,
   ) {
@@ -113,7 +112,7 @@ export class Game {
     this.round(prompt, index);
   }
 
-  private round(prompt: PromptWithPack, index: number): void {
+  private round(prompt: PublicPrompt, index: number): void {
     this.scene.clearDynamic();
     this.scene.focus(this.depth, 0.26, 700);
     this.hud.update(this.results, index);
@@ -158,13 +157,12 @@ export class Game {
       h("footer", { class: "dock" }, pill, feedback, form),
     );
 
-    const matcher = new AnswerIndex(prompt.answers);
-    let pending: Answer | null = null;
-    let pendingInput = "";
+    let pendingInput: string | null = null;
     let lastMiss = "";
     let settled = false;
+    let busy = false;
 
-    const finish = (answer: Answer | null, raw: string, timedOut: boolean) => {
+    const finish = (match: Extract<CheckResult, { result: "match" }> | null, raw: string, timedOut: boolean) => {
       if (settled) return;
       settled = true;
       this.cancelTimer?.();
@@ -172,39 +170,46 @@ export class Game {
       const result: RoundResult = {
         promptId: prompt.id,
         input: raw.trim().slice(0, MAX_ANSWER_LENGTH),
-        answerName: answer?.name ?? null,
-        tier: answer?.tier ?? null,
-        points: answer ? TIER_BY_ID[answer.tier].points : 0,
+        answerName: match?.name ?? null,
+        tier: match?.tier ?? null,
+        points: match?.points ?? 0,
         timedOut,
       };
       this.results.push(result);
       this.hooks.onResult(result);
-      void this.reveal(prompt, index, result);
+      void this.reveal(index, result);
     };
 
     input.addEventListener("input", () => {
-      pending = null;
+      pendingInput = null;
       feedback.textContent = "";
       feedback.className = "feedback";
     });
 
-    form.addEventListener("submit", (e) => {
+    form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const raw = input.value;
-      if (input.disabled || !foldKey(raw)) return;
-      if (pending && raw === pendingInput) return finish(pending, raw, false);
-      const match = matcher.match(raw);
-      if (match?.exact) return finish(match.answer, raw, false);
-      if (match) {
-        // Otomatik düzeltme sürprizi olmasın: düzeltilmiş cevap için ikinci onay.
-        pending = match.answer;
+      if (input.disabled || busy || settled || !foldKey(raw)) return;
+      busy = true;
+      button.classList.add("btn-busy");
+      // Cevap listesi tarayıcıda yok: kontrol sunucuda. Önerilen düzeltme aynı girdiyle tekrar gönderilince onaylanır.
+      const res = await checkAnswer(prompt.id, raw, pendingInput === raw);
+      busy = false;
+      button.classList.remove("btn-busy");
+      if (settled || this.stopped) return;
+      if (!res) {
+        feedback.className = "feedback feedback-miss";
+        feedback.textContent = "sinyal yok. tekrar gönder";
+        return;
+      }
+      if (res.result === "match") return finish(res, raw, false);
+      if (res.result === "suggest") {
         pendingInput = raw;
         feedback.className = "feedback feedback-fix";
-        feedback.replaceChildren(`“${raw.trim()}” → `, h("b", null, `“${match.answer.name}”`), h("small", null, "onaylamak için tekrar gönder · ya da düzelt"));
+        feedback.replaceChildren(`“${raw.trim()}” → `, h("b", null, `“${res.name}”`), h("small", null, "onaylamak için tekrar gönder · ya da düzelt"));
         return;
       }
       lastMiss = raw;
-      reportMiss(prompt.id, raw);
       sound.miss();
       feedback.className = "feedback feedback-miss";
       feedback.textContent = `“${raw.trim()}”: yankı yok. tekrar dene`;
@@ -254,7 +259,7 @@ export class Game {
     this.cancelTimer = () => cancelAnimationFrame(frame);
   }
 
-  private async reveal(prompt: PromptWithPack, index: number, result: RoundResult): Promise<void> {
+  private async reveal(index: number, result: RoundResult): Promise<void> {
     const base = this.depth - depthMeters(result.points);
     const tier = result.tier ? TIER_BY_ID[result.tier] : null;
     const card = this.root.querySelector(".prompt-card");
@@ -288,7 +293,7 @@ export class Game {
         h("p", { class: "result-points" }, `+${result.points} PUAN`, tier ? ` · ${formatMeters(depthMeters(result.points))} dal` : ""),
         h("p", { class: "result-blurb" }, tier ? tier.blurb : result.input ? `Son denemen “${result.input}” listede yoktu.` : "Bu soruda yüzeyde kaldın."),
         !tier && result.input
-          ? h("a", { class: "link-quiet", href: reportUrl(prompt, result.input), target: "_blank", rel: "noopener" }, "bu cevap kabul edilmeliydi →")
+          ? h("a", { class: "link-quiet", href: reportUrl(this.prompts[index]!, result.input), target: "_blank", rel: "noopener" }, "bu cevap kabul edilmeliydi →")
           : null,
       ),
     );

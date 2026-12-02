@@ -1,12 +1,11 @@
 import "@fontsource/vt323/index.css";
 import "./styles.css";
-import { diveDate, diveNumber, msUntilNextDive, promptsForDive, randomPrompts } from "./core/schedule.ts";
+import { diveDate, diveNumber, msUntilNextDive } from "./core/schedule.ts";
 import { ANSWER_MS, MAX_SCORE, MISS_EMOJI, ROUNDS, TIERS, TIER_BY_ID, depthMeters, formatMeters, verdict } from "./core/scoring.ts";
 import { shareText } from "./core/share.ts";
 import { Store, diveScore, type DiveRecord, type RoundResult } from "./core/storage.ts";
-import { MANIFEST, SCHEDULE, loadPrompts } from "./data/index.ts";
-import type { PromptWithPack } from "./data/types.ts";
-import { getDayIds, getStats, submitDive } from "./ui/api.ts";
+import type { PublicPrompt, RevealedPrompt } from "./data/types.ts";
+import { getAnswers, getDay, getPractice, getStats, submitDive } from "./ui/api.ts";
 import { renderCrowd } from "./ui/crowd.ts";
 import { h } from "./ui/dom.ts";
 import { Game, Hud } from "./ui/game.ts";
@@ -161,26 +160,31 @@ function home(): void {
   );
 }
 
-/** Ağdan soru yüklerken ekranı tutar; kullanıcı bu sırada başka ekrana geçtiyse null döner. */
-async function fetchPrompts(ids: readonly string[], retry: () => void): Promise<PromptWithPack[] | null> {
+/** Ağdan yüklerken ekranı tutar; bağlantı yoksa tekrar dene ekranı; kullanıcı bu sırada ekran değiştirdiyse null. */
+async function load<T>(fetcher: () => Promise<T | null>, retry: () => void): Promise<T | null> {
   const token = ++navToken;
   app.replaceChildren(h("p", { class: "px-pill loading" }, "dalış hazırlanıyor…"));
-  const prompts = await loadPrompts(ids);
+  const value = await fetcher();
   if (token !== navToken) return null;
-  if (prompts.length < ids.length) {
+  if (value === null) {
     app.replaceChildren(
       h(
         "section",
         { class: "px-panel archive enter" },
         h("p", { class: "prompt-label" }, "BAĞLANTI YOK"),
-        h("p", { class: "muted" }, "Sorular yüklenemedi. İnternet bağlantını kontrol edip tekrar dene."),
+        h("p", { class: "muted" }, "Dalış sunucusuna ulaşılamadı. İnternet bağlantını kontrol edip tekrar dene."),
         button("TEKRAR DENE", retry),
         button("ANA SAYFA", home),
       ),
     );
-    return null;
   }
-  return prompts;
+  return value;
+}
+
+/** Kayıtlı dalışın soru sırasını korur (sunucu günü sabitlediği için normalde zaten aynıdır). */
+function inOrder(prompts: readonly PublicPrompt[], ids: readonly string[]): PublicPrompt[] {
+  const byId = new Map(prompts.map((p) => [p.id, p]));
+  return ids.flatMap((id) => byId.get(id) ?? []);
 }
 
 async function play(mode: Mode): Promise<void> {
@@ -188,7 +192,7 @@ async function play(mode: Mode): Promise<void> {
   const done = (results: readonly RoundResult[]) =>
     track("dalis-bitti", { mod: mode.kind, skor: results.reduce((s, r) => s + r.points, 0) });
   if (mode.kind === "practice") {
-    const prompts = await fetchPrompts(randomPrompts(MANIFEST).map((p) => p.id), () => void play(mode));
+    const prompts = await load(getPractice, () => void play(mode));
     if (!prompts) return;
     track("dalis-basla", { mod: mode.kind });
     current = new Game(app, scene, prompts, [], {
@@ -197,20 +201,17 @@ async function play(mode: Mode): Promise<void> {
       onDone: (results) => {
         done(results);
         renderSummary(mode, prompts, results);
+        void revealAnswers(prompts.map((p) => p.id));
       },
     });
     current.start();
     return;
   }
+  const day = await load(() => getDay(mode.dive), () => void play(mode));
+  if (!day) return;
   const existing = store.dive(mode.dive);
-  // Sunucu günün setini sabitler (program bitince de sonsuz); ulaşılamazsa yerel program/yedek seçim.
-  app.replaceChildren(h("p", { class: "px-pill loading" }, "dalış hazırlanıyor…"));
-  const token = navToken;
-  const ids = existing?.promptIds ?? (await getDayIds(mode.dive)) ?? promptsForDive(mode.dive, MANIFEST, SCHEDULE).map((p) => p.id);
-  if (token !== navToken) return;
-  const prompts = await fetchPrompts(ids, () => void play(mode));
-  if (!prompts) return;
-  const rec = store.startDive(mode.dive, ids, mode.kind === "archive");
+  const prompts = existing ? inOrder(day, existing.promptIds) : day;
+  const rec = store.startDive(mode.dive, prompts.map((p) => p.id), mode.kind === "archive");
   if (store.settleOpenRound(rec) || rec.finished) {
     void summary(mode);
     return;
@@ -231,10 +232,12 @@ async function summary(mode: { kind: "daily" | "archive"; dive: number }): Promi
   const rec = store.dive(mode.dive);
   if (!rec) return home();
   leave("scroll");
-  const prompts = await fetchPrompts(rec.promptIds, () => void summary(mode));
-  if (!prompts) return;
-  renderSummary(mode, prompts, rec.results);
-  void loadCrowd(rec);
+  const day = await load(() => getDay(mode.dive), () => void summary(mode));
+  if (!day) return;
+  renderSummary(mode, inOrder(day, rec.promptIds), rec.results);
+  // Bugünün cevapları sunucuda ancak dalış gönderildikten sonra açılır: önce gönder, sonra cevapları iste.
+  await loadCrowd(rec);
+  await revealAnswers(rec.promptIds);
 }
 
 /** Günlük dalışı bir kez gönderir; arşiv ya da daha önce gönderilmiş dalış için sadece okur. */
@@ -250,8 +253,24 @@ async function loadCrowd(rec: DiveRecord): Promise<void> {
   renderCrowd(app, stats, picks, !!rec.submitted);
 }
 
-function renderSummary(mode: Mode, prompts: readonly PromptWithPack[], results: readonly RoundResult[]): void {
+/** Cevap listelerini sunucudan alıp tur satırlarına yerleştirir. */
+async function revealAnswers(ids: readonly string[]): Promise<void> {
+  const revealed = new Map((await getAnswers(ids)).map((p) => [p.id, p]));
+  for (const body of app.querySelectorAll<HTMLElement>(".round-body[data-prompt]")) {
+    const prompt = revealed.get(body.dataset.prompt!);
+    const result = currentResults.find((r) => r.promptId === body.dataset.prompt);
+    body.replaceChildren(
+      ...(prompt ? answerList(prompt, result) : [h("p", { class: "muted" }, "Cevaplar dalışın sunucuya ulaşınca açılır.")]),
+    );
+  }
+}
+
+/** Özet ekranındaki sonuçlar: cevaplar geç geldiğinde satırları doldurmak için. */
+let currentResults: readonly RoundResult[] = [];
+
+function renderSummary(mode: Mode, prompts: readonly PublicPrompt[], results: readonly RoundResult[]): void {
   leave("scroll");
+  currentResults = results;
   const score = results.reduce((sum, r) => sum + r.points, 0);
   const meters = depthMeters(score);
   scene.setPlayer(meters, 0);
@@ -312,13 +331,8 @@ function renderSummary(mode: Mode, prompts: readonly PromptWithPack[], results: 
   );
 }
 
-function roundRow(prompt: PromptWithPack, r: RoundResult | undefined): HTMLElement {
+function roundRow(prompt: PublicPrompt, r: RoundResult | undefined): HTMLElement {
   const tier = r?.tier ? TIER_BY_ID[r.tier] : null;
-  const gem = prompt.answers.find((a) => a.tier === "hamsilyon");
-  // Orijinaldeki gibi: mücevher en üstte, gerisi puana (sonra alfabeye) göre.
-  const rest = prompt.answers
-    .filter((a) => a !== gem)
-    .sort((a, b) => TIER_BY_ID[b.tier].points - TIER_BY_ID[a.tier].points || a.name.localeCompare(b.name, "tr"));
   return h(
     "details",
     { class: `round tier-${r?.tier ?? "miss"}` },
@@ -339,37 +353,46 @@ function roundRow(prompt: PromptWithPack, r: RoundResult | undefined): HTMLEleme
       ),
       h("b", { class: "round-points" }, `+${r?.points ?? 0}`),
     ),
-    h(
-      "div",
-      { class: "round-body" },
-      gem
-        ? h(
+    h("div", { class: "round-body", "data-prompt": prompt.id }, h("p", { class: "muted" }, "cevaplar yükleniyor…")),
+  );
+}
+
+/** Orijinaldeki gibi: mücevher ilginç bilgisiyle en üstte, gerisi puana (sonra alfabeye) göre, oyuncunun cevabı işaretli. */
+function answerList(prompt: RevealedPrompt, r: RoundResult | undefined): HTMLElement[] {
+  const gem = prompt.answers.find((a) => a.tier === "hamsilyon");
+  const rest = prompt.answers
+    .filter((a) => a !== gem)
+    .sort((a, b) => TIER_BY_ID[b.tier].points - TIER_BY_ID[a.tier].points || a.name.localeCompare(b.name, "tr"));
+  return [
+    ...(gem
+      ? [
+          h(
             "div",
             { class: `catch catch-gem tier-hamsilyon${gem.name === r?.answerName ? " catch-you" : ""}` },
             h("span", { class: "catch-emoji", "aria-hidden": "true" }, "🌟"),
             h("span", { class: "catch-main" }, h("b", null, gem.name, gem.name === r?.answerName ? h("em", null, "SEN") : null), gem.fact ? h("small", null, gem.fact) : null),
             h("span", { class: "catch-pts" }, "+100"),
-          )
-        : null,
-      h(
-        "ul",
-        { class: "catch-list" },
-        rest.map((a) => {
-          const t = TIER_BY_ID[a.tier];
-          return h(
-            "li",
-            { class: `catch tier-${a.tier}${a.name === r?.answerName ? " catch-you" : ""}` },
-            h("span", { class: "catch-emoji", "aria-hidden": "true" }, t.emoji),
-            h("span", { class: "catch-main" }, a.name, a.name === r?.answerName ? h("em", null, "SEN") : null),
-            h("span", { class: "catch-pts" }, `+${t.points}`),
-          );
-        }),
-      ),
-      r && !r.answerName && r.input
-        ? h("a", { class: "link-quiet", href: reportUrl(prompt, r.input), target: "_blank", rel: "noopener" }, `“${r.input}” kabul edilmeliydi →`)
-        : null,
+          ),
+        ]
+      : []),
+    h(
+      "ul",
+      { class: "catch-list" },
+      rest.map((a) => {
+        const t = TIER_BY_ID[a.tier];
+        return h(
+          "li",
+          { class: `catch tier-${a.tier}${a.name === r?.answerName ? " catch-you" : ""}` },
+          h("span", { class: "catch-emoji", "aria-hidden": "true" }, t.emoji),
+          h("span", { class: "catch-main" }, a.name, a.name === r?.answerName ? h("em", null, "SEN") : null),
+          h("span", { class: "catch-pts" }, `+${t.points}`),
+        );
+      }),
     ),
-  );
+    ...(r && !r.answerName && r.input
+      ? [h("a", { class: "link-quiet", href: reportUrl(prompt, r.input), target: "_blank", rel: "noopener" }, `“${r.input}” kabul edilmeliydi →`)]
+      : []),
+  ];
 }
 
 function archive(): void {

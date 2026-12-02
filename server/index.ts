@@ -1,8 +1,12 @@
 import { SQL, type Server } from "bun";
-import { type DiveStats, validateSubmission } from "../src/core/crowd.ts";
+import { type DiveStats, isPlayerId, validateSubmission } from "../src/core/crowd.ts";
+import { AnswerIndex } from "../src/core/match.ts";
 import { foldKey } from "../src/core/normalize.ts";
-import { diveNumber, pickFreshDay, promptsForDive } from "../src/core/schedule.ts";
+import { diveNumber, pickFreshDay, promptsForDive, randomPrompts } from "../src/core/schedule.ts";
+import { MAX_ANSWER_LENGTH, ROUNDS } from "../src/core/scoring.ts";
 import { loadPool, loadSchedule } from "../src/data/load-fs.ts";
+import type { RevealedPrompt } from "../src/data/types.ts";
+import { type DayHistory, canCheck, canReveal, checkAnswer, publicPrompt } from "./logic.ts";
 import { RateLimiter, clientIp } from "./rate-limit.ts";
 
 const POOL = loadPool();
@@ -101,7 +105,8 @@ const LIMITS = {
   read: new RateLimiter(120, 60_000),
   // Aynı ağdaki aile/arkadaş grubu sığsın, toplu sahte gönderim sığmasın.
   submit: new RateLimiter(10, 60 * 60_000),
-  miss: new RateLimiter(60, 10 * 60_000),
+  // Bir dalışta en fazla birkaç düzine deneme olur; listeyi kaba kuvvetle taramayı yavaşlatır.
+  check: new RateLimiter(150, 10 * 60_000),
 };
 setInterval(() => Object.values(LIMITS).forEach((l) => l.sweep()), 5 * 60_000);
 
@@ -110,18 +115,87 @@ function limited(rule: keyof typeof LIMITS, req: Request, srv: Server<undefined>
   return wait ? Response.json({ error: "çok fazla istek" }, { status: 429, headers: { "Retry-After": String(wait) } }) : null;
 }
 
+const INDEXES = new Map<string, AnswerIndex>();
+function indexFor(id: string): AnswerIndex {
+  let index = INDEXES.get(id);
+  if (!index) {
+    index = new AnswerIndex(POOL_BY_ID.get(id)!.answers);
+    INDEXES.set(id, index);
+  }
+  return index;
+}
+
+/** Bugüne kadar sorulmuş sorular (bugünü de sabitleyerek). */
+async function history(): Promise<DayHistory> {
+  const today = diveNumber(new Date());
+  const todayIds = await dayPrompts(today);
+  const rows = (await db`SELECT prompt_ids FROM days WHERE dive < ${today}`) as { prompt_ids: string }[];
+  return { past: new Set(rows.flatMap((r) => JSON.parse(r.prompt_ids) as string[])), today: new Set(todayIds) };
+}
+
+async function submittedToday(playerId: string | null): Promise<boolean> {
+  if (!playerId || !isPlayerId(playerId)) return false;
+  const rows = await db`SELECT 1 FROM plays WHERE dive = ${diveNumber(new Date())} AND player_id = ${playerId.toLowerCase()}`;
+  return rows.length > 0;
+}
+
 const server = Bun.serve({
   port: Number(process.env.PORT ?? 3000),
   maxRequestBodySize: 16 * 1024,
   routes: {
     "/api/health": () => json({ ok: true }),
-    // Günün soruları (sadece kimlikler; içerik /prompts/<id>.json). Bugün ve geçmiş, gelecek yok.
+    // Günün soruları, cevapsız (Krillion'daki /api/today gibi). Bugün ve geçmiş, gelecek yok.
     "/api/days/:dive": {
       GET: async (req, srv) => {
         const blocked = limited("read", req, srv);
         if (blocked) return blocked;
         const dive = parseDive(req.params.dive);
-        return dive ? json({ dive, promptIds: await dayPrompts(dive) }) : json({ error: "dalış geçersiz" }, 404);
+        if (!dive) return json({ error: "dalış geçersiz" }, 404);
+        const prompts = (await dayPrompts(dive)).flatMap((id) => POOL_BY_ID.get(id) ?? []).map(publicPrompt);
+        return json({ dive, prompts });
+      },
+    },
+    // Pratik: daha önce sorulmuş (cevabı açılabilen) sorulardan rastgele 7; gelecek günleri bozmaz.
+    "/api/practice": {
+      GET: async (req, srv) => {
+        const blocked = limited("read", req, srv);
+        if (blocked) return blocked;
+        const h = await history();
+        const pool = POOL.filter((p) => h.past.has(p.id) && !h.today.has(p.id));
+        return json({ prompts: randomPrompts(pool).map(publicPrompt) });
+      },
+    },
+    "/api/check": {
+      POST: async (req, srv) => {
+        const blocked = limited("check", req, srv);
+        if (blocked) return blocked;
+        const body = (await req.json().catch(() => null)) as { promptId?: unknown; input?: unknown; accept?: unknown } | null;
+        const promptId = typeof body?.promptId === "string" ? body.promptId : "";
+        const input = typeof body?.input === "string" ? body.input.trim().slice(0, MAX_ANSWER_LENGTH) : "";
+        const key = foldKey(input);
+        if (!POOL_BY_ID.has(promptId) || !key) return json({ error: "geçersiz" }, 400);
+        if (!canCheck(promptId, await history())) return json({ error: "soru henüz açılmadı" }, 404);
+        const result = checkAnswer(indexFor(promptId), input, body?.accept === true);
+        // Listede bulunamayan girdiler cevap listelerini büyütmek için toplanır (anonim, sadece metin).
+        if (result.result === "miss") await db`INSERT INTO misses (prompt_id, input_key, input) VALUES (${promptId}, ${key}, ${input})`;
+        return json(result);
+      },
+    },
+    // Oyun sonu cevap listeleri: geçmiş günlerin soruları herkese, bugününkiler sadece bugünü gönderen oyuncuya.
+    "/api/answers": {
+      GET: async (req, srv) => {
+        const blocked = limited("read", req, srv);
+        if (blocked) return blocked;
+        const url = new URL(req.url);
+        const ids = (url.searchParams.get("ids") ?? "").split(",").filter(Boolean).slice(0, ROUNDS);
+        const [h, submitted] = await Promise.all([history(), submittedToday(url.searchParams.get("playerId"))]);
+        const prompts: RevealedPrompt[] = ids
+          .filter((id) => POOL_BY_ID.has(id) && canReveal(id, h, submitted))
+          .map((id) => {
+            const p = POOL_BY_ID.get(id)!;
+            return { ...publicPrompt(p), answers: p.answers };
+          });
+        return json({ prompts });
       },
     },
     "/api/dives/:dive": {
@@ -155,20 +229,6 @@ const server = Bun.serve({
           }
         });
         return json(await stats(dive));
-      },
-    },
-    // Listede bulunamayan girdiler: cevap listelerini büyütmek için toplanır (anonim, sadece metin).
-    "/api/misses": {
-      POST: async (req, srv) => {
-        const blocked = limited("miss", req, srv);
-        if (blocked) return blocked;
-        const body = (await req.json().catch(() => null)) as { promptId?: unknown; input?: unknown } | null;
-        const promptId = typeof body?.promptId === "string" ? body.promptId : "";
-        const input = typeof body?.input === "string" ? body.input.trim().slice(0, 100) : "";
-        const key = foldKey(input);
-        if (!POOL_BY_ID.has(promptId) || !key) return json({ error: "geçersiz" }, 400);
-        await db`INSERT INTO misses (prompt_id, input_key, input) VALUES (${promptId}, ${key}, ${input})`;
-        return new Response(null, { status: 204 });
       },
     },
   },
